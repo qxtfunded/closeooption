@@ -1,0 +1,6872 @@
+@import url(lib/lib-traderoom-v3.css);
+@import url(lib/material-icons/font-style.css);
+*,
+.pa-select,
+:after,
+:before {
+    -webkit-box-sizing: border-box
+}
+
+.Arrows,
+.pa-select {
+    display: inline-block
+}
+
+#main-nav,
+.pa-select ul.open {
+    visibility: visible
+}
+
+#currentTrades .contestClosing:focus,
+#currentTrades .contestClosing:hover,
+#currentTrades .isClosingInner,
+#main-nav,
+.accountName .img:hover .hoverCGuide,
+.balanceDD .closeBalanceDD:hover,
+.handler:hover .rotateIcon,
+.myTempAlert.activeAlert,
+.pa-select-fade.open {
+    opacity: 1
+}
+
+#main-nav ul li a,
+a,
+a:active,
+a:focus,
+a:hover,
+button,
+button:active,
+button:focus,
+button:hover {
+    text-decoration: none;
+    outline: 0
+}
+
+.Balance .Btm,
+.chart,
+body,
+html {
+    overflow: hidden
+}
+
+.tooltip,
+body,
+html {
+    font-family: Vazir, sans-serif, sans-serif
+}
+
+body,
+html {
+    padding: 0;
+    margin: 0;
+    font-weight: 400;
+    font-size: 13px;
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none
+}
+
+body {
+    background-color: rgba(2, 8, 13, .925)
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+    border: solid #666;
+    border-width: 0 1px
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: rgba(255, 255, 255, .1);
+    border: 1px solid #666;
+    width: 8px;
+    border-radius: 16px
+}
+
+::-webkit-scrollbar-button {
+    height: 0;
+    width: 0
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(255, 255, 255, .2)
+}
+
+*,
+:after,
+:before {
+    moz-box-sizing: border-box;
+    box-sizing: border-box
+}
+
+.clearfix:after,
+.clearfix:before {
+    display: table;
+    content: ""
+}
+
+.clearfix:after {
+    clear: both
+}
+
+.hBox1.OuterM,
+.hBox1.OuterM .pa-select {
+    width: 130px
+}
+
+.hBox1 .hBody .pa-select .Icn {
+    font-size: 18px;
+    top: 5px
+}
+
+.pa-select {
+    position: relative;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box
+}
+
+.pa-select * {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box
+}
+
+.pa-select button {
+    position: relative;
+    border: 0;
+    padding: 0 5px 0 30px;
+    cursor: pointer;
+    background-color: transparent;
+    width: 100%;
+    text-align: left;
+    height: 36px;
+    line-height: 10px;
+    color: #fff
+}
+
+.pa-select ul {
+    width: 100%;
+    position: absolute;
+    z-index: 10;
+    visibility: hidden;
+    border: 1px solid #777;
+    border-radius: 4px;
+    background-color: rgba(2, 8, 13, .75);
+    list-style-type: none;
+    padding: 0;
+    margin: 5px 0 0;
+    top: 100%;
+    left: 0
+}
+
+.chart,
+.chartsOut,
+.hBox1 .hBody,
+.historyBx .oddsBody,
+.mainSide ul li.MSLi,
+.nightMode .R .checkbx[checked=checked]+.Light [class*=icon-],
+.orderResProg canvas,
+.outerAcountName,
+.profitBx,
+.relativePos,
+.top10 .country {
+    position: relative
+}
+
+#changingPairLoader,
+.chartsBx button,
+.currenciesWrap span {
+    background-color: #02080d !important
+}
+
+.pa-select ul li {
+    padding: 5px;
+    cursor: pointer
+}
+
+.pa-select ul li.selected,
+.pa-select ul li:hover {
+    background-color: rgba(0, 0, 0, .85)
+}
+
+.pa-select-fade {
+    transition: visibility .4s, opacity .4s;
+    opacity: 0
+}
+
+.pa-select-slide {
+    transition: visibility .4s cubic-bezier(0, 1, .5, 1), transform .4s cubic-bezier(0, 1, .5, 1);
+    transform: scaleY(0);
+    transform-origin: top
+}
+
+.pa-select-slide.open {
+    transform: scaleY(1)
+}
+
+.chart {
+    width: 1002px;
+    height: 602px
+}
+
+.bcCanvas,
+.currChart,
+.divbgImg,
+.lineInChart,
+.mousePos,
+.toolsCnv,
+.xAxes,
+.yAxes {
+    position: absolute;
+    left: 0;
+    top: 0
+}
+
+.chartsOut .chart {
+    transition: .3s;
+    -webkit-background-size: contain;
+    -moz-background-size: contain;
+    -o-background-size: contain;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    float: right;
+    cursor: pointer
+}
+
+.chartsOut .chart.afterLoad,
+.fade-enter,
+.fade-leave-to,
+.fade3-enter,
+.fade3-leave-to {
+    opacity: 0
+}
+
+.xAxes,
+.yAxes {
+    z-index: 11
+}
+
+.lineInChart {
+    z-index: 10
+}
+
+.toolsCnv {
+    z-index: 14
+}
+
+.bcCanvas,
+.currChart {
+    z-index: 9
+}
+
+.divbgImg {
+    right: 0;
+    bottom: 0;
+    background-image: url("../media/img/backgrounds/bg-traderoom1.jpg");
+    background-size: cover
+}
+
+#clApp,
+.chart1 {
+    position: relative
+}
+
+.handle,
+.handle2 {
+    width: 8px;
+    height: 8px;
+    margin: -4px 0 0 -4px;
+    border-radius: 50%;
+    left: -50px;
+    top: -50px
+}
+
+canvas {
+    image-rendering: optimizeSpeed;
+    image-rendering: -moz-crisp-edges;
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: -o-crisp-edges;
+    image-rendering: pixelated;
+    -ms-interpolation-mode: nearest-neighbor
+}
+
+.chartsOut .chart .before,
+.chartsOut .chart .beforeOut {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%
+}
+
+.chart1 {
+    background-repeat: repeat;
+    background-size: 4000px 80px, 80px 4000px;
+    z-index: 8;
+    background-color: transparent !important
+}
+
+.Arrows,
+.handle,
+.handle2,
+.openedMenuCover {
+    position: absolute
+}
+
+@keyframes pointA {
+    0%,
+    100% {
+        opacity: 1
+    }
+    50% {
+        opacity: 0
+    }
+}
+
+.handle {
+    background-color: #01b169
+}
+
+.handle2 {
+    -webkit-box-shadow: 0 0 30px 20px rgba(1, 177, 105, .4);
+    -moz-box-shadow: 0 0 30px 20px rgba(1, 177, 105, .4);
+    box-shadow: 0 0 30px 20px rgba(1, 177, 105, .4);
+    animation: 1s infinite pointA
+}
+
+.Arrows {
+    bottom: 6px;
+    left: 50%;
+    margin-left: -73px;
+    z-index: 999;
+    transition: margin-left .3s
+}
+
+.Arrows.expandedSidebar {
+    margin-left: 57px
+}
+
+.zoomOut {
+    background: url("../media/img/traderoom/traderoom_icons/minus.svg") center center no-repeat
+}
+
+.zoomIn {
+    background: url("../media/img/traderoom/traderoom_icons/plus.svg") center center no-repeat
+}
+
+.focusOn {
+    background: url("../media/img/traderoom/traderoom_icons/Center.svg") center center no-repeat
+}
+
+.goLeft {
+    background: url("../media/img/traderoom/traderoom_icons/left.svg") center center no-repeat
+}
+
+.goRight {
+    background: url("../media/img/traderoom/traderoom_icons/right.svg") center center no-repeat
+}
+
+#mobile-bar,
+.focusOn,
+.goLeft,
+.goRight,
+.zoomIn,
+.zoomOut {
+    background-color: transparent;
+    display: inline-block;
+    cursor: pointer
+}
+
+.focusOn,
+.goLeft,
+.goRight,
+.zoomIn,
+.zoomOut {
+    width: 26px;
+    height: 26px;
+    line-height: 24px;
+    font-size: 13px;
+    text-align: center;
+    border: none;
+    border-radius: 50%;
+    transition: .3s;
+    color: #6e6e6e;
+    background-size: contain
+}
+
+.focusOn {
+    padding: 1px 0;
+    height: 26px;
+    width: 36px
+}
+
+#main-nav,
+.openedMenuCover {
+    height: 100%;
+    top: 0;
+    bottom: 0
+}
+
+#clApp {
+    transition: transform .3s ease-in, padding-left .3s ease-in;
+    padding-left: 75px
+}
+
+#clApp.openedMenu {
+    transform: translateX(210px)
+}
+
+#clApp.showSettingsMob {
+    transform: translateX(-200px)
+}
+
+#clApp.expandedSideBody {
+    padding-left: 260px
+}
+
+#Odds.historyBx,
+#main-nav,
+#main-nav ul,
+#successfulTraders {
+    padding: 0
+}
+
+.openedMenuCover {
+    left: 0;
+    right: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, .75);
+    z-index: 9999;
+    transition: .3s
+}
+
+#main-nav {
+    -webkit-transform: none;
+    -moz-transform: none;
+    -o-transform: none;
+    -ms-transform: none;
+    transform: none;
+    position: fixed;
+    width: 210px;
+    overflow-y: auto;
+    left: -210px;
+    background-color: #333;
+    z-index: 999
+}
+
+.lightMode #main-nav,
+.lightMode .mainSide ul .MSBtn.active,
+.lightMode .mainSide ul .MSBtn:hover {
+    background-color: #ddd
+}
+
+.lightMode #main-nav ul a {
+    color: #313131;
+    border-bottom: 1px solid #aaa
+}
+
+.lightMode #main-nav ul a:hover {
+    background-color: rgba(0, 0, 0, .6)
+}
+
+#main-nav a i,
+.footerTrade .RightF .fDate .Btm,
+.footerTrade .RightF .fDate .txt {
+    padding-right: 5px
+}
+
+.build-menu-animating #build-menu-page {
+    position: fixed;
+    overflow: hidden;
+    width: 100%;
+    top: 0;
+    bottom: 0
+}
+
+#mobile-bar {
+    z-index: 99999;
+    border: none;
+    width: 30px;
+    height: 50px;
+    position: relative
+}
+
+#mobile-bar span,
+#mobile-bar span:after,
+#mobile-bar span:before {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background-color: #aaa;
+    position: absolute;
+    transition: .7s;
+    display: block
+}
+
+#mobile-bar span {
+    left: 50%;
+    margin-left: 0;
+    top: 50%;
+    margin-top: -3px
+}
+
+#mobile-bar span:before {
+    content: "";
+    left: 0;
+    top: -8px
+}
+
+#mobile-bar span:after {
+    content: "";
+    left: 0;
+    top: 8px
+}
+
+#clApp.openedMenu #mobile-bar span {
+    background-color: transparent !important;
+    margin-left: -15px
+}
+
+#clApp.openedMenu #mobile-bar span:before {
+    transform: translate(0, 6px) rotate(45deg);
+    width: 25px;
+    height: 3px;
+    top: -6px;
+    border-radius: 2px
+}
+
+#clApp.openedMenu #mobile-bar span:after {
+    transform: translate(0, -6px) rotate(-45deg);
+    width: 25px;
+    height: 3px;
+    top: 6px;
+    border-radius: 2px
+}
+
+#main-nav ul li a {
+    display: block;
+    padding: 11px 18px;
+    color: #fff;
+    border-bottom: 1px solid #313131;
+    transition: .3s
+}
+
+#main-nav ul a:hover {
+    color: #fff;
+    background-color: #111
+}
+
+.mainHeader {
+    height: 84px;
+    border-bottom: 1px solid #353535;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    background-color: #02080d
+}
+
+.detailsRecharge,
+.subAccountName {
+    height: auto;
+    background-color: #333
+}
+
+.mainHeader .headerIn {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row
+}
+
+.mainHeader .MainLogo {
+    padding: 0 10px 0 2px;
+    border: none;
+    height: 50px;
+    align-items: center;
+    display: inline-flex
+}
+
+.mainHeader .MainLogo .whiteLogo {
+    height: 28px
+}
+
+.mainHeader .MainLogo .blackLogo {
+    height: 28px;
+    display: none
+}
+
+.Balance {
+    position: relative;
+    cursor: pointer
+}
+
+.Balance .clickable {
+    position: absolute;
+    display: block;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 9
+}
+
+.Balance .BtmM .BBB {
+    color: #fff;
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+    flex-direction: row
+}
+
+.Balance .BtmM .bBRP {
+    padding-right: 20px
+}
+
+.Balance .BtmM .dol {
+    color: #ffa100;
+    font-size: 62%;
+    position: relative;
+    top: 1px;
+    font-weight: 700;
+    padding-right: 4px
+}
+
+.Balance .iconLB {
+    position: absolute;
+    right: -2px;
+    top: 6px;
+    margin-top: 4px;
+    font-size: 21px;
+    color: #fff
+}
+
+.reChargeDemo {
+    position: absolute;
+    right: -1px;
+    top: 10px;
+    font-size: 18px;
+    color: #00c853;
+    cursor: pointer
+}
+
+.detailsRecharge {
+    position: absolute;
+    top: 5px;
+    left: 103%;
+    width: 200px;
+    padding: 10px 15px;
+    font-size: 15px;
+    z-index: 999;
+    border-radius: 5px;
+    color: #ddd;
+    box-shadow: 0 0 25px rgba(255, 255, 255, .5)
+}
+
+.Balance .TopL {
+    float: left;
+    font-size: 12px
+}
+
+.Balance .TopR {
+    float: right;
+    font-size: 15px;
+    padding-right: 10px;
+    position: relative;
+    top: -3px
+}
+
+.Balance .Btm {
+    padding-top: 0;
+    position: relative;
+    top: -14px;
+    font-size: 19px;
+    text-align: left;
+    max-width: 110px;
+    color: #fff
+}
+
+.rightHead {
+    display: inline-flex;
+    align-items: center
+}
+
+.rightHead .rL,
+.rightHead .rR {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    align-self: center;
+    height: 50px
+}
+
+.rightHead .rR {
+    position: relative;
+    top: 3px;
+    padding-right: 15px
+}
+
+.leftHead {
+    padding-right: 12px;
+    display: flex;
+    flex-direction: row
+}
+
+.leftHead .LFIn {
+    display: flex;
+    flex-direction: column;
+    padding: 0 8px 12px
+}
+
+.leftHead .LFIn.outerAcountName>.Tp {
+    flex-direction: row;
+    text-transform: capitalize
+}
+
+.leftHead .LFIn.outerAcountName>.Tp .Text {
+    padding-left: 4px
+}
+
+.leftHead .LFIn>.Tp {
+    height: 12px;
+    font-size: 11px;
+    margin-bottom: 7px;
+    display: flex;
+    color: #bbbbc5;
+    flex-direction: row
+}
+
+.leftHead .LFIn>.BtmM {
+    position: relative;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    flex-direction: row
+}
+
+.leftHead .logoutOut .logOut {
+    color: #fff;
+    display: flex
+}
+
+.footerTrade .RightF .fDate>*,
+.leftHead .logoutOut .logOut>* {
+    align-self: center
+}
+
+.leftHead .logoutOut .logOut [class*=icon-] {
+    font-size: 18px;
+    padding-right: 4px
+}
+
+.leftHead .logoutOut .logOut .txt,
+.lightMode .settingsBg .nightMode {
+    color: #ccc
+}
+
+.leftHead .logoutOut .logOut:hover .txt,
+.mainSide ul .MSBtn:focus,
+.mainSide ul .MSBtn:hover,
+.mainSide ul .active.MSBtn,
+.ppPrice,
+.ppTime,
+.ppnCount,
+.vb-checkbox:checked+.vb-slider .real-balance {
+    color: #fff
+}
+
+.leftHead .Logout {
+    height: 50px;
+    line-height: 50px;
+    color: #ffa412;
+    font-size: 18px
+}
+
+.logOut:hover {
+    color: #b3730d
+}
+
+.subAccountName {
+    position: absolute;
+    right: 0;
+    top: 100%;
+    width: 166px;
+    color: #fff;
+    border: 1px solid #888;
+    z-index: 1110;
+    margin: 17px 0 0;
+    padding: 0;
+    border-radius: 0 0 0 5px;
+    max-height: 300px;
+    overflow-y: auto
+}
+
+.historyBx ul#currentTrades,
+.setHT {
+    margin-top: 0
+}
+
+.bgHidden {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1100;
+    background-color: rgba(0, 0, 0, .5)
+}
+
+.subAccountName a {
+    display: block;
+    color: #fff;
+    padding: 15px 10px;
+    font-size: 14px;
+    transition: .3s;
+    height: 41px;
+    position: relative;
+    border-bottom: 1px solid #777
+}
+
+.mainSide ul li:last-child a,
+.subAccountName>a:last-child {
+    border-bottom: 0
+}
+
+.rowFlex:last-child,
+.subAccountName .subAccountName>a:last-child {
+    border-bottom: none
+}
+
+.CrLabel.active .CrBg,
+.subAccountName a:hover {
+    background-color: #000
+}
+
+.subAccountName .Img {
+    position: relative;
+    top: -4px;
+    width: 30px;
+    margin-right: 10px;
+    text-align: center
+}
+
+.subAccountName img {
+    height: 18px;
+    max-width: 30px
+}
+
+.subAccountName .miniSubA {
+    font-size: 11px;
+    padding: 20px 5px 14px 55px
+}
+
+.subAccountName .miniSubA .Img {
+    top: 7px
+}
+
+.subAccountName .miniSubA img {
+    height: 30px
+}
+
+.subAccountName .miniSubA.accountsSub {
+    float: left;
+    width: 50%;
+    padding: 10px 0;
+    text-align: center;
+    display: block;
+    font-size: 13px
+}
+
+.subAccountName .miniSubA.accountsSub.DEMO {
+    background-color: #00c853
+}
+
+.subAccountName .miniSubA.accountsSub.CONTEST {
+    background-color: #ff1744
+}
+
+.subAccountName .miniSubA.accountsSub.REAL {
+    background-color: #bf4b27
+}
+
+.subAccountName .miniSubA.accountsSub.DEMO:hover {
+    background-color: #00963e
+}
+
+.subAccountName .miniSubA.accountsSub.CONTEST:hover {
+    background-color: #c8123b
+}
+
+.subAccountName .miniSubA.accountsSub.REAL:hover {
+    background-color: #993c1f
+}
+
+.subAccountName .miniSubA.accountsSub i {
+    font-size: 16px;
+    opacity: .5;
+    margin-right: 3px
+}
+
+.subAccountName a span {
+    display: inline-block;
+    position: relative;
+    top: -8px
+}
+
+.subAccountName div a {
+    height: 39px
+}
+
+.subAccountName div a span {
+    top: -1px
+}
+
+.accountName {
+    display: flex;
+    cursor: pointer;
+    flex-direction: row-reverse
+}
+
+.accountName .img {
+    width: 42px;
+    height: 42px;
+    position: relative;
+    z-index: 1
+}
+
+.accountName .img:before {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    width: 52px;
+    height: 52px;
+    background-color: #02080d;
+    top: -5px;
+    left: -5px;
+    border-radius: 50%
+}
+
+.accountName .img img {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 1px solid #888;
+    align-self: center;
+    position: relative;
+    z-index: 2
+}
+
+.accountName .img .hoverCGuide {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, .6);
+    border-radius: 50%;
+    z-index: 3;
+    opacity: 0;
+    transition: .25s
+}
+
+.accountName .img .hoverCGuide [class*=icon-] {
+    color: #fff;
+    font-size: 34px
+}
+
+.accountName .Text {
+    align-self: center;
+    position: relative;
+    padding: 7px 48px 7px 25px;
+    background-color: #00838f;
+    color: #fff;
+    font-size: 16px;
+    height: 42px;
+    margin-right: -30px;
+    border-radius: 42px;
+    transition: 80ms
+}
+
+.accountName .Text:hover {
+    background-color: #006770
+}
+
+.accountName .accountType {
+    display: block;
+    font-size: 10px;
+    position: relative;
+    left: 25px;
+    top: -10px;
+    color: #00c853;
+    text-transform: uppercase
+}
+
+.openAnalysisTools .Txt,
+ul#top10Trades .right .type {
+    text-transform: capitalize
+}
+
+.outerAcountName .Tp {
+    position: relative;
+    z-index: 2
+}
+
+.profitBx .BtmM {
+    min-width: 130px;
+    justify-content: space-between
+}
+
+.profitBx.cloDpPromote .questionIcon {
+    display: inline-block;
+    position: relative;
+    padding-left: 12px;
+    font-size: 15px;
+    top: 1px
+}
+
+.profitBx.cloDpPromote .BtmM {
+    cursor: pointer
+}
+
+.profitBx.cloDpPromote .BtmM .Right {
+    border-bottom: 1px solid #888
+}
+
+.profitBx.cloDpPromote:hover .BtmM .showPayoutIncreased {
+    opacity: 1;
+    transform: scale(1);
+    transition: .4s;
+    animation: .4s ease-in-out bounceInP2
+}
+
+.profitBx.cloDpPromote .BtmM .showPayoutIncreased {
+    position: absolute;
+    left: 0;
+    top: 100%;
+    margin-top: -2px;
+    z-index: 99999;
+    background-color: #333;
+    border-radius: 5px;
+    transform-origin: top center;
+    color: #fff;
+    padding: 15px 15px 10px;
+    width: 200px;
+    transform: scale(0);
+    opacity: 0
+}
+
+.profitBx.cloDpPromote .BtmM .showPayoutIncreased::before {
+    display: block;
+    content: "";
+    position: absolute;
+    top: -3px;
+    right: 113px;
+    margin-top: -7px;
+    width: 0;
+    height: 0;
+    border-top: none;
+    border-left: 10px solid transparent;
+    border-bottom: 10px solid #333;
+    border-right: 10px solid transparent
+}
+
+.profitBx.cloDpPromote .BtmM .showPayoutIncreased .clDpBtn {
+    padding: 5px 10px;
+    margin: 10px auto 5px;
+    font-size: 13px;
+    background-color: #00c853;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    max-width: 100%;
+    text-align: center;
+    cursor: pointer;
+    display: block
+}
+
+.balanceIsOBtn:hover,
+.beforeChoice .flipBtn:hover,
+.historyBx .seeRanks:focus,
+.historyBx .seeRanks:hover,
+.profitBx.cloDpPromote .BtmM .showPayoutIncreased .clDpBtn:hover,
+.selectCurrencies:hover .Btn {
+    background-color: #00a745
+}
+
+#mainBtns button:hover,
+.hBox1 .IconM:hover {
+    background-color: #e1342a
+}
+
+.profitBx .Inner {
+    font-size: 25px;
+    line-height: 15px;
+    position: relative;
+    color: #fff;
+    padding-right: 15px;
+    display: flex;
+    align-items: center;
+    flex-direction: row
+}
+
+.profitBx .Right {
+    font-size: 22px;
+    font-weight: 200;
+    color: #aaa;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    animation: 60s infinite zoomable
+}
+
+.profitBx .Right .small {
+    font-size: 15px
+}
+
+.profitBx .Inner .dol {
+    display: inline-block;
+    font-size: 16px;
+    color: #ffa100;
+    position: relative;
+    top: 1px;
+    font-weight: 700;
+    padding-right: 5px
+}
+
+.profitBx .Inner .Btm {
+    display: inline-block;
+    margin-left: -1px;
+    font-weight: 200
+}
+
+.hBox1 {
+    position: relative;
+    z-index: 32
+}
+
+.hBox1 .Inner {
+    background-color: rgba(255, 255, 255, .1);
+    border-radius: 5px;
+    height: 38px;
+    position: relative;
+    z-index: 11;
+    border: 1px solid #777785;
+    color: #ddd
+}
+
+.hBox1 .hHead {
+    font-size: 10px
+}
+
+.hBox1 .IconM,
+.hBox1 .IconP {
+    color: #fff;
+    padding: 0;
+    border-radius: 4px;
+    position: absolute;
+    cursor: pointer;
+    width: 23px;
+    font-size: 13px;
+    text-align: center;
+    height: 17px;
+    right: 0
+}
+
+.hBox1 .hHead .Text {
+    margin: 0 5px
+}
+
+.hBox1 .IconM {
+    background-color: #ff3b30;
+    top: 23px;
+    line-height: 22px
+}
+
+.hBox1 .IconP {
+    background-color: #01b169;
+    top: 3px;
+    line-height: 23px
+}
+
+.amountBx.hBox1 .hBody .Text,
+.hBox1 .hBody .Text {
+    outline: 0 !important;
+    border: none !important;
+    display: block
+}
+
+#mainBtns .Buy:hover,
+.hBox1 .IconP:hover {
+    background-color: #019a5b
+}
+
+.footContestA sub,
+.hBox1 .IconP:before {
+    position: relative;
+    top: -3px
+}
+
+.hBox1 .IconM:before {
+    position: relative;
+    top: -2px
+}
+
+.hBox1 .hBody .Text {
+    padding-left: 28px;
+    font-size: 16px;
+    padding-top: 3px;
+    width: 125px
+}
+
+.amountBx.hBox1 .hBody {
+    height: 36px;
+    position: relative;
+    top: 0;
+    z-index: 2
+}
+
+.hBox1 .hBody .ICN {
+    position: absolute;
+    top: 5px;
+    left: 6px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #ffa100
+}
+
+.amountBx.hBox1 .hBody .Text {
+    padding: 0 5px 0 21px;
+    height: 36px;
+    vertical-align: middle;
+    position: relative;
+    font-size: 17px;
+    width: 130px;
+    background-color: transparent;
+    color: #fff
+}
+
+.hBox1 .hBody [class*=icon-] {
+    position: absolute;
+    top: -1px;
+    left: 0;
+    font-size: 20px;
+    padding: 2px 5px;
+    z-index: 2
+}
+
+.hBox1.amountBx {
+    padding-right: 26px
+}
+
+.OuterM {
+    position: relative;
+    padding-right: 0
+}
+
+.OuterM .submenu {
+    padding: 0;
+    left: 10px;
+    max-height: 0;
+    position: absolute;
+    top: 100%;
+    z-index: 10;
+    width: 165px;
+    list-style-type: none;
+    -webkit-perspective: 400px;
+    -moz-perspective: 400px;
+    -ms-perspective: 400px;
+    -o-perspective: 400px;
+    perspective: 400px
+}
+
+.OuterM .submenu li {
+    opacity: 0;
+    display: block;
+    padding: 5px 10px;
+    font-size: 17px;
+    color: #333;
+    background-color: #eee;
+    border: 1px solid #aaa;
+    position: relative;
+    margin-top: -1px;
+    cursor: pointer;
+    -webkit-transform: rotateY(90deg);
+    -moz-transform: rotateY(90deg);
+    -ms-transform: rotateY(90deg);
+    -o-transform: rotateY(90deg);
+    transform: rotateY(90deg);
+    -webkit-transition: background-color .3s, color .3s, opacity .3s, top .4s, -webkit-transform .4s;
+    -moz-transition: background-color .3s, color .3s, opacity .3s, top .4s, -moz-transform .4s;
+    -ms-transition: background-color .3s, color .3s, opacity .3s, top .4s, -ms-transform .4s;
+    -o-transition: background-color .3s, color .3s, opacity .3s, top .4s, -o-transform .4s;
+    transition: background-color .3s, color .3s, opacity .3s, top .4s, transform .4s
+}
+
+.mainSide ul .MSBtn,
+.sideMenuDesktop .BOTTOMbtm button {
+    border: none;
+    background-color: transparent;
+    cursor: pointer
+}
+
+.OuterM .submenu li:hover {
+    background-color: #00c853;
+    color: #fff
+}
+
+.footerTrade .chat,
+.mainSide ul .MSBtn.active,
+.mainSide ul .MSBtn:hover {
+    background-color: #333
+}
+
+.OuterM:focus .submenu,
+.OuterM:hover .submenu {
+    max-height: 2000px;
+    z-index: 10
+}
+
+.OuterM:focus .submenu li,
+.OuterM:hover .submenu li {
+    opacity: 1;
+    top: 0;
+    -webkit-transform: none;
+    -moz-transform: none;
+    -ms-transform: none;
+    -o-transform: none;
+    transform: none
+}
+
+.OuterM:hover .submenu li:first-child {
+    -webkit-transition-delay: 0s;
+    -moz-transition-delay: 0s;
+    -ms-transition-delay: 0s;
+    -o-transition-delay: 0s;
+    transition-delay: 0s
+}
+
+.OuterM:hover .submenu li:nth-child(2) {
+    -webkit-transition-delay: 40ms;
+    -moz-transition-delay: 40ms;
+    -ms-transition-delay: 40ms;
+    -o-transition-delay: 40ms;
+    transition-delay: 40ms
+}
+
+.OuterM:hover .submenu li:nth-child(3) {
+    -webkit-transition-delay: 80ms;
+    -moz-transition-delay: 80ms;
+    -ms-transition-delay: 80ms;
+    -o-transition-delay: 80ms;
+    transition-delay: 80ms
+}
+
+.OuterM:hover .submenu li:nth-child(4) {
+    -webkit-transition-delay: 120ms;
+    -moz-transition-delay: 120ms;
+    -ms-transition-delay: 120ms;
+    -o-transition-delay: 120ms;
+    transition-delay: 120ms
+}
+
+.OuterM:hover .submenu li:nth-child(5) {
+    -webkit-transition-delay: 160ms;
+    -moz-transition-delay: 160ms;
+    -ms-transition-delay: 160ms;
+    -o-transition-delay: 160ms;
+    transition-delay: 160ms
+}
+
+.OuterM:hover .submenu li:nth-child(6) {
+    -webkit-transition-delay: 0.2s;
+    -moz-transition-delay: 0.2s;
+    -ms-transition-delay: 0.2s;
+    -o-transition-delay: 0.2s;
+    transition-delay: 0.2s
+}
+
+.OuterM:hover .submenu li:nth-child(7) {
+    -webkit-transition-delay: 240ms;
+    -moz-transition-delay: 240ms;
+    -ms-transition-delay: 240ms;
+    -o-transition-delay: 240ms;
+    transition-delay: 240ms
+}
+
+.OuterM:hover .submenu li:nth-child(8) {
+    -webkit-transition-delay: 280ms;
+    -moz-transition-delay: 280ms;
+    -ms-transition-delay: 280ms;
+    -o-transition-delay: 280ms;
+    transition-delay: 280ms
+}
+
+.OuterM:hover .submenu li:nth-child(9) {
+    -webkit-transition-delay: 320ms;
+    -moz-transition-delay: 320ms;
+    -ms-transition-delay: 320ms;
+    -o-transition-delay: 320ms;
+    transition-delay: 320ms
+}
+
+.OuterM:hover .submenu li:nth-child(10) {
+    -webkit-transition-delay: 360ms;
+    -moz-transition-delay: 360ms;
+    -ms-transition-delay: 360ms;
+    -o-transition-delay: 360ms;
+    transition-delay: 360ms
+}
+
+.OuterM:hover .submenu li:nth-child(11) {
+    -webkit-transition-delay: 0.4s;
+    -moz-transition-delay: 0.4s;
+    -ms-transition-delay: 0.4s;
+    -o-transition-delay: 0.4s;
+    transition-delay: 0.4s
+}
+
+.OuterM:hover .submenu li:nth-child(12) {
+    -webkit-transition-delay: 440ms;
+    -moz-transition-delay: 440ms;
+    -ms-transition-delay: 440ms;
+    -o-transition-delay: 440ms;
+    transition-delay: 440ms
+}
+
+.OuterM:hover .submenu li:nth-child(13) {
+    -webkit-transition-delay: 480ms;
+    -moz-transition-delay: 480ms;
+    -ms-transition-delay: 480ms;
+    -o-transition-delay: 480ms;
+    transition-delay: 480ms
+}
+
+.OuterM:hover .submenu li:nth-child(14) {
+    -webkit-transition-delay: 520ms;
+    -moz-transition-delay: 520ms;
+    -ms-transition-delay: 520ms;
+    -o-transition-delay: 520ms;
+    transition-delay: 520ms
+}
+
+.OuterM:hover .submenu li:nth-child(15) {
+    -webkit-transition-delay: 560ms;
+    -moz-transition-delay: 560ms;
+    -ms-transition-delay: 560ms;
+    -o-transition-delay: 560ms;
+    transition-delay: 560ms
+}
+
+.OuterM:hover .submenu li:nth-child(16) {
+    -webkit-transition-delay: 0.6s;
+    -moz-transition-delay: 0.6s;
+    -ms-transition-delay: 0.6s;
+    -o-transition-delay: 0.6s;
+    transition-delay: 0.6s
+}
+
+.submenu li:first-child {
+    -webkit-transition-delay: 0.6s;
+    -moz-transition-delay: 0.6s;
+    -ms-transition-delay: 0.6s;
+    -o-transition-delay: 0.6s;
+    transition-delay: 0.6s;
+    top: -35px
+}
+
+.submenu li:nth-child(2) {
+    -webkit-transition-delay: 560ms;
+    -moz-transition-delay: 560ms;
+    -ms-transition-delay: 560ms;
+    -o-transition-delay: 560ms;
+    transition-delay: 560ms;
+    top: -70px
+}
+
+.submenu li:nth-child(3) {
+    -webkit-transition-delay: 520ms;
+    -moz-transition-delay: 520ms;
+    -ms-transition-delay: 520ms;
+    -o-transition-delay: 520ms;
+    transition-delay: 520ms;
+    top: -105px
+}
+
+.submenu li:nth-child(4) {
+    -webkit-transition-delay: 480ms;
+    -moz-transition-delay: 480ms;
+    -ms-transition-delay: 480ms;
+    -o-transition-delay: 480ms;
+    transition-delay: 480ms;
+    top: -140px
+}
+
+.submenu li:nth-child(5) {
+    -webkit-transition-delay: 440ms;
+    -moz-transition-delay: 440ms;
+    -ms-transition-delay: 440ms;
+    -o-transition-delay: 440ms;
+    transition-delay: 440ms;
+    top: -175px
+}
+
+.submenu li:nth-child(6) {
+    -webkit-transition-delay: 0.4s;
+    -moz-transition-delay: 0.4s;
+    -ms-transition-delay: 0.4s;
+    -o-transition-delay: 0.4s;
+    transition-delay: 0.4s;
+    top: -210px
+}
+
+.submenu li:nth-child(7) {
+    -webkit-transition-delay: 360ms;
+    -moz-transition-delay: 360ms;
+    -ms-transition-delay: 360ms;
+    -o-transition-delay: 360ms;
+    transition-delay: 360ms;
+    top: -245px
+}
+
+.submenu li:nth-child(8) {
+    -webkit-transition-delay: 320ms;
+    -moz-transition-delay: 320ms;
+    -ms-transition-delay: 320ms;
+    -o-transition-delay: 320ms;
+    transition-delay: 320ms;
+    top: -280px
+}
+
+.submenu li:nth-child(9) {
+    -webkit-transition-delay: 280ms;
+    -moz-transition-delay: 280ms;
+    -ms-transition-delay: 280ms;
+    -o-transition-delay: 280ms;
+    transition-delay: 280ms;
+    top: -315px
+}
+
+.submenu li:nth-child(10) {
+    -webkit-transition-delay: 240ms;
+    -moz-transition-delay: 240ms;
+    -ms-transition-delay: 240ms;
+    -o-transition-delay: 240ms;
+    transition-delay: 240ms;
+    top: -350px
+}
+
+.submenu li:nth-child(11) {
+    -webkit-transition-delay: 0.2s;
+    -moz-transition-delay: 0.2s;
+    -ms-transition-delay: 0.2s;
+    -o-transition-delay: 0.2s;
+    transition-delay: 0.2s;
+    top: -385px
+}
+
+.submenu li:nth-child(12) {
+    -webkit-transition-delay: 160ms;
+    -moz-transition-delay: 160ms;
+    -ms-transition-delay: 160ms;
+    -o-transition-delay: 160ms;
+    transition-delay: 160ms;
+    top: -420px
+}
+
+.submenu li:nth-child(13) {
+    -webkit-transition-delay: 120ms;
+    -moz-transition-delay: 120ms;
+    -ms-transition-delay: 120ms;
+    -o-transition-delay: 120ms;
+    transition-delay: 120ms;
+    top: -455px
+}
+
+.submenu li:nth-child(14) {
+    -webkit-transition-delay: 80ms;
+    -moz-transition-delay: 80ms;
+    -ms-transition-delay: 80ms;
+    -o-transition-delay: 80ms;
+    transition-delay: 80ms;
+    top: -490px
+}
+
+.submenu li:nth-child(15) {
+    -webkit-transition-delay: 40ms;
+    -moz-transition-delay: 40ms;
+    -ms-transition-delay: 40ms;
+    -o-transition-delay: 40ms;
+    transition-delay: 40ms;
+    top: -525px
+}
+
+.submenu li:nth-child(16) {
+    -webkit-transition-delay: 0s;
+    -moz-transition-delay: 0s;
+    -ms-transition-delay: 0s;
+    -o-transition-delay: 0s;
+    transition-delay: 0s;
+    top: -560px
+}
+
+.footerTrade .chat,
+.mainSide ul .MSBtn {
+    text-align: center;
+    transition: .3s;
+    position: relative
+}
+
+.sideMenuDesktop {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    flex-wrap: wrap
+}
+
+.expandedSide.sideMenuDesktop .TOP {
+    flex: 1;
+    width: 100% !important;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    flex-wrap: wrap
+}
+
+.expandedSide.sideMenuDesktop .historyBx .TOP {
+    width: 100% !important
+}
+
+.expandedSide.sideMenuDesktop .TOP>.sideNav,
+.mainSide.sideMenuDesktop .TOP,
+.mobileHamIn .historyBx {
+    width: 100%
+}
+
+.sideMenuDesktop .BOTTOM {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    padding-top: 20px;
+    padding-bottom: 12px;
+    text-align: center
+}
+
+.expandedSide.sideMenuDesktop .BOTTOM {
+    flex-direction: row;
+    justify-content: center
+}
+
+.sideMenuDesktop .BOTTOMbtm button {
+    color: #aaaab9;
+    padding: 4px 6px;
+    font-size: 16px
+}
+
+.sideMenuDesktop .settingsBgIcon button,
+.sideMenuDesktop .soundControl button {
+    color: #aaaab9;
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
+    padding: 4px 6px;
+    font-size: 17px
+}
+
+.cPrizesInBar .itemI .btmI .txt2,
+.sideMenuDesktop .settingsBgIcon button {
+    font-size: 18px
+}
+
+.sideMenuDesktop .settingsBgIcon button i {
+    position: relative;
+    top: -2px;
+    padding-right: 1px
+}
+
+.sideMenuDesktop .BOTTOMbtm button:hover,
+.sideMenuDesktop .settingsBgIcon button:hover,
+.sideMenuDesktop .soundControl button:hover {
+    color: #f5f5ff
+}
+
+.nightMode .R .Light,
+.sideMenuDesktop .BOTTOMbtm button,
+.sideMenuDesktop .settingsBgIcon button,
+.sideMenuDesktop .soundControl button {
+    display: flex;
+    align-items: center
+}
+
+.soundControl button [class*=icon-] {
+    position: relative;
+    top: -1px
+}
+
+.mainSide .BOTTOM .expandTxt {
+    font-size: 12px;
+    padding-left: 3px;
+    display: none
+}
+
+#currentTrades .isClosingInner:after,
+.addToMainI:hover+.addToMIT,
+.balanceDD .isLoading,
+.chartsBx .pBtn .icn1,
+.disBlock,
+.divMid1ModalBC.activeIn,
+.historyBx.activatedIn,
+.lightMode .chartsBx .pBtn .icn2,
+.lightMode .chartsBx .pBtn.active .icn1,
+.lightMode .chartsBx .pBtn:focus .icn1,
+.lightMode .chartsBx .pBtn:hover .icn1,
+.lightMode .mainHeader .MainLogo .blackLogo,
+.mainSide ul .expandLi,
+.mainSide.expandedSide .BOTTOM .expandTxt,
+.mobAlertsSug>div,
+.refreshContestRank:before,
+.selectAssetsBackground,
+.settingsBg .nightMode .L .light,
+.settingsBg .nightMode .L .night,
+.settingsBgBackground {
+    display: block
+}
+
+.mainSide .BOTTOMbtm,
+.mainSide .nightMode,
+.mainSide .settingsBgIcon,
+.mainSide .soundControl {
+    display: flex;
+    align-items: center;
+    align-self: center;
+    padding: 5px 4px
+}
+
+.footContestA2,
+.mainSide.expandedSide .BOTTOMbtm,
+.mainSide.expandedSide .nightMode,
+.mainSide.expandedSide .settingsBgIcon,
+.mainSide.expandedSide .soundControl {
+    padding: 0 4px
+}
+
+.footerTradeMob .nightMode,
+.hidden,
+.mainSide .nightMode,
+.showActivatedMobOdds,
+.soundControl .hasSound .OFF,
+.soundControl .noSound .ON {
+    display: none !important
+}
+
+.sideMenuDesktop .BOTTOMtop {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap
+}
+
+.expandedSide.sideMenuDesktop .BOTTOMtop {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap
+}
+
+.mainSide {
+    transition: width .3s ease-in;
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    border-right: 1px solid rgba(85, 85, 85, .4);
+    width: 75px;
+    z-index: 31;
+    background-color: rgba(2, 8, 13, .5)
+}
+
+.mainSide ul il {
+    font-weight: 300;
+    letter-spacing: .3px
+}
+
+.mainSide.expandedSide {
+    width: 260px;
+    text-align: center;
+    overflow-y: auto
+}
+
+.mainSide ul {
+    padding: 0;
+    margin: 0;
+    list-style-type: none
+}
+
+.mainSide .sideNav {
+    position: relative;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    padding: 0;
+    margin: 0
+}
+
+.mainSide ul .MSBtn {
+    display: inline-block;
+    padding: 14px 0;
+    color: #aaa;
+    width: 100%
+}
+
+.mainSide.expandedSide ul li.MSLi {
+    display: inline
+}
+
+.mainSide.expandedSide ul .MSLi .MSBtn {
+    width: auto;
+    padding: 3px 9px 7px;
+    margin: 5px 3px;
+    border-radius: 3px;
+    background-color: #1e1f21;
+    border: 2px solid transparent
+}
+
+.mainSide.expandedSide ul .MSLi .MSBtn.active,
+.mainSide.expandedSide ul .MSLi .MSBtn:hover {
+    border: 2px solid #565656;
+    background-color: #363636
+}
+
+#currentTrades .Closing:after,
+.CrLabel .CrRadio,
+.analysisToolsBody .itemTools img.LightM,
+.balanceDD .anItem .addToMainI,
+.chartsBx .pBtn .icn2,
+.lightMode .chartsBx .pBtn .icn1,
+.lightMode .chartsBx .pBtn.active .icn2,
+.lightMode .chartsBx .pBtn:focus .icn2,
+.lightMode .chartsBx .pBtn:hover .icn2,
+.lightMode .mainHeader .MainLogo .whiteLogo,
+.lightMode .nightMode .L .night,
+.mainSide.expandedSide ul .MSLi .MSBtn [class*=icon-],
+.mobSettings,
+.mobileBeforeExpand,
+.nightMode .R .checkbx,
+.toolsTxt.drawing::after {
+    display: none
+}
+
+.mainSide ul .MSBtn [class*=icon-] {
+    font-size: 22px
+}
+
+.mainSide ul .MSBtn .Text {
+    font-size: 11px;
+    display: block;
+    padding-top: 2px
+}
+
+.nightMode .L,
+.sideNav .expandIcons {
+    display: inline-block
+}
+
+.mainSide ul .MSBtn .expandIcons [class*=icon-] {
+    display: inline-block;
+    transition: .3s ease-in
+}
+
+.mainSide ul .MSBtn .expandIcons [class*=icon-]:first-child {
+    transform: translateX(6px)
+}
+
+.mainSide ul .MSBtn .expandIcons [class*=icon-]:last-child {
+    transform: translateX(-6px)
+}
+
+.mainSide ul .expandLi .MSBtn {
+    transition: background-color .3s ease-in, padding
+}
+
+.mainSide.expandedSide ul .expandLi .MSBtn,
+.updatingContestRank .inner,
+.updatingTopTrader .inner {
+    padding: 15px 0
+}
+
+.mainSide.expandedSide ul .MSBtn .Text {
+    display: inline-block;
+    vertical-align: middle;
+    float: right;
+    font-size: 14px;
+    padding-top: 3px
+}
+
+.mainSide.expandedSide ul .MSBtn .expandIcons {
+    vertical-align: middle;
+    float: right
+}
+
+.mainSide.expandedSide ul .MSBtn .expandIcons [class*=icon-]:first-child {
+    transform: translateX(19px)
+}
+
+.mainSide.expandedSide ul .MSBtn .expandIcons [class*=icon-]:last-child {
+    transform: translateX(-19px)
+}
+
+.footerTrade {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    left: 75px;
+    bottom: 0;
+    right: 0;
+    height: 50px;
+    border-top: 1px solid #313131;
+    background-color: #02080d;
+    z-index: unset;
+    transition: left .3s ease-in;
+    padding: 0 10px
+}
+
+.footerTrade.expandedSideFooter {
+    left: 260px
+}
+
+.footerTrade .chat {
+    padding: 5px 10px;
+    color: #fff
+}
+
+.footerTrade .chat .Text {
+    font-size: 12px;
+    display: block;
+    position: relative;
+    top: -2px
+}
+
+.fDate,
+.nightMode .R {
+    display: inline-block
+}
+
+.footerTrade .chat .chatCount {
+    font-size: 13px;
+    background-color: #e67e22;
+    color: #fff;
+    position: absolute;
+    top: 1px;
+    left: 8px;
+    padding: 2px;
+    border-radius: 50%;
+    display: inline-block;
+    min-width: 22px
+}
+
+.fDate {
+    color: #bbbbc5;
+    padding: 5px 10px;
+    float: left
+}
+
+.fDate .Btm .Tt {
+    font-weight: 200;
+    color: #aaa
+}
+
+.footerTrade .LeftF ul {
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 0
+}
+
+.footerTrade .LeftF ul li {
+    align-self: center;
+    color: #bbbbc5;
+    padding: 0 12px;
+    font-size: 11px
+}
+
+.footerTrade .LeftF .Lnk {
+    color: #bbbbc5
+}
+
+.footerTrade .RightF {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    font-size: 11px;
+    font-weight: 300;
+    color: #bbbbc5
+}
+
+.footerTrade .RightF .Lang,
+.footerTrade .RightF .fDate {
+    display: flex;
+    align-items: center;
+    flex-direction: row
+}
+
+.footerTrade .RightF .Lang {
+    padding: 0 5px;
+    display: none !important
+}
+
+.footerTrade .RightF .Lang .Txt {
+    padding: 0 5px
+}
+
+.footerTrade .RightF .Lang .Img {
+    height: 19px;
+    width: 19px
+}
+
+.Bold,
+.footerTrade .RightF .fDate .Btm {
+    font-weight: 700
+}
+
+.nightMode .R {
+    padding: 4px 6px;
+    font-size: 15px;
+    cursor: pointer
+}
+
+.selectCurrencies .Btn,
+.selectCurrencies .name {
+    font-size: 16px;
+    text-align: center;
+    float: left;
+    display: inline-block
+}
+
+.nightMode .R .Light {
+    position: relative;
+    color: #aaaab9
+}
+
+.nightMode .R .checkbx[checked=checked]+.Light [class*=icon-]:after {
+    content: "";
+    position: absolute;
+    left: -22%;
+    bottom: 50%;
+    width: 150%;
+    transform: rotate(-45deg);
+    border-top: 2px solid #aaaab9
+}
+
+.nightMode .R:hover .Light,
+.nightMode .R:hover .checkbx[checked=checked]+.Light:after {
+    color: #f5f5ff;
+    border-color: #f5f5ff
+}
+
+#mainBtns {
+    position: absolute;
+    top: 7px;
+    left: auto;
+    right: 210px;
+    width: 164px;
+    z-index: 29
+}
+
+#mainBtns button {
+    position: absolute;
+    left: 0;
+    top: 0;
+    background-color: #ff3b30;
+    padding: 8px 20px 5px 30px;
+    border-radius: 40px 0 0 40px;
+    font-size: 20px;
+    display: inline-block;
+    float: left;
+    text-align: center;
+    transition: .3s ease-in-out;
+    transform-origin: right center;
+    border: none;
+    outline: 0;
+    cursor: pointer
+}
+
+#mainBtns button:hover {
+    -webkit-transform: scale(1.1);
+    -moz-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    -o-transform: scale(1.1);
+    transform: scale(1.1);
+    z-index: 9
+}
+
+#mainBtns button .Text,
+#mainBtns button .Txt {
+    transform-origin: center bottom;
+    transition: .5s ease-out;
+    color: #fff;
+    display: block
+}
+
+#mainBtns.changeTBtnCondition button:hover {
+    -webkit-transform: scale(1.1) rotate(180deg);
+    -moz-transform: scale(1.1) rotate(180deg);
+    -ms-transform: scale(1.1) rotate(180deg);
+    -o-transform: scale(1.1) rotate(180deg);
+    transform: scale(1.1) rotate(180deg)
+}
+
+#mainBtns button .Txt {
+    font-size: 12px
+}
+
+#mainBtns button .icnAr {
+    transform-origin: center top;
+    transition: .5s ease-out
+}
+
+.changeTBtnCondition .Buy,
+.changeTBtnCondition .Sell {
+    transform: rotate(180deg)
+}
+
+.changeTBtnCondition button .Text {
+    transform: rotate(180deg) translate(0, -14px)
+}
+
+.changeTBtnCondition button .Txt {
+    transform: rotate(180deg) translate(0, 12px)
+}
+
+.changeTBtnCondition button .icnAr {
+    transform: rotate(180deg) translate(0, 8px)
+}
+
+#mainBtns .Buy {
+    transform-origin: left center;
+    background-color: #01b169;
+    padding: 8px 30px 5px 20px;
+    border-radius: 0 40px 40px 0;
+    left: 50%
+}
+
+#mainBtns .handler,
+.lightMode #mobile-bar #build-menu-button span,
+.lightMode #mobile-bar #build-menu-button span:after,
+.lightMode #mobile-bar #build-menu-button span:before,
+.selectAssets,
+.selectAssets .assest.active,
+.selectAssets .assest:hover {
+    background-color: #313131
+}
+
+#mainBtns .handler {
+    width: 22px;
+    height: 22px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin: -18px 0 0 -11px;
+    border-radius: 50%;
+    padding: 2px;
+    cursor: crosshair;
+    z-index: 16
+}
+
+#mainBtns .handler .inner {
+    display: block;
+    width: 18px;
+    height: 18px;
+    border: 2px solid #ccc;
+    position: relative;
+    border-radius: 50%
+}
+
+#mainBtns .handler .inner:after,
+#mainBtns .handler .inner:before {
+    display: block;
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 2px;
+    border-radius: 2px;
+    background-color: #ccc;
+    left: 2px;
+    top: 50%;
+    margin-top: -3px
+}
+
+#mainBtns .handler .inner:after {
+    margin-top: 1px
+}
+
+.currenciesWrap {
+    position: absolute;
+    left: 10px
+}
+
+.currenciesName {
+    font-size: 20px;
+    font-weight: 200;
+    color: #fff;
+    z-index: 19
+}
+
+.selectCurrencies {
+    cursor: pointer;
+    float: right;
+    position: relative;
+    z-index: 9;
+    padding: 10px 0 7px
+}
+
+.selectCurrencies .Btn {
+    border-radius: 4px;
+    height: 30px;
+    padding: 4px 6px 8px;
+    overflow: hidden;
+    color: #eee;
+    background-color: #00c853;
+    -webkit-transition: .1s;
+    -moz-transition: .1s;
+    -ms-transition: .1s;
+    -o-transition: .1s;
+    transition: .1s
+}
+
+.selectCurrencies .Btn [class*=icon-] {
+    margin-right: 2px
+}
+
+.selectCurrencies .Btn .Text {
+    font-size: 13px;
+    position: relative;
+    top: -2px
+}
+
+.selectCurrencies .name {
+    color: #eee;
+    padding: 3px 0;
+    width: 85px
+}
+
+.selectAssets {
+    position: absolute;
+    left: 0;
+    top: 55px;
+    right: 0;
+    width: 100%;
+    border-top: 1px solid #666;
+    border-bottom: 1px solid #666;
+    color: #eee;
+    z-index: 9999;
+    max-height: calc(100% - 80px);
+    overflow-y: auto
+}
+
+.selectAssets .Inner {
+    position: relative;
+    padding: 10px 43px 10px 103px
+}
+
+.selectAssets .Inner .closeAsset {
+    position: absolute;
+    font-size: 30px;
+    top: 4px;
+    right: 8px;
+    color: #ddd
+}
+
+.selectAssets .Label {
+    float: left;
+    display: inline-block;
+    padding: 20px 15px 20px 10px;
+    height: 54px;
+    overflow: hidden;
+    position: absolute;
+    top: 5px;
+    left: 15px
+}
+
+.selectAssets .assest {
+    float: left;
+    display: inline-block;
+    padding: 4px 50px 0 10px;
+    border: 1px solid #888;
+    background-color: #333;
+    color: #fff;
+    border-radius: 4px;
+    position: relative;
+    margin: 3px;
+    transition: .15s;
+    cursor: pointer
+}
+
+#closedTrades li,
+#currentTrades .Closing {
+    transition: .2s;
+    cursor: pointer
+}
+
+.selectAssets .assest.active:hover {
+    background-color: #666
+}
+
+.selectAssets .assest .Name {
+    display: block;
+    font-size: 15px
+}
+
+.selectAssets .assest .profit {
+    display: block;
+    font-size: 19px;
+    color: #1abc9c;
+    position: relative;
+    top: -8px;
+    margin-bottom: -9px
+}
+
+.selectAssets .assest [class*=icon-] {
+    position: absolute;
+    top: 3px;
+    right: 6px;
+    font-size: 18px;
+    color: #bbb
+}
+
+.ClOrderLightBx .settingsBg .Inner::-webkit-scrollbar {
+    height: 4px !important;
+    border-radius: 4px;
+    border: none;
+    background-color: transparent
+}
+
+.ClOrderLightBx .settingsBg .Inner::-webkit-scrollbar-thumb {
+    border: none;
+    background-color: rgba(255, 255, 255, .1)
+}
+
+.ClOrderLightBx .settingsBg .Inner {
+    overflow-y: hidden
+}
+
+.ClOrderLightBx.analysisToolsModal .Inner {
+    max-height: 800px;
+    overflow-y: auto;
+    position: relative;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%
+}
+
+.changePairBg,
+.netLowSpeedBg,
+.selectAssetsBackground,
+.settingsBgBackground {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1100;
+    display: none;
+    background-color: rgba(0, 0, 0, .5)
+}
+
+.bgImgCarousel {
+    width: 100%;
+    height: 80px;
+    position: relative;
+    padding: 10px;
+    overflow: hidden;
+    border-bottom: 1px solid #333
+}
+
+.bgImgCarousel .Inner {
+    height: 100px;
+    white-space: nowrap;
+    overflow-x: scroll;
+    overflow-y: hidden
+}
+
+.bgImgCarousel img {
+    display: inline-block;
+    height: 60px;
+    width: 90px;
+    margin: 0 5px;
+    cursor: pointer
+}
+
+.bgImgCarousel .next,
+.bgImgCarousel .prev {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 80px;
+    border: none;
+    border-right: 1px solid rgba(200, 200, 200, .75);
+    background-color: rgba(200, 200, 200, .25);
+    color: #fff;
+    width: 50px;
+    font-size: 34px;
+    text-align: center;
+    line-height: 80px;
+    cursor: pointer;
+    transition: .2s
+}
+
+.settingsBg .displaySet,
+.settingsBg .nightMode,
+.settingsBg .noBg {
+    color: #ccc;
+    padding: 10px;
+    text-align: center;
+    display: inline-block
+}
+
+.bgImgCarousel .next {
+    border-left: 1px solid rgba(200, 200, 200, .75);
+    left: auto;
+    right: 0
+}
+
+.bgImgCarousel .next:active,
+.bgImgCarousel .prev:active {
+    background-color: rgba(200, 200, 200, .7)
+}
+
+.setHT {
+    color: #eee;
+    font-weight: 400
+}
+
+.bgSetBWrap {
+    margin-top: 10px;
+    text-align: center
+}
+
+.settingsBg .nightMode .L {
+    display: block;
+    margin-top: -5px;
+    position: relative;
+    top: 3px
+}
+
+.settingsBg .nightMode .L .light,
+.settingsBg .nightMode .L .night,
+.settingsBg .noBg h4 {
+    font-size: 13px;
+    font-weight: 300;
+    margin: 0 0 8px
+}
+
+.settingsBg .nightMode .R {
+    margin-top: 5px
+}
+
+.settingsBg .noBg button {
+    font-size: 14px;
+    font-weight: 300;
+    display: inline-block;
+    background-color: #e67e22;
+    border: 1px solid #ddd;
+    padding: 6px 15px;
+    color: #fff;
+    border-radius: 3px;
+    cursor: pointer
+}
+
+.settingsBg .noBg button:hover {
+    background-color: #d35400
+}
+
+.settingsBg .noBg.reset button {
+    background-color: #34495e
+}
+
+.settingsBg .noBg.reset button:hover {
+    background-color: #2c3e50
+}
+
+.settingsBg .displaySet {
+    position: relative
+}
+
+.settingsBg .displaySet h4 {
+    margin: 0 0 10px;
+    font-size: 13px;
+    font-weight: 300
+}
+
+.settingsBg .displaySet .showOpacity {
+    position: absolute;
+    top: 10px;
+    right: 30px;
+    background-color: rgba(0, 0, 0, .9);
+    border: 1px solid #e67e22;
+    color: #e67e22;
+    padding: 5px 15px;
+    font-size: 16px;
+    display: none;
+    width: 70px;
+    text-align: center
+}
+
+#sliderTransparency {
+    width: 110px;
+    display: inline-block;
+    position: relative;
+    height: 18px;
+    padding: 6px 0;
+    margin-left: 9px
+}
+
+#sliderTransparency .paBar {
+    border: 1px solid #aaa;
+    background: #fff;
+    color: #313131;
+    height: 6px;
+    border-radius: 6px
+}
+
+#sliderTransparency .paRange {
+    border-radius: 6px;
+    width: 0;
+    margin-top: -1px;
+    height: 6px;
+    background-color: #888
+}
+
+#sliderTransparency .paHandle {
+    width: 18px;
+    height: 18px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    cursor: pointer;
+    border-radius: 50%;
+    outline: 0;
+    box-shadow: none;
+    background-color: #e67e22;
+    border-color: #e67e22
+}
+
+.TransparencyTxt {
+    position: relative;
+    top: -5px
+}
+
+.settingsBg .closeSection {
+    position: absolute;
+    font-size: 20px;
+    top: -37px;
+    right: 4px;
+    color: #ddd;
+    border: none;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .8);
+    background-color: #ff3b30;
+    padding: 6px;
+    cursor: pointer;
+    border-radius: 5px;
+    z-index: 9
+}
+
+.ClOrderLightBx .closeDetOrder:active,
+.ClOrderLightBx .closeDetOrder:hover,
+.settingsBg .closeSection:hover {
+    background-color: #c44133
+}
+
+.toggledSideWrap {
+    position: relative;
+    margin-top: 15px;
+    flex: 1;
+    width: 100%;
+    overflow-x: hidden
+}
+
+.historyBx {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    z-index: 1002;
+    background-color: transparent;
+    color: #fff;
+    padding: 10px;
+    overflow: hidden;
+    overflow-y: auto;
+    display: block;
+    overflow: -moz-scrollbars-none;
+    -ms-overflow-style: none
+}
+
+.historyBx#sideTradeHistory {
+    width: calc(100% + 8px);
+    padding: 0 6px 0 0
+}
+
+.mobileHamIn .historyBx.sideTradeHistoryCl {
+    width: calc(100% + 8px);
+    padding-right: 6px
+}
+
+.toggledSideWrap {
+    overflow: -moz-scrollbars-none;
+    -ms-overflow-style: none
+}
+
+.toggledSideWrap::-webkit-scrollbar {
+    width: 0 !important;
+    border: none;
+    background-color: transparent
+}
+
+.toggledSideWrap::-webkit-scrollbar-thumb {
+    width: 0 !important;
+    border: none;
+    background-color: transparent
+}
+
+.historyBx .TOP,
+.top10 li {
+    border-bottom: 1px solid #313131
+}
+
+.historyBx .TOP {
+    position: relative;
+    font-size: 16px;
+    font-weight: 200;
+    padding-bottom: 8px
+}
+
+.expandedSide .historyBx#contestResult {
+    padding-right: 12px
+}
+
+.expandedSide .historyBx#contestResult .TOP {
+    padding: 8px 0 5px;
+    text-align: center
+}
+
+.historyBx .CLOSE {
+    position: absolute;
+    top: 11px;
+    right: 10px;
+    cursor: pointer;
+    font-size: 20px;
+    z-index: 99
+}
+
+.historyBx#contestResult .CLOSE {
+    top: -5px;
+    right: -5px
+}
+
+.historyBx ul#currentTrades.padClOCl {
+    padding-bottom: 25px
+}
+
+.historyBx ul {
+    margin-top: 2px
+}
+
+.historyBx ul li {
+    padding: 5px 0;
+    font-size: 11px;
+    perspective: 600px
+}
+
+.historyBx ul li .divIn {
+    -webkit-transform-origin: center top;
+    -ms-transform-origin: center top;
+    transform-origin: center top;
+    display: block;
+    overflow: hidden
+}
+
+.historyBx ul li.animate3D .divIn {
+    -webkit-animation-name: animate3D;
+    animation-name: animate3D;
+    -webkit-animation-duration: .3s;
+    animation-duration: .3s;
+    -webkit-animation-timing-function: ease-in-out;
+    animation-timing-function: ease-in-out;
+    -webkit-animation-iteration-count: 1;
+    animation-iteration-count: 1
+}
+
+.historyBx ul#top10Trades li.animate3D .divIn {
+    -webkit-animation-name: animate3D2;
+    animation-name: animate3D2
+}
+
+@-webkit-keyframes blur-effect {
+    0% {
+        filter: blur(2px);
+        -webkit-filter: blur(2px);
+        -moz-filter: blur(2px);
+        -o-filter: blur(2px);
+        -ms-filter: blur(2px)
+    }
+    100% {
+        filter: blur(0);
+        -webkit-filter: blur(0);
+        -moz-filter: blur(0);
+        -o-filter: blur(0);
+        -ms-filter: blur(0)
+    }
+}
+
+@keyframes blur-effect {
+    0% {
+        filter: blur(2px);
+        -webkit-filter: blur(2px);
+        -moz-filter: blur(2px);
+        -o-filter: blur(2px);
+        -ms-filter: blur(2px)
+    }
+    100% {
+        filter: blur(0);
+        -webkit-filter: blur(0);
+        -moz-filter: blur(0);
+        -o-filter: blur(0);
+        -ms-filter: blur(0)
+    }
+}
+
+@-webkit-keyframes animate3D {
+    30% {
+        filter: blur(3px);
+        -webkit-filter: blur(3px);
+        -webkit-transform: rotateX(15deg);
+        transform: rotateX(15deg)
+    }
+    70% {
+        -webkit-transform: rotateX(-10deg);
+        transform: rotateX(-10deg)
+    }
+    100% {
+        filter: blur(0);
+        -webkit-filter: blur(0);
+        -webkit-transform: rotateX(0);
+        transform: rotateX(0)
+    }
+}
+
+@keyframes animate3D {
+    30% {
+        filter: blur(3px);
+        -webkit-filter: blur(3px);
+        -webkit-transform: rotateX(15deg);
+        transform: rotateX(15deg)
+    }
+    70% {
+        -webkit-transform: rotateX(-10deg);
+        transform: rotateX(-10deg)
+    }
+    100% {
+        filter: blur(0);
+        -webkit-filter: blur(0);
+        -webkit-transform: rotateX(0);
+        transform: rotateX(0)
+    }
+}
+
+@-webkit-keyframes animate3D2 {
+    30% {
+        filter: blur(3px);
+        -webkit-filter: blur(3px);
+        -webkit-transform: rotateX(10deg);
+        transform: rotateX(10deg)
+    }
+    70% {
+        -webkit-transform: rotateX(-6deg);
+        transform: rotateX(-6deg)
+    }
+    100% {
+        filter: blur(0);
+        -webkit-filter: blur(0);
+        -webkit-transform: rotateX(0);
+        transform: rotateX(0)
+    }
+}
+
+@keyframes animate3D2 {
+    30% {
+        filter: blur(3px);
+        -webkit-filter: blur(3px);
+        -webkit-transform: rotateX(10deg);
+        transform: rotateX(10deg)
+    }
+    70% {
+        -webkit-transform: rotateX(-6deg);
+        transform: rotateX(-6deg)
+    }
+    100% {
+        filter: blur(0);
+        -webkit-filter: blur(0);
+        -webkit-transform: rotateX(0);
+        transform: rotateX(0)
+    }
+}
+
+.historyBx ul li.animated {
+    -webkit-animation-name: wobble-bottom;
+    animation-name: wobble-bottom;
+    -webkit-animation-duration: 1s;
+    animation-duration: 1s;
+    -webkit-animation-timing-function: ease-in-out;
+    animation-timing-function: ease-in-out;
+    -webkit-animation-iteration-count: 1;
+    animation-iteration-count: 1
+}
+
+@-webkit-keyframes wobble-bottom {
+    20% {
+        -webkit-transform: skew(8deg);
+        transform: skew(8deg)
+    }
+    40% {
+        -webkit-transform: skew(-6deg);
+        transform: skew(-6deg)
+    }
+    60% {
+        -webkit-transform: skew(4deg);
+        transform: skew(4deg)
+    }
+    80% {
+        -webkit-transform: skew(-2deg);
+        transform: skew(-2deg)
+    }
+    100% {
+        -webkit-transform: skew(0);
+        transform: skew(0)
+    }
+}
+
+@keyframes wobble-bottom {
+    20% {
+        -webkit-transform: skew(8deg);
+        -ms-transform: skew(8deg);
+        transform: skew(8deg)
+    }
+    40% {
+        -webkit-transform: skew(-6deg);
+        -ms-transform: skew(-6deg);
+        transform: skew(-6deg)
+    }
+    60% {
+        -webkit-transform: skew(4deg);
+        -ms-transform: skew(4deg);
+        transform: skew(4deg)
+    }
+    80% {
+        -webkit-transform: skew(-2deg);
+        -ms-transform: skew(-2deg);
+        transform: skew(-2deg)
+    }
+    100% {
+        -webkit-transform: skew(0);
+        -ms-transform: skew(0);
+        transform: skew(0)
+    }
+}
+
+#closedTrades li:hover {
+    transform: scale(1.05)
+}
+
+#closedTrades li:active {
+    transform: scale(1)
+}
+
+.historyBx ul li .Top {
+    position: relative;
+    padding: 7px 9px 0 11px
+}
+
+.historyBx ul li .Bottom .disBlock {
+    color: rgba(255, 255, 255, .7);
+    display: block;
+    margin-bottom: -5px
+}
+
+.historyBx ul .left {
+    position: relative;
+    text-align: right
+}
+
+.historyBx ul .Top .left {
+    font-size: 12px
+}
+
+.historyBx ul .right {
+    position: relative;
+    text-align: center
+}
+
+.historyBx ul .center {
+    position: relative;
+    text-align: left
+}
+
+.historyBx ul .center .pair {
+    font-size: 12px;
+    display: block;
+    position: relative;
+    margin-top: -1px;
+    bottom: -1px
+}
+
+.historyBx ul .clock,
+.historyBx ul .date,
+.historyBx ul .pair {
+    color: #f9f9f9
+}
+
+.historyBx ul .center .type,
+.historyBx ul .left .date,
+.historyBx ul .right .traded {
+    display: block;
+    opacity: .7
+}
+
+.historyBx .orderResProg .result.Profit,
+.historyBx ul .center .Profit,
+.historyBx ul .right .Profit {
+    color: #01b169
+}
+
+.historyBx .orderResProg .result.damage,
+.historyBx ul .center .damage,
+.historyBx ul .right .damage {
+    color: #ff3b30
+}
+
+#currentTrades li {
+    position: relative;
+    height: 88px
+}
+
+#currentTrades li .progress {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    max-width: 100%;
+    transition: .3s;
+    background-color: #2b2b2b
+}
+
+#currentTrades li .progress span {
+    position: absolute;
+    width: 100%;
+    height: 0;
+    bottom: 0;
+    left: 0;
+    border-top: 1px solid rgba(255, 164, 18, .6)
+}
+
+.closedTradesHeader,
+.currentTradesHeader,
+.topTradesHeader {
+    padding: 8px 10px 3px;
+    font-size: 18px;
+    font-weight: 200;
+    text-align: center;
+    border-top: 1px solid #666;
+    position: relative;
+    top: -1px
+}
+
+.closedTradesHeader,
+.currentTradesHeader {
+    top: 0;
+    border-top: 0;
+    padding: 0 10px;
+    height: 22px;
+    display: block;
+    overflow: hidden
+}
+
+.historyBx .theAnchor {
+    color: #fff;
+    font-size: 20px;
+    padding: 5px 15px 0 0;
+    text-align: center
+}
+
+.topTradesHeader {
+    display: block;
+    border: none;
+    position: relative
+}
+
+.updatingContestRank,
+.updatingTopTrader {
+    position: absolute;
+    background-color: rgba(20, 20, 20, .82);
+    color: #fff;
+    text-align: center;
+    font-size: 18px;
+    left: 0;
+    top: 100%;
+    width: 100%;
+    margin-top: 3px;
+    z-index: 5;
+    display: none
+}
+
+.closedTradesHeader .Bttm,
+.currentTradesHeader .Bttm,
+.topTradesHeader .Bttm {
+    font-size: 90%;
+    color: #ccc;
+    margin-top: 0
+}
+
+.closedTradesHeader .Bttm,
+.currentTradesHeader .Bttm {
+    padding: 0;
+    font-size: 13px;
+    text-align: left;
+    position: relative
+}
+
+.closedTradesHeader .Bttm:after,
+.currentTradesHeader .Bttm:after {
+    content: "";
+    display: block;
+    position: absolute;
+    top: 50%;
+    left: 90px;
+    right: 6px;
+    border-top: 1px solid rgba(255, 255, 255, .15)
+}
+
+.currentTradesHeader .Bttm:after {
+    left: 120px
+}
+
+#currentTrades .Closing,
+.balanceDD .isLoading {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100% !important;
+    background-color: rgba(0, 0, 0, .8);
+    z-index: 9
+}
+
+#currentTrades .Closing {
+    display: block;
+    opacity: 0
+}
+
+#currentTrades .Closing:before,
+.balanceDD .isLoading:before {
+    display: block;
+    content: "is closing";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 100%;
+    text-align: center;
+    color: rgba(255, 255, 255, .85);
+    font-size: 15px;
+    z-index: 9;
+    margin-top: -11px;
+    padding-right: 50px
+}
+
+.balanceDD .isLoading:before {
+    content: "Loading data";
+    margin-top: -13px;
+    padding-right: 73px
+}
+
+#currentTrades .contestClosing:before {
+    content: "Close the position"
+}
+
+#currentTrades .isClosingInner:before {
+    content: "is closing"
+}
+
+#currentTrades .Closing:after,
+.balanceDD .isLoading:after {
+    display: block;
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    margin: -20px 0 0 15px;
+    border: 6px solid rgba(250, 250, 250, .2);
+    border-top-color: #01b169;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: 2s ease-in-out infinite loaderOrder
+}
+
+@-webkit-keyframes loaderOrder {
+    0% {
+        -webkit-transform: rotate(0);
+        border-top-color: #01b169
+    }
+    50% {
+        border-top-color: #ff3b30
+    }
+    100% {
+        -webkit-transform: rotate(360deg);
+        border-top-color: #01b169
+    }
+}
+
+@keyframes loaderOrder {
+    0% {
+        transform: rotate(0);
+        border-top-color: #01b169
+    }
+    50% {
+        border-top-color: #ff3b30
+    }
+    100% {
+        transform: rotate(360deg);
+        border-top-color: #01b169
+    }
+}
+
+#closedTrades .firstEl,
+#currentTrades .firstEl,
+.slide1-enter,
+.slide1-leave-to {
+    height: 0;
+    overflow: hidden
+}
+
+#closedTrades.mobileClosedOrders .firstEl,
+#currentTrades.mobileClosedOrders .firstEl {
+    height: auto
+}
+
+#closedTrades .firstEl.newAdded,
+#currentTrades .firstEl.newAdded {
+    transition: .3s;
+    height: 79px
+}
+
+@-webkit-keyframes newNowAdded {
+    0% {
+        opacity: 0
+    }
+    100% {
+        opacity: 1
+    }
+}
+
+@keyframes newNowAdded {
+    0% {
+        opacity: 0
+    }
+    100% {
+        opacity: 1
+    }
+}
+
+.top10 {
+    display: block;
+    margin: 10px 0;
+    padding: 0
+}
+
+.top10 li {
+    display: block
+}
+
+.top10 li .divIn {
+    display: flex !important;
+    flex: 1;
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center
+}
+
+.historyBx li .divIn .Top .pair,
+.top10 li .divIn>* {
+    display: inline-flex
+}
+
+.top10 li .divIn>* {
+    align-self: stretch;
+    justify-content: center;
+    flex-direction: column
+}
+
+.top10 .No {
+    color: #ffa412;
+    font-size: 25px;
+    width: 26px;
+    text-align: center;
+    position: relative;
+    font-weight: 300
+}
+
+.top10 .NP {
+    display: inline-block;
+    padding: 0 9px
+}
+
+.top10 .NP .name {
+    display: block;
+    font-size: 14px
+}
+
+.top10 .NP .profit {
+    display: block;
+    font-size: 16px;
+    color: #16a085
+}
+
+.text-right {
+    text-align: right
+}
+
+#suggestMob,
+.Stages .s1.text-center,
+.balanceDD .pBm .Ib,
+.chartsBxInner,
+.contestModeC,
+.fullScreen,
+.loaderBg .Inner,
+.mobileRightHam .historyBx.contestResultBx>.TOP,
+.myTempAlert,
+.suggestForm,
+.text-center {
+    text-align: center
+}
+
+.historyBx .seeRanks {
+    display: inline-block;
+    margin: 10px 0;
+    color: #fff;
+    border-radius: 4px;
+    transition: .3s
+}
+
+.changePair,
+.netLowSpeed {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 600px;
+    max-width: 90%;
+    background-color: #eee;
+    padding: 10px 15px
+}
+
+.loaderBg {
+    position: fixed;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #333 !important;
+    z-index: 999999
+}
+
+.loading-bar,
+.loading-dash {
+    height: 10px;
+    display: inline-block
+}
+
+.loaderBg .Inner {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    margin-top: -75px
+}
+
+.loaderBg .Text,
+.loaderBg .Text2 {
+    margin: 0;
+    display: block;
+    color: #fff
+}
+
+.loaderBg .Text {
+    padding: 5px 0;
+    font-size: 18px;
+    font-weight: 300
+}
+
+.loaderBg .Text2 {
+    padding: 0 0 15px;
+    font-size: 26px;
+    font-weight: 400
+}
+
+#loadingChart,
+#receivingBankLoader {
+    background-image: url("../media/img/backgrounds/traderoom/bg/load-bg.jpg");
+    background-position: center center;
+    background-size: cover
+}
+
+#changingPairLoader {
+    position: absolute !important;
+    z-index: 30 !important
+}
+
+.loading-bar {
+    position: relative;
+    left: 5px;
+    width: 230px
+}
+
+.loading-dash {
+    background: #fff;
+    position: absolute;
+    width: 10px;
+    left: 0;
+    border-radius: 50px;
+    opacity: 0;
+    transform: scale(.7)
+}
+
+@keyframes move1 {
+    0% {
+        opacity: 0
+    }
+    20% {
+        opacity: 1
+    }
+    60% {
+        transform: scale(.7) translateX(190px)
+    }
+    100% {
+        transform: scale(.7) translateX(300px);
+        opacity: 0
+    }
+}
+
+@keyframes move2 {
+    0% {
+        opacity: 0
+    }
+    20% {
+        opacity: 1
+    }
+    57% {
+        transform: scale(.7) translateX(185px)
+    }
+    100% {
+        transform: scale(.7) translateX(290px);
+        opacity: 0
+    }
+}
+
+@keyframes move3 {
+    0% {
+        opacity: 0
+    }
+    20% {
+        opacity: 1
+    }
+    54% {
+        transform: scale(.7) translateX(180px)
+    }
+    100% {
+        transform: scale(.7) translateX(280px);
+        opacity: 0
+    }
+}
+
+.loading-bar .loading-dash:first-child {
+    animation: 3s cubic-bezier(0.69, 0.15, 0.55, 0.8) infinite move1
+}
+
+.loading-bar .loading-dash:nth-child(2) {
+    animation: 3s cubic-bezier(0.69, 0.15, 0.55, 0.8) .4s infinite move2
+}
+
+.loading-bar .loading-dash:nth-child(3) {
+    animation: 3s cubic-bezier(0.69, 0.15, 0.55, 0.8) .8s infinite move3
+}
+
+.loadingLogo {
+    display: inline-block;
+    width: 96px;
+    height: 72px;
+    position: relative
+}
+
+.fullScreen,
+ul#top10Trades li .TopT .avatar img {
+    width: 40px;
+    height: 40px
+}
+
+.loadingLogo>div {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size: 100% auto
+}
+
+.loadingLogo .first {
+    background-image: url("../media/img/backgrounds/traderoom/bg/logo-grey.png");
+    animation: 4s cubic-bezier(0.69, 0.15, 0.55, 0.8) forwards filling1
+}
+
+.loadingLogo .last,
+.loadingLogo .mainLogo {
+    background-image: url("../media/img/backgrounds/traderoom/bg/logo-red.png")
+}
+
+.loadingLogo .last {
+    height: 0%;
+    animation: 4s cubic-bezier(0.69, 0.15, 0.55, 0.8) forwards filling2
+}
+
+.loadingLogo .mainLogo {
+    height: 100%;
+    opacity: 0;
+    transition: .1s 5s;
+    opacity: 1
+}
+
+@keyframes filling1 {
+    99.99% {
+        opacity: 1
+    }
+    100% {
+        opacity: 0
+    }
+}
+
+@keyframes filling2 {
+    0% {
+        height: 0%
+    }
+    50% {
+        height: 40%
+    }
+    85% {
+        height: 75%
+    }
+    100% {
+        height: 100%
+    }
+}
+
+#messagesBox {
+    position: fixed;
+    top: 55px;
+    left: 50%;
+    width: 400px;
+    margin-left: -200px;
+    z-index: 100000
+}
+
+.myTempAlert {
+    background-color: rgba(194, 18, 52, .8);
+    padding: 10px 15px;
+    color: #fff;
+    border-radius: 5px;
+    margin-top: 10px;
+    display: none;
+    opacity: 0;
+    transition: opacity .3s
+}
+
+.contestModeC {
+    color: #00c853
+}
+
+.contestModeC .Top {
+    font-size: 90%;
+    position: relative;
+    top: -5px
+}
+
+.descriptionTime {
+    display: block;
+    font-size: 115%;
+    position: relative;
+    top: -7px;
+    color: #aaa
+}
+
+.contestModeC .Btm {
+    position: relative;
+    top: -22px
+}
+
+.pull-right {
+    float: right
+}
+
+.pull-left {
+    float: left
+}
+
+.historyBx .seeRanks {
+    background-color: #00c853;
+    padding: 6px 15px 5px
+}
+
+.refreshContestRank {
+    display: inline-block;
+    margin: 9px 10px 8px 0;
+    padding: 5px 7px;
+    color: #fff;
+    font-size: 24px;
+    border-radius: 4px;
+    background-color: #16a085;
+    transition: .3s
+}
+
+.CloseSubmit,
+.chartsBx .pBtn,
+.fullScreen {
+    transition: .3s ease-in-out
+}
+
+.refreshContestRank:active,
+.refreshContestRank:hover {
+    background-color: #127f69
+}
+
+.refreshContestRank.refreshingResult:before,
+.rotating {
+    -webkit-animation: 1.5s linear infinite rotating;
+    -moz-animation: 1.5s linear infinite rotating;
+    -ms-animation: rotating 1.5s linear infinite;
+    -o-animation: 1.5s linear infinite rotating;
+    animation: 1.5s linear infinite rotating
+}
+
+.fullScreen {
+    float: right;
+    display: inline-block;
+    color: #bbb;
+    line-height: 40px;
+    font-size: 22px;
+    margin: 5px;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    position: relative;
+    z-index: 1001
+}
+
+.fullScreen:active,
+.fullScreen:hover {
+    background-color: rgba(255, 255, 255, .7);
+    color: #333
+}
+
+.chartsBx {
+    position: absolute;
+    left: 85px;
+    top: 3px;
+    font-size: 30px;
+    font-weight: 200;
+    color: #fff;
+    z-index: 19
+}
+
+.chartsBx button img {
+    width: 17px;
+    height: 17px
+}
+
+.chartsBx .pBtn {
+    display: inline-block;
+    padding: 3px 4px 4px;
+    color: #bbb;
+    font-size: 15px;
+    margin: 7px 0 2px -1px;
+    border: 1px solid #777;
+    background-color: transparent;
+    cursor: pointer;
+    position: relative;
+    vertical-align: top;
+    border-radius: 3px
+}
+
+.chartsBx .pBtn.active,
+.chartsBx .pBtn:focus,
+.chartsBx .pBtn:hover {
+    border-color: #00838f;
+    background-color: #00838f !important;
+    color: #fff
+}
+
+.chartsBx .pBtn.changePeriodTime {
+    padding: 4.5px 5px 2.5px 4px
+}
+
+.changePeriodTime.pBtn [class^=icon-] {
+    position: relative;
+    top: -1px;
+    right: -1px
+}
+
+.chartsBx .pBtn.Time span {
+    font-size: 12px;
+    position: relative;
+    top: -2px
+}
+
+.chartsBxInner {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 46px;
+    z-index: 100;
+    padding: 0;
+    border: 1px solid #313131;
+    box-shadow: 0 0 5px rgba(255, 255, 255, .25);
+    background-color: rgba(0, 0, 0, .85)
+}
+
+.chartsBxInner .pBtn {
+    font-size: 15px;
+    margin-top: 12px;
+    padding: 3px 7px
+}
+
+.disabled {
+    opacity: .75;
+    cursor: no-drop !important
+}
+
+.CloseSubmit {
+    padding: 7px 22px;
+    cursor: pointer;
+    background-color: #4cb050;
+    border: none;
+    border-radius: 5px;
+    color: #eee;
+    font-size: 16px
+}
+
+.CloseSubmit:focus,
+.CloseSubmit:hover {
+    background-color: #38943c
+}
+
+.ClOrderLightBx .Inner .Footer {
+    padding: 10px 15px;
+    color: #eee
+}
+
+.ClOrderLightBx .Inner .Footer .Ti {
+    font-size: 14px;
+    margin: 5px;
+    padding-right: 12px
+}
+
+.lightMode,
+.lightMode #build-menu-page,
+.lightMode .pa-select ul li:hover,
+.lightMode body {
+    background-color: #fff
+}
+
+.lightMode .mainHeader {
+    background-color: rgba(226, 226, 226, .6);
+    border-bottom: 1px solid rgba(85, 85, 85, .4)
+}
+
+.lightMode .mainSide {
+    background-color: rgba(226, 226, 226, .3)
+}
+
+.lightMode .chartsOut .chart .before2 {
+    background-image: linear-gradient(transparent 55%, #e9e9e9 100%)
+}
+
+.CrLabel .CrRadio:checked~.Txt,
+.CrLabel .CrRadio:checked~.Txt2,
+.lightMode .Balance,
+.lightMode .Balance .Btm,
+.lightMode .Balance .BtmM .BBB,
+.lightMode .amountBx.hBox1 .hBody .Text,
+.lightMode .beforeChoice .Title,
+.lightMode .closedTradesHeader .Bttm,
+.lightMode .currentTradesHeader .Bttm,
+.lightMode .fDate,
+.lightMode .footerBtnSMob .fullScreen,
+.lightMode .footerTrade .LeftF .Lnk,
+.lightMode .footerTrade .LeftF ul li,
+.lightMode .footerTrade .chat,
+.lightMode .footerTrade .historyInTouch,
+.lightMode .footerTradeMob .chat,
+.lightMode .footerTradeMob .soundBtn,
+.lightMode .fullScreen,
+.lightMode .hBox1 .Inner,
+.lightMode .historyBx,
+.lightMode .historyBx .theAnchor,
+.lightMode .historyBx ul .clock,
+.lightMode .historyBx ul .date,
+.lightMode .historyBx ul .pair,
+.lightMode .historyBx ul li .Bottom .disBlock,
+.lightMode .mainSide ul .MSBtn,
+.lightMode .nightMode,
+.lightMode .oddsDescription.resultPublished .item .Right,
+.lightMode .oddsHead,
+.lightMode .pa-select button,
+.lightMode .profitBx .Inner .Btm,
+.lightMode .profitBx .Right,
+.lightMode .resultCoin .Note,
+.lightMode .selectAssets .assest.active,
+.lightMode .selectAssets .assest:hover,
+.lightMode .selectCurrencies .name,
+.lightMode .settingsBgIcon,
+.lightMode .settingsBgIcon .mobSettings,
+.lightMode .settingsBgIcon:active,
+.lightMode .settingsBgIcon:focus,
+.lightMode .settingsBgIcon:hover,
+.lightMode .sideMenuDesktop .settingsBgIcon button,
+.lightMode .sideMenuDesktop .soundControl button,
+.lightMode .topTradesHeader .Bttm {
+    color: #313131
+}
+
+.lightMode .build-menu-open #mobile-bar #build-menu-button span {
+    background-color: transparent
+}
+
+.lightMode .accountName .Text:after {
+    border-top: 8px solid #313131
+}
+
+.lightMode .chart1 {
+    background-color: transparent !important
+}
+
+.lightMode .footerTrade {
+    background-color: rgba(226, 226, 226, .6);
+    border-top: 1px solid rgba(85, 85, 85, .4)
+}
+
+.lightMode .chartsBx .pBtn,
+.lightMode .currenciesWrap .currenciesName,
+.lightMode .currenciesWrap .plusIcnCurr {
+    color: #313131;
+    border-color: #313131
+}
+
+.lightMode .chartsBx button,
+.lightMode .currenciesWrap span {
+    background-color: #e2e2e2 !important
+}
+
+.lightMode .currenciesWrap .currenciesName:focus,
+.lightMode .currenciesWrap .currenciesName:hover,
+.lightMode .currenciesWrap .plusIcnCurr:focus,
+.lightMode .currenciesWrap .plusIcnCurr:hover {
+    color: #fff;
+    border-color: #00838f;
+    background-color: #00838f
+}
+
+.lightMode .footerTrade .chat:hover {
+    background-color: #00c853;
+    color: #eee
+}
+
+.lightMode .closedTradesHeader .Bttm:after,
+.lightMode .currentTradesHeader .Bttm:after,
+.lightMode .topTradesHeader .Bttm:after {
+    border-top-color: #ccc
+}
+
+.lightMode #currentTrades li .progress {
+    background-color: #ccc
+}
+
+.lightMode .selectAssets {
+    border-bottom: 1px solid #666
+}
+
+.lightMode .selectAssets .assest,
+.lightMode .subAccountName {
+    background-color: #313131;
+    border-color: #313131
+}
+
+.lightMode .sideMenuDesktop .BOTTOMbtm button {
+    color: #313131;
+    background-color: transparent
+}
+
+.lightMode .leftHead .LFIn>.Tp,
+.lightMode .leftHead .logoutOut .logOut,
+.lightMode .leftHead .logoutOut .logOut .txt {
+    color: #777
+}
+
+.lightMode .accountName .img:before {
+    background-color: #e2e2e2
+}
+
+.lightMode .pa-select ul {
+    background-color: rgba(238, 238, 238, .85)
+}
+
+.lightMode ::-webkit-scrollbar {
+    border-color: #aaa
+}
+
+.lightMode ::-webkit-scrollbar-thumb {
+    background-color: rgba(0, 0, 0, .1);
+    border-color: #aaa
+}
+
+.lightMode ::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(0, 0, 0, .2)
+}
+
+.lightMode #currentTrades .Closing {
+    background-color: rgba(250, 250, 250, .78)
+}
+
+.lightMode #currentTrades .Closing:before {
+    color: rgba(0, 0, 0, .85)
+}
+
+.lightMode #currentTrades .Closing:after {
+    border-left-color: rgba(0, 0, 0, .2);
+    border-right-color: rgba(0, 0, 0, .2);
+    border-bottom-color: rgba(0, 0, 0, .2)
+}
+
+.lightMode .fullScreen:active,
+.lightMode .fullScreen:hover {
+    background-color: rgba(0, 0, 0, .7);
+    color: #ddd
+}
+
+.lightMode .chartsBxInner {
+    background-color: rgba(255, 255, 255, .85);
+    border: 1px solid #ddd;
+    box-shadow: 0 0 5px rgba(0, 0, 0, .4)
+}
+
+.lightMode .chartsBx .pBtn.active,
+.lightMode .chartsBx .pBtn:focus,
+.lightMode .chartsBx .pBtn:hover {
+    border-color: #00838f;
+    background-color: #00838f;
+    color: #ddd
+}
+
+.lightMode .footerTrade .RightF .fDate .Btm .Tt {
+    color: #666
+}
+
+.lightMode .mainSide.expandedSide ul .MSLi .MSBtn {
+    border-color: rgba(85, 85, 85, .6);
+    background-color: transparent;
+    color: #1f1f1f
+}
+
+.lightMode .mainSide.expandedSide ul .MSLi .MSBtn.active,
+.lightMode .mainSide.expandedSide ul .MSLi .MSBtn:focus,
+.lightMode .mainSide.expandedSide ul .MSLi .MSBtn:hover {
+    border-color: #1f1f1f;
+    background-color: #1f1f1f;
+    color: #fff
+}
+
+.lightMode .mobileRightHam {
+    background-color: rgba(255, 255, 255, .8);
+    border-left: 1px solid rgba(85, 85, 85, .4)
+}
+
+.lightMode .mobileRightHam .mobileHamUl button {
+    border-color: #e2e2e2;
+    color: #1f1f1f;
+    background-color: rgba(226, 226, 226, .6)
+}
+
+.lightMode .mobileRightHam .mobileHamUl .activeTab button {
+    background-color: #1f1f1f;
+    color: #fff
+}
+
+.lightMode .openedMenuCover {
+    background-color: rgb(255 255 255 / .75)
+}
+
+.lightMode .historyBx .oddsBody .beforeflipping {
+    background-color: rgba(255, 255, 255, .85)
+}
+
+.lightMode .oddsDescription.resultPublished .item .Left {
+    color: #444
+}
+
+.lightMode .historyBx .TOP,
+.lightMode .top10 li {
+    border-color: #aaa
+}
+
+#mainBtns .canNotClick {
+    display: block;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 99;
+    cursor: auto
+}
+
+.balanceDDWrap {
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 9999;
+    cursor: default;
+    background-color: rgba(0, 0, 0, .5)
+}
+
+.balanceDD {
+    position: absolute;
+    right: 0;
+    top: 100%;
+    z-index: 10000;
+    width: 266px;
+    background-color: #34495e;
+    border: 1px solid rgba(88, 121, 156, .5);
+    border-bottom: 0;
+    box-shadow: 0 0 20px rgba(88, 121, 156, .7)
+}
+
+.balanceDD .closeBalanceDD {
+    color: #fff;
+    display: inline-block;
+    font-size: 20px;
+    position: absolute;
+    right: -15px;
+    top: -15px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    text-align: center;
+    border: 1px solid #fff;
+    opacity: .7;
+    transition: .3s
+}
+
+.balanceDD .pTp {
+    border-bottom: 1px solid rgba(88, 121, 156, .5);
+    padding: 2px 0
+}
+
+.balanceDD .bns,
+.balanceDD .pTp .pB,
+.balanceDD .pTp .pT {
+    padding: 2px 12px
+}
+
+.balanceDD .pBm,
+.balanceDD .pTp .pT {
+    border-bottom: 1px solid rgba(88, 121, 156, .4)
+}
+
+.balanceDD .pTp .pB .pull-left,
+.balanceDD .pTp .pT .pull-left {
+    color: #bbb
+}
+
+.balanceDD .pTp .pB .pull-right,
+.balanceDD .pTp .pT .pull-right {
+    color: #fff;
+    font-size: 120%
+}
+
+.balanceDD .bns {
+    color: #ddd;
+    display: block;
+    margin: 0;
+    border-bottom: 1px solid rgba(88, 121, 156, .5)
+}
+
+.balanceDD .pBm .Ib {
+    width: 50%;
+    padding: 3px
+}
+
+.balanceDD .pBm .top {
+    display: block;
+    color: #bbb;
+    font-size: 11px
+}
+
+.balanceDD .pBm .btm {
+    color: #fff;
+    font-size: 140%
+}
+
+.bonusBalance {
+    border: 1px solid #0af !important
+}
+
+.BBInner .TopL {
+    color: #ed3742;
+    opacity: 1
+}
+
+.bg_sec {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, .75)
+}
+
+.Stages .aboutP,
+.balanceIsOBtn {
+    display: inline-block;
+    background-color: #00c853
+}
+
+.color1 {
+    color: #00c853
+}
+
+.balanceIsOBtn {
+    color: #fff;
+    padding: 10px 25px;
+    font-size: 18px;
+    border-radius: 5px;
+    transition: .2s;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .4)
+}
+
+.Balance .mainBTop .addToMainI {
+    position: absolute;
+    right: 2px;
+    top: 8px;
+    color: #00c852;
+    font-size: 16px
+}
+
+.addToMIT {
+    position: absolute;
+    top: 5px;
+    left: 103%;
+    width: 200px;
+    height: auto;
+    padding: 10px 15px;
+    font-size: 15px;
+    z-index: 999;
+    background-color: #313131;
+    border-radius: 5px;
+    display: none;
+    color: #ddd;
+    box-shadow: 0 0 25px rgba(255, 255, 255, .5)
+}
+
+.Stages {
+    border-bottom: 1px solid #313131;
+    padding: 0 0 5px
+}
+
+.Stages .s1 {
+    text-align: left;
+    font-size: 13px;
+    color: #ccc;
+    padding: 3px 0
+}
+
+.Stages .s1 .prize {
+    float: right;
+    color: #16a085;
+    font-weight: 700
+}
+
+.Stages .aboutP {
+    padding: 5px 15px;
+    color: #fff;
+    border-radius: 30px;
+    margin: 4px 0 3px
+}
+
+.Stages .aboutP:focus,
+.Stages .aboutP:hover {
+    background-color: #00a745;
+    color: #fff
+}
+
+.historyBx .TOP .topS {
+    padding: 7px 0 0;
+    display: block;
+    font-weight: 700
+}
+
+.expandedSide .historyBx ul.top10 {
+    margin-top: 0;
+    padding-right: 4px
+}
+
+.historyBx ul#top10Trades li .Top {
+    background-color: rgba(0, 0, 0, .1);
+    border-top: 1px solid #313131
+}
+
+ul#top10Trades li .TopT {
+    padding-top: 6px;
+    height: 53px;
+    background-color: rgba(0, 0, 0, .25);
+    border-top: 1px solid #666;
+    position: relative
+}
+
+ul#top10Trades li .TopT .avatar {
+    width: 60px;
+    position: absolute;
+    top: 6px;
+    left: 10px
+}
+
+ul#top10Trades li .TopT .userName {
+    display: block;
+    width: 100%;
+    text-align: right;
+    font-size: 14px;
+    padding: 10px 10px 0 60px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap
+}
+
+#suggestMob textarea,
+.suggestForm textarea {
+    width: 100%;
+    text-align: left;
+    display: block;
+    height: 200px;
+    outline: 0 !important;
+    border: 1px solid #313131;
+    color: #fff;
+    padding: 5px 12px;
+    font-size: 13px;
+    resize: none;
+    transition: .3s;
+    margin: 5px 0 0;
+    background-color: rgba(0, 0, 0, .15);
+    box-shadow: 0 0 5px rgba(200, 200, 200, .2)
+}
+
+#suggestMob textarea:focus,
+.suggestForm textarea:focus {
+    border: 1px solid #999;
+    box-shadow: 0 0 7px rgba(255, 255, 255, .4);
+    background-color: rgba(0, 0, 0, .4)
+}
+
+#suggestMob button,
+.suggestForm button {
+    display: inline-block;
+    background-color: #087e82;
+    color: #fff;
+    padding: 8px 25px;
+    border-radius: 30px;
+    border: 1px solid #087e82;
+    cursor: pointer;
+    transition: .2s;
+    margin-top: 10px
+}
+
+#suggestMob button:focus,
+#suggestMob button:hover,
+.suggestForm button:focus,
+.suggestForm button:hover {
+    background-color: #076d71
+}
+
+.mobAlertsSug {
+    padding: 10px 10px 0
+}
+
+.expandedSide #suggestIdea {
+    padding-right: 10px
+}
+
+#suggestIdea .topTradesHeader .Bttm {
+    font-size: 79%;
+    padding: 8px 0 4px
+}
+
+.lightMode #suggestMob textarea,
+.lightMode .suggestForm textarea {
+    color: #313131;
+    background-color: rgba(255, 255, 255, .2)
+}
+
+.lightMode #suggestMob textarea:focus,
+.lightMode .suggestForm textarea:focus {
+    border: 1px solid #313131;
+    box-shadow: 0 0 8px rgba(0, 0, 0, .4);
+    background-color: rgba(255, 255, 255, .5)
+}
+
+.AlertNOk,
+.AlertOk {
+    display: none;
+    position: relative;
+    padding: 15px 15px 5px;
+    border: 1px solid #087e82;
+    color: #087e82;
+    background-color: rgba(255, 255, 255, .85)
+}
+
+.AlertNOk {
+    border: 1px solid #e74c3c;
+    color: #e74c3c
+}
+
+.AlertNOk .CLOSE,
+.AlertOk .CLOSE {
+    right: 3px;
+    top: 2px
+}
+
+.CandleChart,
+.areaChart,
+.changePeriodTime {
+    position: relative;
+    z-index: 99
+}
+
+.changePeriodTime.disable {
+    opacity: .3
+}
+
+.ClOrderLightBx {
+    position: fixed;
+    width: 600px;
+    height: 370px;
+    left: 50%;
+    top: 50%;
+    margin: -190px 0 0 -300px;
+    z-index: 99999;
+    background-color: #333;
+    border-radius: 5px;
+    transform-origin: center top
+}
+
+.ClOrderLightBxBg {
+    position: fixed;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1110;
+    background-color: rgba(0, 0, 0, .5)
+}
+
+.ClOrderLightBx .closeDetOrder {
+    position: absolute;
+    font-size: 20px;
+    top: 9px;
+    right: 9px;
+    color: #ddd;
+    border: none;
+    background-color: #e74c3c;
+    padding: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+    z-index: 9
+}
+
+.ClOrderLightBx .Head,
+.rowFlex {
+    border-bottom: 1px solid #313131
+}
+
+.ClOrderLightBx .Head {
+    padding: 9px 40px 9px 15px;
+    font-size: 18px;
+    background-color: rgba(0, 0, 0, .3)
+}
+
+.ClOrderLightBx .Head .pair {
+    color: #fff;
+    padding-right: 15px
+}
+
+.ClOrderLightBx .Head .duration {
+    color: #fff;
+    padding-left: 15px;
+    font-size: 13px
+}
+
+.ClOrderLightBx .Head .duration span {
+    margin-right: 3px
+}
+
+.clearFlex {
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap
+}
+
+.oddsHead,
+.oddsSubHead {
+    display: block;
+    text-align: center
+}
+
+.rowFlex {
+    padding: 10px 15px;
+    font-size: 15px
+}
+
+.ClOrderLightBx .H {
+    margin: 0 0 5px;
+    color: #ccc;
+    font-size: 85%
+}
+
+.ClOrderLightBx .B {
+    margin: 0;
+    color: #fff;
+    font-size: 120%
+}
+
+.ClOrderLightBx .profitH,
+.oddsDescription.resultPublished .item.Success .Right,
+.resultCoin .Res.Success {
+    color: #2ecc71
+}
+
+.ClOrderLightBx .lossH,
+.oddsDescription.resultPublished .item.Fail .Right,
+.resultCoin .Res.Fail {
+    color: #e74c3c
+}
+
+.fade-enter-active,
+.fade-leave-active,
+.fade3-leave-active {
+    transition: opacity .5s
+}
+
+.fadeInP-enter-active,
+.fadeInP-leave-active {
+    transition: .4s
+}
+
+.fadeInP-enter,
+.fadeInP-leave-to {
+    opacity: 0;
+    transform: translateY(-25px) scaleY(.85);
+    transition: .3s
+}
+
+.fadeInP2-enter-active,
+.fadeInP2-leave-active {
+    transition: .4s;
+    animation: .4s ease-in-out bounceInP2
+}
+
+.fadeInP2-enter,
+.fadeInP2-leave-to {
+    opacity: 0;
+    transform: scale(0);
+    animation: .4s ease-in-out bounceInP2-out;
+    transition: .3s
+}
+
+@keyframes bounceInP2 {
+    0% {
+        transform: scale(0)
+    }
+    20% {
+        transform: scale(1.1)
+    }
+    40% {
+        transform: scale(.9)
+    }
+    60% {
+        transform: scale(1.05)
+    }
+    80% {
+        transform: scale(.95)
+    }
+    100% {
+        transform: scale(1)
+    }
+}
+
+@keyframes bounceInP2-out {
+    0% {
+        transform: scale(1)
+    }
+    20% {
+        transform: scale(.95)
+    }
+    40% {
+        transform: scale(1.05)
+    }
+    60% {
+        transform: scale(.9)
+    }
+    80% {
+        transform: scale(1.1)
+    }
+    100% {
+        transform: scale(0)
+    }
+}
+
+.fade3-enter-active {
+    transition: opacity
+}
+
+.slide-enter-active,
+.slide-leave-active {
+    transition: .5s;
+    height: 88px;
+    overflow: hidden
+}
+
+.slide-enter,
+.slide-leave-to {
+    height: 0
+}
+
+.slide1-enter-active,
+.slide1-leave-active {
+    transition: height .4s;
+    height: 22px;
+    overflow: hidden
+}
+
+.scaleT-enter-active,
+.scaleT-leave-active {
+    transition: transform .2s linear;
+    transform: scaleY(1);
+    transform-origin: top
+}
+
+.scaleB-enter,
+.scaleB-leave-to,
+.scaleT-enter,
+.scaleT-leave-to {
+    transform: scaleY(0)
+}
+
+.scaleB-enter-active,
+.scaleB-leave-active {
+    transition: transform .2s linear;
+    transform: scaleY(1);
+    transform-origin: bottom
+}
+
+.scaleXR-enter-active,
+.scaleXR-leave-active {
+    transition: transform .2s linear;
+    transform: scaleX(1);
+    transform-origin: right
+}
+
+.card,
+.card-move {
+    transition: .5s
+}
+
+.scaleXR-enter,
+.scaleXR-leave-to {
+    transform: scaleX(0)
+}
+
+.card-enter,
+.card-leave-to {
+    opacity: 0;
+    transform: scale(0)
+}
+
+.card-enter-to {
+    opacity: 1;
+    transform: scale(1)
+}
+
+.card-move {
+    opacity: 1
+}
+
+#Odds.historyBx .TOP,
+.mobileRightHam #suggestMob,
+.mobileRightHam .suggestForm {
+    padding: 10px
+}
+
+.historyBx .oddsBody .beforeflipping {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(2, 8, 13, .8);
+    padding: 0 15px;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center
+}
+
+.historyBx .oddsBody .beforeflipping .ParagraphIn {
+    margin-bottom: 5px
+}
+
+.historyBx .oddsBody .beforeflipping .Icon {
+    font-size: 22px;
+    display: inline-block;
+    -webkit-animation: 1s linear infinite spin;
+    -moz-animation: 1s linear infinite spin;
+    animation: 1s linear infinite spin
+}
+
+@-moz-keyframes spin {
+    from {
+        -moz-transform: rotate(0)
+    }
+    to {
+        -moz-transform: rotate(360deg)
+    }
+}
+
+@-webkit-keyframes spin {
+    from {
+        -webkit-transform: rotate(0)
+    }
+    to {
+        -webkit-transform: rotate(360deg)
+    }
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0)
+    }
+    to {
+        transform: rotate(360deg)
+    }
+}
+
+.oddsHead {
+    color: #eee;
+    padding-top: 8px;
+    font-size: 18px
+}
+
+.oddsSubHead {
+    color: #999;
+    padding: 3px 0;
+    font-size: 14px
+}
+
+.oddsDescription {
+    padding: 7px 10px;
+    border: solid #313131;
+    border-width: 1px 0
+}
+
+.oddsDescription .item {
+    margin: 5px 0
+}
+
+.oddsDescription .item .Left {
+    float: left;
+    color: #777
+}
+
+.oddsDescription .item .Right {
+    float: right;
+    color: #bbb
+}
+
+.oddsDescription.resultPublished .item .Left {
+    color: #aaa
+}
+
+.oddsDescription.resultPublished .item .Right {
+    color: #eee
+}
+
+.deactivated {
+    padding: 34px 0;
+    text-align: center;
+    background-color: rgba(200, 200, 200, .05);
+    color: #888
+}
+
+.beforeChoice {
+    padding: 15px;
+    text-align: center
+}
+
+.beforeChoice .Title {
+    margin: 0 0 10px;
+    color: #aaa
+}
+
+.beforeChoice .flipBtn {
+    padding: 10px 15px;
+    margin: 5px auto;
+    font-size: 14px;
+    background-color: #00c853;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    width: 80px;
+    text-align: center;
+    cursor: pointer
+}
+
+.beforeChoice.againChance .flipBtn {
+    width: auto;
+    max-width: 100%;
+    background-color: #00838f
+}
+
+.beforeChoice.againChance .flipBtn:hover {
+    background-color: #006d77
+}
+
+.flipping {
+    padding: 25px 0;
+    perspective: 500px;
+    -webkit-perspective: 500px;
+    perspective: 500px;
+    animation-delay: 2s !important
+}
+
+.flipping .flipTxt {
+    text-align: center;
+    margin: 25px 0 0
+}
+
+.flipping .In {
+    margin: 1em auto;
+    -webkit-perspective: 600px;
+    perspective: 600px;
+    padding-left: 0;
+    height: 114px;
+    width: 114px;
+    z-index: 2
+}
+
+.flipping .Inn {
+    -webkit-transform-origin: center center;
+    transform-origin: center center;
+    height: 114px
+}
+
+.flipping .In.Start {
+    -webkit-animation-name: flipTheCoin;
+    -webkit-animation-timing-function: ease-in-out;
+    -webkit-animation-iteration-count: infinite;
+    -webkit-animation-duration: 3s;
+    -webkit-transform-style: preserve-3d;
+    -webkit-animation-delay: .75s;
+    animation-name: flipTheCoin;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    animation-duration: 3s;
+    transform-style: preserve-3d;
+    animation-delay: .75s
+}
+
+.flipping .In.Start .Inn {
+    -webkit-animation-name: spinner;
+    -webkit-animation-timing-function: linear;
+    -webkit-animation-iteration-count: infinite;
+    -webkit-animation-duration: .35s;
+    -webkit-transform-style: preserve-3d;
+    -webkit-animation-delay: .75s;
+    animation-name: spinner;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-duration: .35s;
+    transform-style: preserve-3d;
+    animation-delay: .75s
+}
+
+.flipping .Inn img {
+    position: absolute;
+    left: 0;
+    top: 0;
+    -webkit-transform: rotateX(0) translateX(0);
+    transform: rotateX(0) translateX(0);
+    padding: 0
+}
+
+.flipping .Inn img.Tail {
+    -webkit-transform: rotateX(180deg) translateX(0);
+    transform: rotateX(180deg) translateX(0)
+}
+
+@-webkit-keyframes spinner {
+    from {
+        -webkit-transform: rotateX(0)
+    }
+    to {
+        -webkit-transform: rotateX(360deg)
+    }
+}
+
+@keyframes flipTheCoin {
+    0% {
+        transform: scale(1)
+    }
+    40% {
+        transform: scale(1.5)
+    }
+    60% {
+        opacity: 1
+    }
+    100% {
+        transform: scale(.2);
+        opacity: 0
+    }
+}
+
+.mainSide ul li .MSBtn .tabIcon,
+.mobileRightHam .mobileHamUl button .tabIcon {
+    position: absolute;
+    color: #ff3b30;
+    font-size: 18px;
+    top: 5px;
+    right: 16px
+}
+
+.expandedSide.mainSide ul li .MSBtn .tabIcon {
+    display: block !important;
+    top: -9px;
+    right: -10px
+}
+
+.mainSide.expandedSide ul li.MSLi .showActivatedOdds {
+    top: 35px;
+    left: -72px;
+    transform-origin: center top;
+    margin-top: 0;
+    width: 208px
+}
+
+.mainSide.expandedSide ul li.MSLi .showActivatedOdds::before {
+    left: 50%;
+    top: -11px;
+    margin-left: -9px;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-bottom: 10px solid #333
+}
+
+.lightMode .nightMode .L .light,
+.showActivatedMobOdds.mobileBeforeExpand {
+    display: block !important
+}
+
+.showActivatedOdds {
+    position: absolute;
+    right: -210px;
+    top: 0;
+    margin-top: -10px;
+    z-index: 99999;
+    background-color: #333;
+    border-radius: 5px;
+    transform-origin: left center;
+    color: #fff;
+    padding: 15px 15px 10px;
+    width: 200px
+}
+
+.showActivatedOdds::before {
+    display: block;
+    content: "";
+    position: absolute;
+    left: -7px;
+    top: 42px;
+    margin-top: -7px;
+    width: 0;
+    height: 0;
+    border-left: none;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    border-right: 10px solid #333
+}
+
+.showActivatedOdds .Close {
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-block;
+    padding: 2px;
+    border: 1px solid #fff;
+    border-radius: 50%
+}
+
+.mainSide.expandedSide ul li.MSLi .showActivatedOdds.showFirstSellOrder {
+    left: -14px
+}
+
+.mainSide.expandedSide ul li.MSLi .showActivatedOdds.showFirstSellOrder::before {
+    left: 49px
+}
+
+.resultCoin {
+    text-align: center;
+    padding: 15px 5px 5px
+}
+
+.resultCoin .Res {
+    font-size: 16px;
+    margin: 5px 0
+}
+
+.resultCoin .Note {
+    font-size: 13px;
+    color: #aaa;
+    margin: 5px 0
+}
+
+.footerTrade .historyInTouch {
+    display: none;
+    border: none;
+    cursor: pointer
+}
+
+.footerTrade .historyInTouch .tabIcon {
+    position: absolute;
+    color: #ff3b30;
+    font-size: 14px;
+    top: 50%;
+    right: 50%;
+    margin-top: -13px;
+    margin-right: -1px
+}
+
+.mobileRightHam {
+    position: fixed;
+    width: 240px;
+    top: 0;
+    right: -250px;
+    left: auto;
+    bottom: 0;
+    opacity: 0;
+    background-color: rgba(2, 8, 13, .75);
+    border-left: 1px solid #071c2b;
+    z-index: 99999;
+    transition: right .4s ease-in-out, opacity .4s ease-in-out
+}
+
+.mobileRightHam.activeRHam {
+    right: 0;
+    opacity: 1
+}
+
+.mobileRightHam .sideNav {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    width: 100%
+}
+
+.mobileRightHam .mobileHamIn {
+    position: absolute;
+    top: 55px;
+    left: 0;
+    right: 0;
+    width: 100%;
+    bottom: 0
+}
+
+.mobileRightHam .historyBx {
+    left: 0;
+    display: block;
+    padding: 0
+}
+
+.mobileRightHam .mobileHamUl {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 0;
+    margin: 0;
+    flex: 1
+}
+
+.mobileRightHam .mobileHamUl li {
+    -webkit-box-flex: 1;
+    -ms-flex-positive: 1;
+    flex-grow: 1;
+    list-style-type: none
+}
+
+.mobileRightHam .mobileHamUl button {
+    display: block;
+    background-color: #02080d;
+    color: #eee;
+    border: 0;
+    width: 100%;
+    height: 55px;
+    font-size: 22px;
+    cursor: pointer;
+    border-bottom: 1px solid #061829
+}
+
+.mobileRightHam .mobileHamUl .activeTab button {
+    background-color: #071c2b
+}
+
+.mobileRightHam .historyBx ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none
+}
+
+.mobileRightHam .top10>li {
+    padding-right: 6px
+}
+
+.mobileRightHam .historyBx.contestResultBx>.BOTTM,
+.mobileRightHam .historyBx.contestResultBx>.TOP {
+    padding-left: 6px;
+    padding-right: 6px
+}
+
+.leftHead .buyCRContest.LFIn>.BtmM {
+    align-items: flex-start
+}
+
+.reChargeContest {
+    position: relative;
+    display: inline-block;
+    padding: 10px 13px 9px;
+    border: none;
+    color: #fff;
+    border-radius: 4px;
+    outline: 0 !important;
+    background-color: #d48107;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 13px;
+    overflow: hidden
+}
+
+.floatingClose,
+.toolsTxt .inner {
+    outline: 0;
+    background-color: transparent
+}
+
+.reChargeContest .FirstIcon {
+    position: absolute;
+    left: 0;
+    bottom: 50%;
+    width: 100%;
+    transform: translate(-100%);
+    animation: 7s infinite shaBaq
+}
+
+.reChargeContest .FirstIcon:before {
+    position: absolute;
+    left: 10px;
+    top: 0;
+    transform: rotate(-45deg);
+    content: "";
+    display: block;
+    width: 100%;
+    height: 12px;
+    background-image: linear-gradient(to top right, rgba(255, 255, 255, .3), transparent)
+}
+
+.reChargeContest .secondIcon {
+    position: absolute;
+    left: -40px;
+    bottom: 50%;
+    width: 100%;
+    transform: translate(-100%);
+    animation: 7s infinite shaBaq2
+}
+
+.reChargeContest .secondIcon:before {
+    position: absolute;
+    left: 0;
+    top: 0;
+    transform: rotate(-45deg);
+    content: "";
+    display: block;
+    width: 100%;
+    height: 12px;
+    background-color: rgba(255, 255, 255, .3)
+}
+
+.vb-checkbox:checked+.vb-slider,
+.vb-slider {
+    background-color: #202020
+}
+
+@keyframes shaBaq {
+    70% {
+        transform: translate(-100%)
+    }
+    100% {
+        transform: translate(200%)
+    }
+}
+
+@keyframes shaBaq2 {
+    80% {
+        transform: translate(-100%)
+    }
+    100% {
+        transform: translate(100%)
+    }
+}
+
+.reChargeContest .Icon {
+    color: #fff;
+    padding-right: 5px
+}
+
+.reChargeContest:focus,
+.reChargeContest:hover {
+    background-color: #a76606
+}
+
+.couplePairsModal.maxHM .Inner {
+    overflow-y: auto
+}
+
+.CrLightBx {
+    margin-top: 0;
+    top: 65px;
+    height: auto
+}
+
+.CrBody {
+    padding: 15px
+}
+
+.CrP {
+    color: #eee;
+    margin-top: 0
+}
+
+.vb-switch-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 10px
+}
+
+.vb-switch {
+    position: relative;
+    display: inline-block;
+    width: 240px;
+    height: 40px;
+    user-select: none
+}
+
+.vb-checkbox {
+    opacity: 0;
+    width: 0;
+    height: 0
+}
+
+.vb-slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-radius: 25px;
+    transition: .4s
+}
+
+.vb-slider:before,
+.vb-text {
+    transition: .4s;
+    top: 50%;
+    transform: translateY(-50%);
+    position: absolute
+}
+
+.vb-text {
+    width: 50%;
+    font-size: 14px;
+    color: #fff;
+    text-align: center
+}
+
+.real-balance {
+    left: 0;
+    color: #000
+}
+
+.virtual-balance {
+    right: 0;
+    color: #fff
+}
+
+.vb-slider:before {
+    content: "";
+    height: 30px;
+    width: 110px;
+    border-radius: 20px;
+    background-color: #fff;
+    left: 5px
+}
+
+.CrApply .CrSubmit,
+.CrLabel .CrBg,
+.CrLabel .Txt,
+.CrLabel .Txt2 {
+    transition: .3s ease-in-out
+}
+
+.vb-checkbox:checked+.vb-slider:before {
+    transform: translateX(120px) translateY(-50%)
+}
+
+.vb-checkbox:checked+.vb-slider .virtual-balance {
+    color: #000
+}
+
+.vb-tooltip {
+    position: fixed;
+    z-index: 99999;
+    padding: 8px 10px;
+    font-size: 12px;
+    line-height: 1.25;
+    border-radius: 10px;
+    background: rgb(150 115 23 / 94%);
+    color: #fff;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .25);
+    max-width: min(340px, calc(100vw - 24px));
+    white-space: normal;
+    word-break: break-word;
+    opacity: 0;
+    transform: translateY(4px);
+    transition: opacity .15s, transform .15s
+}
+
+.vb-tooltip.is-show {
+    opacity: 1;
+    transform: translateY(0)
+}
+
+.vb-tooltip::before {
+    content: "";
+    position: absolute;
+    top: -6px;
+    left: var(--vb-arrow-x, 20px);
+    width: 0;
+    height: 0;
+    border-left: 7px solid transparent;
+    border-right: 7px solid transparent;
+    border-bottom: 7px solid #967317f0
+}
+
+.CrLabel,
+.CrLabel .Txt,
+.Credits {
+    position: relative
+}
+
+.Credits {
+    background-color: #1a1a1a;
+    padding: 10px;
+    display: flex;
+    flex: 1;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: stretch;
+    flex-direction: row;
+    border-radius: 5px
+}
+
+.Credits .CrCol {
+    flex: 0 0 66.66%;
+    padding: 7px 5px 7px 0
+}
+
+.Credits .CrApply {
+    flex: 0 0 33.34%;
+    align-self: center;
+    text-align: center
+}
+
+.Credits .freePackages {
+    color: #fff;
+    margin-top: 14px;
+    border-top: 1px solid #666
+}
+
+.Credits .freePackages .Title {
+    margin-bottom: 0;
+    padding: 0 6px
+}
+
+.Credits .freePackages .Txt {
+    padding: 0 6px;
+    margin: 10px 0
+}
+
+.CrLabel {
+    display: inline-block;
+    width: 50%;
+    min-width: 130px;
+    padding: 10px 19px;
+    font-size: 18px;
+    float: left;
+    cursor: pointer
+}
+
+.CrLabel .Txt {
+    color: #ccc;
+    font-weight: 100
+}
+
+.CrLabel .Txt2 {
+    color: #eee;
+    position: absolute;
+    right: 15px
+}
+
+.CrLabel .CrBg {
+    display: inline-block;
+    position: absolute;
+    left: 6px;
+    top: 4px;
+    right: 6px;
+    bottom: 6px;
+    border-radius: 5px;
+    background-color: #333
+}
+
+.CrLabel:hover .CrBg {
+    background-color: #111
+}
+
+.CrLabel .CrRadio:checked+.CrBg {
+    background-color: #ffa412
+}
+
+.CrApply .P1 {
+    font-size: 16px;
+    margin-top: 0;
+    margin-bottom: 0;
+    color: #ddd
+}
+
+.CrApply .P2 {
+    font-size: 19px;
+    margin: 1px auto 15px;
+    color: #ddd
+}
+
+.CrApply .CrSubmit {
+    padding: 7px 22px 9px;
+    cursor: pointer;
+    background-color: #4cb050;
+    border: none;
+    border-radius: 5px;
+    color: #eee;
+    font-size: 16px
+}
+
+.CrApply .CrSubmit:focus,
+.CrApply .CrSubmit:hover {
+    background-color: #3b873d
+}
+
+.Loadering {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, .6);
+    color: #eee;
+    z-index: 9
+}
+
+.Loadering .Icon {
+    position: absolute;
+    font-size: 40px;
+    left: 50%;
+    top: 50%;
+    margin: -20px 0 0 -20px;
+    animation: 1s linear infinite rotateLoadering
+}
+
+@keyframes rotateLoadering {
+    0% {
+        transform: rotate(0)
+    }
+    100% {
+        transform: rotate(360deg)
+    }
+}
+
+.zoomBal {
+    animation: 1s zoomBal;
+    transform-origin: 0 50% 0
+}
+
+@keyframes zoomBal {
+    0%,
+    100% {
+        transform: scale(1)
+    }
+    50% {
+        transform: scale(1.5)
+    }
+}
+
+.handler .rotateIcon {
+    position: absolute;
+    left: 1px;
+    top: 1px;
+    background-color: #313131;
+    height: 26px;
+    width: 26px;
+    font-size: 22px;
+    padding: 1px;
+    color: #fff;
+    border-radius: 50%;
+    opacity: 0;
+    transition: .2s ease-in-out
+}
+
+#mainBtns.tooltip1TimeBtns .handler,
+#mainBtns.tooltip1TimeBtns button {
+    opacity: .6
+}
+
+.tooltip1Time {
+    display: block;
+    position: absolute;
+    left: 0;
+    right: 0;
+    width: 100%;
+    top: 100%;
+    margin-top: 5px;
+    background-color: #383838;
+    z-index: 999;
+    text-align: center;
+    padding: 1px 10px 7px;
+    border-radius: 5px;
+    color: #eee
+}
+
+.tooltip1Time .Icon {
+    font-size: 18px;
+    position: relative;
+    bottom: -2px
+}
+
+.tooltip1Time .Txt {
+    display: block;
+    text-align: left
+}
+
+.CloseTooltip1Time {
+    display: inline-block;
+    font-size: 22px;
+    padding: 3px 5px 0;
+    margin-bottom: 0
+}
+
+.showRBtn {
+    opacity: 1 !important
+}
+
+.backgroundLoding {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    height: 100%;
+    background-image: linear-gradient(transparent 5%, #02080d 15%, #02080d 85%, transparent 95%);
+    z-index: 16;
+    opacity: .95
+}
+
+.backgroundLodingInner {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    text-align: center;
+    margin: -15px 0 0
+}
+
+.isLoadingAnimateO {
+    position: relative;
+    display: inline-block;
+    padding: 0 10px;
+    width: 100px
+}
+
+.backgroundLodingInner .Txt {
+    display: inline-block;
+    font-size: 15px;
+    color: #5a5d5f;
+    position: relative;
+    left: -15px;
+    opacity: 0
+}
+
+.currenciesWrap .currenciesName,
+.currenciesWrap .plusIcnCurr {
+    font-size: 14px;
+    transition: .3s ease-in-out;
+    display: inline-block
+}
+
+.backgroundLodingInner .Txt.active {
+    transition: opacity .3s ease-in-out;
+    opacity: 1
+}
+
+.assetBg {
+    background-color: #dbb13b !important;
+    background-image: linear-gradient(90deg, #003338, #00838f)
+}
+
+.isLoadingAnimate {
+    height: 30px;
+    width: 30px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    text-align: center;
+    margin: -19px 0 0 -15px;
+    border-radius: 50%;
+    z-index: 1
+}
+
+.historyBx ul .Bottom .center,
+.historyBx ul .Bottom .left,
+.historyBx ul .Bottom .right,
+.speededDetails {
+    text-align: left
+}
+
+.isLoadingAnimate i {
+    line-height: 56px;
+    font-size: 30px
+}
+
+.isLoadingAnimate .ripple {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    z-index: -1;
+    left: 50%;
+    top: 50%;
+    opacity: 0;
+    margin: -40px 0 0 -40px;
+    border-radius: 100px;
+    -webkit-animation: 1.8s infinite ripple;
+    animation: 1.8s infinite ripple
+}
+
+.isLoadingAnimate .ripple:nth-child(2) {
+    animation-delay: .3s;
+    -webkit-animation-delay: .3s
+}
+
+.isLoadingAnimate .ripple:nth-child(3) {
+    animation-delay: .6s;
+    -webkit-animation-delay: .6s
+}
+
+@-webkit-keyframes ripple {
+    0% {
+        opacity: 1;
+        -webkit-transform: scale(0);
+        transform: scale(0)
+    }
+    100% {
+        opacity: 0;
+        -webkit-transform: scale(1);
+        transform: scale(1)
+    }
+}
+
+@keyframes ripple {
+    0% {
+        opacity: 1;
+        -webkit-transform: scale(0);
+        transform: scale(0)
+    }
+    100% {
+        opacity: 0;
+        -webkit-transform: scale(1);
+        transform: scale(1)
+    }
+}
+
+.tooltip-inner {
+    padding: 6px 12px;
+    background-color: #bbb;
+    color: #000;
+    border-radius: 0;
+    font-size: 15px
+}
+
+.tooltip.top .tooltip-arrow {
+    border-top-color: #bbb
+}
+
+.tooltip.right .tooltip-arrow {
+    border-right-color: #bbb
+}
+
+.tooltip.bottom .tooltip-arrow {
+    border-bottom-color: #bbb
+}
+
+.tooltip.left .tooltip-arrow {
+    border-left-color: #bbb
+}
+
+.bgLeft {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 30px;
+    border-left: 1px solid #313131;
+    background: -moz-linear-gradient(left, rgba(34, 34, 34, .8) 0, rgba(34, 34, 34, 0) 100%);
+    background: -webkit-linear-gradient(left, rgba(34, 34, 34, .8) 0, rgba(34, 34, 34, 0) 100%);
+    background: linear-gradient(to right, rgba(34, 34, 34, .8) 0, rgba(34, 34, 34, 0) 100%)
+}
+
+.lightMode .bgLeft {
+    border-left: 1px solid #fff;
+    background: -moz-linear-gradient(left, rgba(255, 255, 255, .8) 0, rgba(255, 255, 255, 0) 100%);
+    background: -webkit-linear-gradient(left, rgba(255, 255, 255, .8) 0, rgba(255, 255, 255, 0) 100%);
+    background: linear-gradient(to right, rgba(255, 255, 255, .8) 0, rgba(255, 255, 255, 0) 100%)
+}
+
+canvas.mousePos {
+    z-index: 15
+}
+
+#welcome10noCondition .button1 {
+    padding: 6px 12px 4px !important;
+    border: none !important
+}
+
+.goodNewsInnerDiv1 {
+    padding: 20px 20px 7px;
+    background-color: #fff;
+    margin-bottom: 5px
+}
+
+.goodNewsInnerDiv1 img {
+    width: 300px;
+    padding: 10px;
+    border-radius: 8px
+}
+
+#welcome10noCondition .modal-footer,
+#welcome10noCondition .modal-header {
+    background-color: #f5f5f5
+}
+
+#welcome10noCondition .modal-footer .btn {
+    padding: 11px 12px 9px !important
+}
+
+#welcome10noCondition .modal-footer .btn.button1 {
+    padding: 10px 12px 8px !important
+}
+
+.divMid1Modal .modal-content {
+    background-color: transparent;
+    border-radius: 15px;
+    overflow: hidden
+}
+
+.floatingClose {
+    position: absolute;
+    cursor: pointer;
+    top: 5px;
+    right: 5px;
+    font-size: 30px;
+    color: #333;
+    opacity: .6;
+    border: none
+}
+
+.floatingClose:hover {
+    color: #333;
+    opacity: 1
+}
+
+.divMid1Modal .modal-dialog {
+    padding: 0;
+    margin: 0
+}
+
+.divMid1ModalBC {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, .4);
+    z-index: 100000;
+    display: none
+}
+
+.divMid1Modal {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    width: 600px;
+    height: 400px;
+    margin: -200px 0 0 -300px;
+    z-index: 100001;
+    display: none
+}
+
+.divMid1Modal.activeIn {
+    display: block;
+    animation: .5s bounceInModal
+}
+
+@keyframes bounceInModal {
+    0% {
+        transform: scale(.75)
+    }
+    70% {
+        transform: scale(1.3)
+    }
+    100% {
+        transform: scale(1)
+    }
+}
+
+.chartsOut .chart .before2 {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(transparent 55%, #02080d 100%)
+}
+
+.historyBx ul li .divIn .Top {
+    display: flex;
+    flex: 1;
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    vertical-align: middle
+}
+
+.historyBx li .Top .pair img,
+.historyBx li .Top .pair span {
+    align-self: center;
+    padding-left: 3px;
+    padding-right: 3px
+}
+
+.historyBx ul li .Bottom {
+    padding: 3px 13px 6px 8px;
+    display: flex;
+    flex: 1;
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    vertical-align: middle
+}
+
+.historyBx .orderResProg {
+    min-width: 37px;
+    position: relative
+}
+
+.historyBx .orderResProg .result.material-icons {
+    transform: rotate(90deg)
+}
+
+.goldMon {
+    color: #ffa100
+}
+
+#currentTrades .orderResProg,
+.orderResProg .circleProgress {
+    width: 38px;
+    height: 38px
+}
+
+.orderResProg .date {
+    position: absolute !important;
+    display: block;
+    line-height: 32px;
+    top: 2px;
+    left: 2px;
+    margin-top: 0;
+    text-align: center !important;
+    width: 34px;
+    height: 34px;
+    border: 2px solid #616161;
+    border-radius: 50%
+}
+
+.currenciesWrap {
+    top: 9px;
+    z-index: 19;
+    vertical-align: top
+}
+
+.currenciesWrap .currenciesName {
+    padding: 2px 6px 0;
+    border-radius: 5px;
+    border: 1px solid #777;
+    vertical-align: top
+}
+
+.currenciesWrap .plusIcnCurr {
+    padding: 6px 7px;
+    border-radius: 5px;
+    border: 1px solid #777;
+    color: #fff;
+    margin-left: 2px;
+    vertical-align: top
+}
+
+.currenciesWrap .currenciesName:focus,
+.currenciesWrap .currenciesName:hover,
+.currenciesWrap .plusIcnCurr:focus,
+.currenciesWrap .plusIcnCurr:hover {
+    background-color: #00838f;
+    border-color: #00838f
+}
+
+.leftHeadClIn {
+    display: flex;
+    flex-direction: row
+}
+
+.speedednessAlert {
+    position: absolute;
+    left: 50%;
+    top: 90px;
+    margin-left: -142px;
+    z-index: 29;
+    background-color: rgba(194, 18, 52, .8);
+    padding: 6px 10px 9px;
+    border-radius: 12px;
+    color: #fff
+}
+
+.mobileRightHam .speededDetails {
+    padding: 5px
+}
+
+.speedednessAlert p {
+    display: inline-block;
+    margin: 0;
+    padding: 0 8px
+}
+
+.speedednessAlert .Icon {
+    font-size: 21px;
+    position: relative;
+    bottom: -3px
+}
+
+.speedednessAlert .close {
+    font-size: 18px;
+    position: relative;
+    bottom: -3px
+}
+
+.speededDetails {
+    margin-bottom: 10px
+}
+
+.speededDetails h4 {
+    margin: 0 0 5px;
+    color: #c21234
+}
+
+.speededDetails p {
+    margin: 5px 0 10px;
+    font-size: 13px
+}
+
+.speededDetails p span {
+    color: #c21234
+}
+
+.analysisToolsBody {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    color: #f5f5f5
+}
+
+.analysisToolsBody .itemTools {
+    display: block;
+    padding: 8px 5px;
+    min-width: 160px
+}
+
+.analysisToolsBody .itemTools .Inner {
+    display: block;
+    position: relative;
+    padding: 10px;
+    border-radius: 15px;
+    background-color: #2d2d2d;
+    text-align: center;
+    cursor: pointer;
+    transition: .3s ease-in-out
+}
+
+.analysisToolsBody .itemTools .commingSoon {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, .5);
+    color: #fff
+}
+
+.analysisToolsBody .itemTools .commingSoon span {
+    transform: rotate(45deg)
+}
+
+.analysisToolsBody .itemTools .Inner:active,
+.analysisToolsBody .itemTools .Inner:focus,
+.analysisToolsBody .itemTools .Inner:hover {
+    background-color: #00838f
+}
+
+.analysisToolsBody .itemTools img {
+    height: 42px;
+    width: auto
+}
+
+.analysisToolsBody .itemTools .Icon {
+    font-size: 28px
+}
+
+.analysisToolsBody .itemTools .Txt {
+    font-size: 12px;
+    display: block;
+    margin-top: 5px
+}
+
+.openAnalysisTools {
+    color: #f5f5f5;
+    display: block;
+    margin-top: 20px
+}
+
+.openAnalysisTools .itemOpenTools {
+    color: #f5f5f5;
+    padding: 10px;
+    border-top: 1px solid #777
+}
+
+.openAnalysisTools .itemOpenTools .Inner {
+    display: flex;
+    position: relative;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    max-width: 300px
+}
+
+.openAnalysisTools .itemOpenTools .In,
+.openAnalysisTools .itemOpenTools .In2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center
+}
+
+.openAnalysisTools img {
+    height: 24px
+}
+
+.openAnalysisTools .Txt {
+    color: #eee;
+    padding: 0 7px;
+    font-size: 14px
+}
+
+.openAnalysisTools .pairTxt {
+    color: #ddd;
+    padding: 0 10px 0 0;
+    font-size: 10px
+}
+
+.openAnalysisTools .Remove {
+    color: #e74c3c;
+    font-size: 18px;
+    cursor: pointer
+}
+
+.openAnalysisTools .Show {
+    color: #eee;
+    font-size: 18px;
+    cursor: pointer;
+    display: inline-block;
+    padding: 0 12px 0 0
+}
+
+.toolsTxt {
+    position: absolute;
+    z-index: 16;
+    padding: 7px 15px;
+    border-radius: 15px;
+    background-color: #888;
+    color: #000
+}
+
+.toolsTxt:before {
+    content: "";
+    position: absolute;
+    display: block;
+    border-radius: 50%;
+    left: 50%;
+    bottom: -7px;
+    margin-left: -7px;
+    width: 0;
+    height: 0;
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-top: 8px solid #888
+}
+
+.toolsTxt .inner {
+    border: none;
+    text-align: center;
+    min-width: 100px
+}
+
+.toolsTxt::-ms-input-placeholder,
+.toolsTxt::placeholder {
+    color: #333
+}
+
+.orderMainIcon {
+    color: #fff;
+    font-size: 18px;
+    display: none;
+    position: absolute;
+    transform-origin: 50% 50%;
+    z-index: 9999;
+    opacity: .7;
+    -webkit-animation: 1.5s linear infinite rotating;
+    -moz-animation: 1.5s linear infinite rotating;
+    -ms-animation: rotating 1.5s linear infinite;
+    -o-animation: 1.5s linear infinite rotating;
+    animation: 1.5s linear infinite rotating
+}
+
+.cPrizesInBar {
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 0
+}
+
+.cPrizesInBar .itemI {
+    flex-basis: 33.33%;
+    padding: 7px
+}
+
+.cPrizesInBar .itemI .btmI,
+.cPrizesInBar .itemI .topI {
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    line-height: 1.3
+}
+
+.cPrizesInBar .itemI .topI .txt1 {
+    color: #16a085;
+    font-size: 20px
+}
+
+.cPrizesInBar .itemI .topI .txt2 {
+    font-size: 13px
+}
+
+.cPrizesInBar .itemI .btmI .txt1 {
+    color: #ffa412;
+    font-size: 13px
+}
+
+.historyBx .linkInSideT {
+    display: block;
+    padding-top: 10px
+}
+
+.historyBx .linkInSideC {
+    font-size: 14px;
+    color: #eee;
+    text-decoration: underline;
+    margin-bottom: 10px
+}
+
+.footContestA {
+    padding: 4px 8px;
+    border: 1px solid #f5c36c;
+    border-radius: 5px;
+    color: #f5c36c;
+    display: inline-flex;
+    vertical-align: middle;
+    text-align: center
+}
+
+.footContestA img {
+    height: 21px
+}
+
+.footContestA span {
+    display: inline-block;
+    padding-top: 2px;
+    padding-left: 5px
+}
+
+.footContestA2 img {
+    height: 18px
+}
+
+.footContestinTR {
+    position: relative;
+    display: none
+}
+
+.footContestinTR .closeFCA {
+    position: absolute;
+    top: -9px;
+    right: -9px;
+    color: #fff;
+    background-color: #d20550;
+    border: 1px solid #d20550;
+    outline: 0;
+    border-radius: 50%;
+    padding: 4px 4px 3px;
+    cursor: pointer
+}
+
+.trUpadtesIntro video {
+    width: 100%;
+    height: auto
+}
+
+@media screen and (min-width:1460px) {
+    .rightHead .buyCRContest {
+        display: none
+    }
+}
+
+@media screen and (max-width:1459px) {
+    .leftHead {
+        padding-right: 5px
+    }
+    .leftHead .buyCRContest,
+    .leftHead .logoutOut .logOut .txt {
+        display: none
+    }
+    .subAccountName {
+        margin-top: 6px
+    }
+}
+
+@media screen and (min-width:1235px) {
+    .rightHead .Mobile {
+        display: none !important
+    }
+    .rightHead .outerAcountName {
+        display: none
+    }
+}
+
+@media screen and (max-width:1234px) {
+    .rightHead {
+        top: 0
+    }
+    .rightHead .Desk {
+        display: none !important
+    }
+    .leftHead .outerAcountName {
+        display: block
+    }
+    .leftHead .outerAcountName .Tp .Text,
+    .leftHead .outerAcountName .accountName>.Text {
+        display: none
+    }
+}
+
+@media screen and (max-width:780px) {
+    .profitBx.LFIn {
+        min-width: 146px
+    }
+}
+
+@media screen and (min-width:992px) {
+    .currenciesWrap {
+        top: 9px;
+        left: 345px
+    }
+    .mainHeader {
+        min-width: 980px
+    }
+    #mainBtns {
+        width: 196px;
+        height: 88px
+    }
+    #mainBtns button {
+        border-radius: 50px 0 0 50px;
+        padding: 9px 28px 4px 40px
+    }
+    #mainBtns .Buy {
+        border-radius: 0 50px 50px 0;
+        padding: 9px 40px 4px 28px
+    }
+    #mainBtns .handler {
+        width: 28px;
+        height: 28px;
+        margin: -14px 0 0 -14px
+    }
+    #mainBtns .handler .inner {
+        width: 24px;
+        height: 24px
+    }
+    #mainBtns .handler .inner:after,
+    #mainBtns .handler .inner:before {
+        left: 5px
+    }
+    .footerTrade .fullScreen {
+        display: none
+    }
+    .footerBtnSMob,
+    .footerTradeMob {
+        display: none !important
+    }
+}
+
+@media screen and (min-width:768px) {
+    .col-sm-6 {
+        flex: 0 0 50%;
+        max-width: 50%
+    }
+    .col-sm-4 {
+        flex: 0 0 33.333333%;
+        max-width: 33.333333%
+    }
+}
+
+@media screen and (max-width:1100px) and (min-width:992px) {
+    .footerTrade .LeftF ul li.copyRt {
+        display: none
+    }
+    .Arrows.expandedSidebar {
+        margin-left: 0
+    }
+}
+
+@media screen and (max-width:991px) {
+    .showActivatedOdds {
+        right: 15px;
+        top: 100%;
+        margin-top: 12px;
+        transform-origin: center top;
+        width: 209px
+    }
+    .showActivatedOdds::before {
+        left: 50%;
+        top: -7px;
+        margin-top: 0;
+        margin-left: -7px;
+        border-top: none;
+        border-left: 10px solid transparent;
+        border-right: 10px solid transparent;
+        border-bottom: 10px solid #333
+    }
+    .showActivatedOdds.showFirstSellOrder {
+        right: 22px
+    }
+    .showActivatedOdds.showFirstSellOrder::before {
+        left: 27px
+    }
+    .footerBtnSMob .mobileBeforeExpand {
+        display: block;
+        right: 0;
+        top: auto;
+        bottom: 100%;
+        margin-bottom: 0;
+        transform-origin: center bottom
+    }
+    .footerBtnSMob .mobileBeforeExpand::before {
+        left: auto;
+        right: 34px;
+        bottom: -9px;
+        top: auto;
+        margin-top: 0;
+        margin-left: 0;
+        border-bottom: none;
+        border-top: 10px solid #333
+    }
+    .leftHead .timeDur.LFIn>.BtmM {
+        z-index: 9999
+    }
+    .ClOrderLightBxBg.closeOrderModal {
+        z-index: 99999
+    }
+    .Arrows {
+        margin-left: -89px !important;
+        bottom: 64px !important
+    }
+    .bgLeft,
+    .chartsBx .fullBtnS,
+    .footerTrade .LeftF,
+    .footerTrade .RightF,
+    .footerTradeMob .expandTxt,
+    .leftHead .LFIn.timeDur .Tp,
+    .leftHead .LFIn.tradeSize .Tp,
+    .logOut,
+    aside.mainSide {
+        display: none
+    }
+    .pa-select ul {
+        top: auto;
+        bottom: 44px;
+        max-height: 270px;
+        overflow-y: auto
+    }
+    .leftHead .LFIn.tradeSize {
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        padding: 3px 83px 3px 0
+    }
+    .leftHead .LFIn.timeDur {
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        padding: 3px 0 3px 85px
+    }
+    .currenciesWrap {
+        top: 9px;
+        left: 12px !important
+    }
+    .chartsBx {
+        left: 12px !important;
+        top: 45px
+    }
+    #clApp {
+        padding-left: 0 !important
+    }
+    #changingPairLoader {
+        z-index: 100 !important
+    }
+    #changingPairLoader .loader {
+        font-size: 12px
+    }
+    .selectCurrencies {
+        padding-right: 7px;
+        border-right: 1px solid rgba(85, 85, 85, .85)
+    }
+    .nightMode {
+        padding: 0 4px
+    }
+    .nightMode .L {
+        display: block;
+        margin-top: -5px;
+        position: relative;
+        top: 3px
+    }
+    .nightMode .R {
+        padding-left: 3px
+    }
+    #mainBtns {
+        top: auto;
+        left: auto;
+        right: 50%;
+        width: 132px;
+        height: 42px;
+        margin-right: -54px;
+        bottom: 3px !important;
+        z-index: 999
+    }
+    #mainBtns button {
+        width: 96px;
+        font-size: 16px;
+        padding: 10px 16px 5px 22px
+    }
+    #mainBtns button .Text {
+        top: -11px !important
+    }
+    #mainBtns button .Txt {
+        position: absolute;
+        top: 21px;
+        padding: 0 6px
+    }
+    #mainBtns button .Text,
+    #mainBtns button [class*=icon-] {
+        position: relative;
+        display: inline-block;
+        transform-origin: center center
+    }
+    .changeTBtnCondition #mainBtns button .Text {
+        top: -12px !important
+    }
+    .changeTBtnCondition #mainBtns button .Txt {
+        top: 20px
+    }
+    #mainBtns button .icnAr {
+        width: 22px;
+        height: 20px;
+        transform-origin: center center
+    }
+    #mainBtns button.Sell {
+        margin-left: -30px
+    }
+    #mainBtns button.Buy {
+        padding: 10px 22px 5px 16px;
+        direction: rtl;
+        text-align: left
+    }
+    #mainBtns.changeTBtnCondition button .Text,
+    #mainBtns.changeTBtnCondition button .icnAr {
+        transform: rotate(180deg)
+    }
+    #mainBtns button [class*=icon-] {
+        top: -2px;
+        font-size: 22px
+    }
+    #mainBtns.changeTBtnCondition button .Text {
+        top: -7px
+    }
+    #mainBtns.changeTBtnCondition button [class*=icon-] {
+        top: 0
+    }
+    .handler .rotateIcon {
+        left: 0;
+        top: 0;
+        height: 22px;
+        width: 22px;
+        font-size: 18px
+    }
+    #mainBtns .handler {
+        top: 28px
+    }
+    .tooltip1Time {
+        top: auto;
+        bottom: 100%;
+        margin-top: -10px;
+        margin-bottom: 5px
+    }
+    .footerTrade {
+        left: 0 !important;
+        height: 50px;
+        padding-top: 0
+    }
+    .footerTradeMob {
+        z-index: 999;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start
+    }
+    .footerTradeMob .InnerMob {
+        z-index: 999;
+        display: flex;
+        flex-direction: row;
+        align-items: center
+    }
+    .footerTradeMob .nightMode {
+        position: absolute;
+        bottom: 100%;
+        left: 0;
+        background-color: #02080d;
+        padding: 10px;
+        margin-bottom: 1px
+    }
+    .footerTradeMob .nightMode .Light {
+        font-size: 18px
+    }
+    .settingsBgIcon {
+        float: none !important;
+        margin: 0 !important;
+        display: flex;
+        flex-direction: row;
+        align-items: flex-start;
+        vertical-align: middle
+    }
+    .footerTrade .historyInTouch [class^=icon-],
+    .settingsBgIcon .mobSettings {
+        display: block
+    }
+    .footerTradeMob .chat,
+    .footerTradeMob .soundBtn,
+    .settingsBgIcon .mobSettings {
+        background-color: transparent;
+        cursor: pointer;
+        border: none;
+        padding: 3px 4px;
+        color: #bbbbc5;
+        font-size: 18px;
+        line-height: .7
+    }
+    .footerTradeMob .soundBtn {
+        position: relative;
+        top: 1px
+    }
+    .footerBtnSMob {
+        position: relative;
+        display: flex;
+        flex-direction: row;
+        align-items: center
+    }
+    .footerBtnSMob .fullScreen {
+        float: none;
+        display: inline-block;
+        width: auto;
+        height: auto;
+        line-height: .7;
+        text-align: center;
+        font-size: 18px;
+        margin: 0;
+        padding: 7px;
+        color: #bbbbc5;
+        background-color: transparent !important
+    }
+    .outerAcountName {
+        padding-right: 7px
+    }
+    .subAccountName {
+        right: 10px
+    }
+    .footerTrade .historyInTouch {
+        display: block;
+        padding: 7px;
+        background-color: transparent;
+        color: #bbbbc5;
+        text-align: center;
+        font-size: 22px
+    }
+    .ClOrderLightBx {
+        margin: -150px 0 0 -175px
+    }
+    .CrLightBx {
+        margin: 0 0 0 -300px
+    }
+    .closeRightHam {
+        position: absolute;
+        font-size: 30px;
+        top: 10px;
+        left: -42px;
+        color: #ddd;
+        border: none;
+        border-radius: 50%;
+        z-index: 99;
+        padding: 0;
+        margin: 0;
+        cursor: pointer;
+        background-color: transparent
+    }
+    .footContestinTR {
+        display: block;
+        position: absolute;
+        top: 5px;
+        right: 12px;
+        z-index: 999
+    }
+    .footContestinTR .footContestA {
+        background-color: #02080d
+    }
+}
+
+@media screen and (max-width:767px) {
+    .settingsBg .bgImgCarousel .next,
+    .settingsBg .bgImgCarousel .prev {
+        display: none
+    }
+    .divMid1Modal {
+        left: 5%;
+        top: 5%;
+        width: 90%;
+        height: 90%;
+        margin: 0
+    }
+    [class*=col-sm] {
+        flex: 0 0 100%;
+        max-width: 100%
+    }
+    .rowFlex [class*=col-sm] {
+        border-bottom: 1px solid #313131;
+        padding-bottom: 5px;
+        margin-bottom: 5px
+    }
+    .rowFlex [class*=col-sm]:last-child {
+        border-bottom: 0;
+        padding-bottom: 0;
+        margin-bottom: 0
+    }
+    .hBox1.OuterM {
+        width: 120px
+    }
+    .changePairBg,
+    .netLowSpeedBg,
+    .selectAssetsBackground,
+    .settingsBgBackground {
+        background-color: rgba(0, 0, 0, .8)
+    }
+    .currenciesName {
+        font-size: 24px
+    }
+    .chartsBx .pBtn {
+        padding: 4px 8px 3px
+    }
+    .chartsBxInner .pBtn {
+        font-size: 13px;
+        padding: 3px 7px
+    }
+    .settingsBg .nightMode {
+        display: block !important
+    }
+    .selectAssets .Inner {
+        padding: 45px 15px 10px
+    }
+    .selectAssets .Label {
+        padding: 10px 15px 10px 10px
+    }
+    .Balance .Btm {
+        font-size: 20px;
+        top: -12px;
+        overflow: hidden
+    }
+    .profitBx {
+        max-width: 130px;
+        padding: 5px 50px 5px 10px
+    }
+    .profitBx .Inner .Btm {
+        font-size: 19px
+    }
+    .profitBx .Right {
+        font-size: 24px;
+        bottom: 2px
+    }
+    .selectAssets .assest {
+        padding: 4px 40px 0 10px
+    }
+    #messagesBox {
+        width: 300px;
+        margin-left: -150px
+    }
+    .loaderBg .Text {
+        font-size: 18px;
+        margin-top: 5px
+    }
+    .loader {
+        font-size: 12px
+    }
+    .ClOrderLightBx {
+        width: auto;
+        height: auto;
+        top: 15px;
+        left: 210px;
+        right: -190px;
+        bottom: 10px;
+        margin: 0
+    }
+    .ClOrderLightBx .Inner {
+        overflow-y: auto;
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%
+    }
+    .ClOrderLightBx.analysisToolsModal .Inner {
+        position: relative
+    }
+    .analysisToolsBody .itemTools {
+        min-width: 150px
+    }
+    .CrLightBx {
+        left: 15px;
+        right: 15px
+    }
+    .Credits .CrApply,
+    .Credits .CrCol {
+        flex: 1
+    }
+    .Credits .CrApply {
+        padding: 35px 15px 15px
+    }
+    .profitBx .BtmM {
+        min-width: unset
+    }
+}
+
+@media screen and (max-width:660px) {
+    .footerTrade {
+        height: 94px;
+        padding-top: 0;
+        align-items: flex-start
+    }
+    .mainSide {
+        bottom: 100px
+    }
+    #mainBtns {
+        bottom: 46px !important
+    }
+    .hBox1.OuterM {
+        margin-left: -8px
+    }
+    .hBox1.amountBx {
+        margin-left: -126px
+    }
+    .Arrows {
+        margin-left: -89px !important;
+        bottom: 5px !important
+    }
+    .footerTrade .historyInTouch {
+        top: 0;
+        right: 0;
+        padding: 13px 10px
+    }
+    .footerTradeMob .nightMode {
+        position: static;
+        margin: 0;
+        padding: 10px 5px;
+        background-color: transparent
+    }
+    .leftHead .LFIn.tradeSize {
+        padding: 3px 15px 3px 0
+    }
+    .leftHead .LFIn.timeDur {
+        padding: 3px 0 3px 20px
+    }
+}
+
+@media screen and (max-width:600px) {
+    .rightHead {
+        padding-top: 6px
+    }
+    .rightHead .buyCRContest {
+        position: absolute;
+        top: 90px;
+        left: 129px;
+        z-index: 999
+    }
+}
+
+@media screen and (max-width:567px) {
+    .mainSide {
+        bottom: 100px
+    }
+    #mainBtns {
+        bottom: 46px !important
+    }
+    .hBox1.OuterM {
+        margin-left: -8px
+    }
+    .hBox1.amountBx {
+        margin-left: -126px
+    }
+    .Arrows {
+        bottom: 118px
+    }
+    .footerTrade .historyInTouch {
+        top: 0;
+        right: 0;
+        padding: 13px 10px
+    }
+}
+
+@media screen and (max-width:480px) {
+    .chartsBx .pBtn {
+        padding: 4px 8px 3px
+    }
+    .chartsBxInner .pBtn {
+        font-size: 13px;
+        padding: 3px 7px
+    }
+    .mainHeader .MainLogo {
+        display: none
+    }
+    .selectCurrencies {
+        position: absolute;
+        right: 4px;
+        top: 50px;
+        border-right: 0;
+        z-index: 12
+    }
+    .CrLabel {
+        width: 100%
+    }
+    .footerBtnSMob .fullScreen,
+    .footerTrade .historyInTouch {
+        padding-left: 5px;
+        padding-right: 5px
+    }
+    .footerTradeMob .nightMode {
+        padding: 10px 2px
+    }
+    #mainBtns {
+        margin-right: -79px
+    }
+    .Arrows {
+        margin-left: -64px !important;
+        bottom: 107px !important
+    }
+}
+
+@media screen and (max-width:349px) {
+    #mainBtns {
+        margin-right: -63px
+    }
+    .Arrows {
+        margin-left: -80px !important
+    }
+    .footerTradeMob .nightMode {
+        display: none
+    }
+}
+
+@-webkit-keyframes rotating {
+    from {
+        -ms-transform: rotate(0);
+        -moz-transform: rotate(0);
+        -webkit-transform: rotate(0);
+        -o-transform: rotate(0);
+        transform: rotate(0)
+    }
+    to {
+        -ms-transform: rotate(360deg);
+        -moz-transform: rotate(360deg);
+        -webkit-transform: rotate(360deg);
+        -o-transform: rotate(360deg);
+        transform: rotate(360deg)
+    }
+}
+
+@keyframes rotating {
+    from {
+        -ms-transform: rotate(0);
+        -moz-transform: rotate(0);
+        -webkit-transform: rotate(0);
+        -o-transform: rotate(0);
+        transform: rotate(0)
+    }
+    to {
+        -ms-transform: rotate(360deg);
+        -moz-transform: rotate(360deg);
+        -webkit-transform: rotate(360deg);
+        -o-transform: rotate(360deg);
+        transform: rotate(360deg)
+    }
+}
+
+@keyframes zoomable {
+    0%,
+    1%,
+    100% {
+        transform: scale(1)
+    }
+    0.5% {
+        transform: scale(1.6)
+    }
+    0.8% {
+        transform: scale(.9)
+    }
+}

@@ -1,0 +1,1576 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta http-equiv="expires" content="0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <link rel='alternate' type='application/rss+xml' title='RSS' href='https://www.closeoption.com/blog/feed'>
+
+
+
+
+
+    <title>TradeRoom &bull; CloseOption</title>
+
+
+
+
+    <meta name="csrf-token" content="lBR9ePhg2IBJxoEEk99HwJp6yYAq7M9xwh7c7P8i">
+    <link rel="shortcut icon" href="https://www.closeoption.com/front-files/media/img/logo/v4/favicon.png" type="image/x-icon">
+
+    <!--styles-->
+    <link rel="stylesheet" href="https://www.closeoption.com/front-files/css/traderoom_v4_24.css">
+
+
+
+
+
+
+
+
+    <!-- Google Tag Manager -->
+    <script type="aaf0ee21dac2a55cac1f5168-text/javascript">
+        (function(w, d, s, l, i) {
+            w[l] = w[l] || [];
+            w[l].push({
+                'gtm.start': new Date().getTime(),
+                event: 'gtm.js'
+            });
+            var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s),
+                dl = l != 'dataLayer' ? '&l=' + l : '';
+            j.async = true;
+            j.src =
+                'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+            f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-PCFKMMFF');
+    </script>
+    <!-- End Google Tag Manager -->
+
+
+</head>
+
+<body id="tradeApp">
+
+    <div id="clApp" v-bind:class="[ openMenu? 'openedMenu': '', expandSide? 'expandedSideBody': 'collapsedSideBody']">
+        <transition name="fade3">
+            <div class="loaderBg" id="loadingChart" v-if="loadingChart">
+                <div class="Inner">
+                    <div class="loading-bar">
+                        <div class="loading-dash"></div>
+                        <div class="loading-dash"></div>
+                        <div class="loading-dash"></div>
+                    </div>
+                    <p class="Text">Loading Chart and Data</p>
+                </div>
+            </div>
+        </transition>
+        <transition name="fade">
+            <div class="loaderBg" id="receivingBankLoader" v-if="receivingBankLoader">
+                <div class="Inner">
+                    <div class="loadingLogo">
+                        <div class="first"></div>
+                        <div class="last"></div>
+                    </div>
+                    <p class="Text">Receiving Data from Bank</p>
+                    <div class="loading-bar">
+                        <div class="loading-dash"></div>
+                        <div class="loading-dash"></div>
+                        <div class="loading-dash"></div>
+                    </div>
+                </div>
+            </div>
+        </transition>
+
+        <header class="mainHeader">
+            <div class="headerIn">
+                <div class="rightHead">
+                    <button id="mobile-bar" href="#" v-on:click="menuBarClick($event)"><span></span></button>
+                    <a href="https://www.closeoption.com/dashboard" class="MainLogo">
+							<img src="https://www.closeoption.com/front-files/media/img/logo/v4/Name-grey1.png" alt="CloseOption logo" class="whiteLogo Desk" height="30">
+							<img src="https://www.closeoption.com/front-files/media/img/logo/v4/Name-grey3.png" alt="CloseOption logo" class="blackLogo Desk" height="30">
+							<img src="https://www.closeoption.com/front-files/media/img/logo/v4/circle-w/clo-w-lg.png" alt="CloseOption logo" class="whiteLogo Mobile" height="30">
+							<img src="https://www.closeoption.com/front-files/media/img/logo/v4/circle-w/clo-w-lg.png" alt="CloseOption logo" class="blackLogo Mobile" height="30">
+						</a>
+
+
+                    <nav id="main-nav">
+                        <ul>
+                            <li><a href="https://www.closeoption.com/dashboard"><i class="icon-link9"></i> Dashboard</a></li>
+                            <li><a href="https://www.closeoption.com/dashboard/deposit"><i class="icon-link9"></i> Deposit</a></li>
+                            <li><a href="https://www.closeoption.com/trade/room/real"><i class="icon-link9"></i> Switch to Real</a></li>
+                            <li><a href="https://www.closeoption.com/trade/room/contest"><i class="icon-link9"></i> Switch to Contest</a></li>
+                            <li><a href="https://www.closeoption.com/tutorials"><i class="icon-link9"></i> Tutorials</a></li>
+                            <li><a href="https://www.closeoption.com/dashboard/settings"><i class="icon-link9"></i> Settings</a></li>
+                            <li><a href="https://www.closeoption.com/dashboard/ticket"><i class="icon-link9"></i> Tickets</a></li>
+                            <li><a href="https://www.closeoption.com/faq"><i class="icon-link9"></i> FAQs</a></li>
+                            <li><a href="https://www.closeoption.com/logout"><i class="icon-log-out"></i> Log Out</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="leftHead">
+
+
+
+
+                    <div class="profitBx LFIn cloDpPromote">
+                        <div class="Tp">
+                            <span class="Txt">Profit</span>
+                            <span class="questionIcon icon-question2"></span>
+                        </div>
+                        <div class="BtmM">
+                            <div class="Inner">
+                                <span class="dol">$</span>
+                                <div class="Btm">0</div>
+                            </div>
+                            <div class="Right">
+                                <span class="Text">80</span>
+                                <span class="small">%</span>
+                            </div>
+
+
+
+
+
+
+
+
+
+
+                        </div>
+                    </div>
+
+                    <div CLASS="leftHeadClIn">
+                        <div class="timeDur LFIn">
+                            <div class="Tp">Time</div>
+                            <div class="BtmM hBox1 OuterM">
+                                <div class="Inner">
+                                    <div class="hBody">
+                                        <div class="example pa-select" style="width: 130px;">
+                                            <input type="hidden" class="curTime" value="30 Seconds">
+                                            <i class="Icn icon-access_time"></i>
+                                            <button class="selectTime">30 Seconds</button>
+                                            <ul class="pa-select-slide">
+                                                <li data-val="30 Seconds">30 Seconds</li>
+                                                <li data-val="1 Minute">1 Minute</li>
+                                                <li data-val="2 Minutes">2 Minutes</li>
+                                                <li data-val="5 Minutes">5 Minutes</li>
+                                                <li data-val="10 Minutes">10 Minutes</li>
+                                                <li data-val="15 Minutes">15 Minutes</li>
+                                                <li data-val="30 Minutes">30 Minutes</li>
+                                                <li data-val="1 Hour">1 Hour</li>
+                                                <li data-val="4 Hours">4 Hours</li>
+                                                <li data-val="12 Hours">12 Hours</li>
+                                                <li data-val="1 Day">1 Day</li>
+                                                <li data-val="3 Days">3 Days</li>
+                                                <li data-val="1 Week">1 Week</li>
+                                                <li data-val="2 Weeks">2 Weeks</li>
+                                                <li data-val="1 Month">1 Month</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tradeSize LFIn">
+                            <div class="Tp">Trade Size</div>
+                            <div class="BtmM hBox1 amountBx">
+                                <div class="Inner">
+                                    <div class="hBody">
+                                        <span class="ICN">$</span>
+                                        <input class="Text" value="1" type="text">
+                                    </div>
+                                </div>
+                                <span class="IconP icon-plus9"></span>
+                                <span class="IconM icon-minus9"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="Balance LFIn">
+                        <div class="Tp">Demo Balance</div>
+                        <div class="BtmM">
+                            <div v-bind:class="['BBB', 'bBRP', zoomBal? 'zoomBal':'']"><span class="dol">$</span> <span>{{ balance }}</span></div>
+
+
+
+
+                            <span v-if="(balance < 1000)" v-bind:class="[ rechargeRotate? 'rotating': '', 'reChargeDemo', 'icon-refresh']" v-on:click="rechargeClick" @mouseenter="(rechargeHover = true)" @mouseout="(rechargeHover = false)"></span>
+                            <transition name="fade">
+                                <span v-if="rechargeHover" class="detailsRecharge">({{ rechargeTimes }} chances left)<br> Click here to reset your balance to $10,000. Every 24 hours, you have {{ demoAllChance }} chances.</span>
+                            </transition>
+
+                        </div>
+                    </div>
+
+                    <div class="outerAcountName LFIn">
+                        <div class="Tp">demo <span class="Text">Account</span></div>
+                        <div class="BtmM">
+                            <div class="accountName">
+                                <div class="img" v-on:click="subAccountToggle">
+                                    <img src="https://www.closeoption.com/attachments/members/avatars/64/no-avatar-7.jpg?v=769560" alt="Avatar">
+                                    <p class="hoverCGuide">
+                                        <i class="icon-keyboard_arrow_down"></i>
+                                    </p>
+                                </div>
+                                <a target="_blank" href="https://www.closeoption.com/dashboard/deposit" class="Text">Deposit</a>
+
+                            </div>
+                            <transition name="scaleT">
+                                <div class="subAccountName" v-if="subAccountCondition">
+                                    <div class="clearfix">
+                                        <a href="https://www.closeoption.com/trade/room/real" class="miniSubA accountsSub REAL">
+												<i class="icon-user12"></i>
+												<span>REAL</span>
+											</a>
+                                        <a href="https://www.closeoption.com/trade/type?just-contest" class="miniSubA accountsSub CONTEST">
+												<i class="icon-user12"></i>
+												<span>CONTEST</span>
+											</a>
+                                    </div>
+
+
+
+
+
+
+
+                                    <a href="https://www.closeoption.com/dashboard/deposit">
+										<span class="Img">
+											<img src="https://www.closeoption.com/front-files/media/img/icons/white/2.png" alt="Deposit" class="white">
+										</span>
+										<span class="Text">Deposit</span>
+									</a>
+                                    <a href="https://www.closeoption.com/dashboard/withdrawal">
+							<span class="Img">
+								<img src="https://www.closeoption.com/front-files/media/img/icons/white/3.png" alt="Withdrawal" class="white">
+							</span>
+										<span class="Text">Withdrawal</span>
+									</a>
+                                    <a href="https://www.closeoption.com/dashboard/ticket">
+							<span class="Img">
+								<img src="https://www.closeoption.com/front-files/media/img/icons/white/5.png" alt="Tickets" class="white">
+							</span>
+										<span class="Text">Tickets</span>
+									</a>
+                                    <a href="https://www.closeoption.com/tutorials">
+							<span class="Img">
+								<img src="https://www.closeoption.com/front-files/media/img/icons/white/6.png" alt="Tutorials" class="white">
+							</span>
+										<span class="Text">Tutorials</span>
+									</a>
+                                    <a href="https://www.closeoption.com/dashboard/history/trade">
+							<span class="Img">
+								<img src="https://www.closeoption.com/front-files/media/img/icons/white/4.png" alt="Deposit" class="white">
+							</span>
+										<span class="Text">Trading History</span>
+									</a>
+                                    <a href="https://www.closeoption.com/dashboard/settings">
+							<span class="Img">
+								<img src="https://www.closeoption.com/front-files/media/img/icons/white/10.png" alt="Settings" class="white">
+							</span>
+										<span class="Text">Settings</span>
+									</a>
+                                </div>
+                            </transition>
+                        </div>
+                    </div>
+
+                    <div class="logoutOut LFIn">
+                        <div class="Tp"></div>
+                        <div class="BtmM">
+                            <a href="https://www.closeoption.com/logout" class="logOut" title="Log Out">
+								<i class="icon-log-out"></i> <span class="txt">Logout</span>
+							</a>
+                        </div>
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </header>
+        <input id="xMainBalance" type="hidden" value="0">
+
+        <input type="hidden" name="_token" value="lBR9ePhg2IBJxoEEk99HwJp6yYAq7M9xwh7c7P8i">
+        <input type="hidden" name="selectedPair" value="EUR/USD:AFX">
+        <input type="hidden" name="accType" value="demo">
+        <input type="hidden" class="refreshCountInput" name="refreshCount" value="6">
+        <input type="hidden" class="demoAllChance" name="demoAllChance" value="6">
+
+        <input type="hidden" name="buySellURL" value="https://www.closeoption.com/trade/setOrder">
+
+
+        <input type="hidden" name="mainURL" value="https://www.closeoption.com">
+        <input type="hidden" name="URL" value="https://www.closeoption.com/trade/">
+        <input type="hidden" name="URL2" value="https://www.closeoption.com/">
+        <input type="hidden" name="Socket" value="https://www.closeoption.com">
+        <input type="hidden" name="publicCode" value="UiUXBm5fkBWz23aYEQeQ9YAdNJAIQJLSVgi2RyFO">
+        <input type="hidden" name="hiddenCode" value="CRKvciMUXHYk5d99LXh8Il1RY3a9pDQL2SJ05O3YlqayD9osGIVODqSuzcOeRqWT3ttm9IDpkASfsMTCajTDYSGWfaoSUAXq0phF">
+        <input type="hidden" name="contestDeadTimeStamp" value="NoContest">
+        <input type="hidden" name="contestStartBalance" value="0">
+        <input type="hidden" name="contestOddsContents" value="">
+        <input type="hidden" name="contestRechargeLimit" value="1000">
+        <input type="hidden" name="startTime" value="1786555065">
+        <input type="hidden" name="contestType" value="Public">
+        <input type="hidden" name="speededNextEliminationTime" value="false">
+        <input type="hidden" name="speededNextEliminationRank" value="0">
+        <input type="hidden" name="speededNextEliminationKicked" value="0">
+        <input type="hidden" name="oddsConditionForReal" value='{"hasChance":0,"minBalance":0,"backBalance":0,"msg":""}'>
+
+        <input type="hidden" name="virtualBalance" value='0'>
+        <div class="clearfix insertChartIn">
+            <audio id="buyAudio">
+            <source src="https://www.closeoption.com/front-files/media/audio/buy.mp3" type="audio/mp3">
+        </audio>
+            <audio id="sellAudio">
+            <source src="https://www.closeoption.com/front-files/media/audio/sell.mp3" type="audio/mp3">
+        </audio>
+            <audio id="closeAudio">
+            <source src="https://www.closeoption.com/front-files/media/audio/close.mp3" type="audio/mp3">
+        </audio>
+            <audio id="coinLuck">
+            <source src="https://www.closeoption.com/front-files/media/audio/new/Coin-Achivement.mp3" type="audio/mp3">
+        </audio>
+            <i class="orderMainIcon icon-spinner9"></i>
+            <div class="chartsOut">
+                <trade-chart v-for="(item, index) in tradeCharts" :item="item" :index="index" :key="index"></trade-chart>
+
+                <div class="footContestinTR" v-if="footContestA">
+                    <button class="closeFCA" v-on:click="footContestA = false">
+                        <i class="icon-clear"></i>
+                    </button>
+                    <a href="https://www.closeoption.com/trade/type?just-contest" class="footContestA">
+                        <img src="https://www.closeoption.com/asset-dashboard/images/contest/cup.png" alt="fContest">
+                        <span>Contest <sub>($1000 Weekly)</sub></span>
+                    </a>
+                </div>
+            </div>
+            <aside v-bind:class="['mainSide', 'sideMenuDesktop', expandSide? 'expandedSide': '']">
+                <div class="TOP">
+                    <ul class="sideNav">
+                        <li class="expandLi">
+                            <button class="MSBtn" v-on:click="expandToggle();">
+                            <span class="expandIcons">
+                                <span class="icon-chevron_left"></span>
+                                <span class="icon-chevron_right"></span>
+                            </span>
+                            <span class="Text">Expand</span>
+                        </button>
+                        </li>
+                        <li class="MSLi">
+                            <button data-href="#sideTradeHistory" class="historyToggleSidebar MSBtn">
+                            <span class="icon-line-chart"></span>
+                            <span class="Text">Orders</span>
+                        </button>
+                            <transition name="fadeInP2">
+                                <div v-if="(accType == 'contest') && showFirstSellOrder" :class="['showActivatedOdds showFirstSellOrder', showActivatedOdds ? 'showOddsPopup' : '']">
+                                    <span class="icon-close Close" v-on:click="showFirstSellOrder = 0; setCookie('showFirstSellOrder', 'hadShow', 365); varShowFirstSellOrder = false;"></span>
+                                    <span>A time to correct!<br>Close an open position by clicking on the order.</span>
+                                </div>
+                            </transition>
+                        </li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                        <li class="MSLi" v-if="(accType == 'contest') || (accType == 'real')">
+                            <button data-href="#Odds" class="MSBtn">
+                            <span class="icon-coin-dollar" style="color: #fec009"></span>
+                            <span class="Text">Coins</span>
+                        </button>
+                            <transition name="fadeInP2">
+                                <div v-if="(accType == 'contest' || accType == 'real') && showActivatedOdds" :class="['showActivatedOdds', showActivatedOdds ? 'showOddsPopup' : '']">
+                                    <span class="icon-close Close" v-on:click="showActivatedOdds = 0"></span>
+                                    <span>{{ showActivatedOddsTxt }}</span>
+                                </div>
+                            </transition>
+                        </li>
+
+                        <li class="MSLi">
+                            <button data-href="#contestResult" id="topContests" class="MSBtn">
+                            <span class="icon-medal"></span>
+                            <span class="Text">Scores</span>
+                            <i class="icon-info-with-circle tabIcon" v-if="speededEliminationRun"></i>
+                        </button>
+                        </li>
+
+
+
+
+
+
+
+
+                        <li class="MSLi">
+                            <button data-href="#suggestIdea" class="menuABar MSBtn">
+                            <span class="icon-lightbulb-o"></span>
+                            <span class="Text">Feedback</span>
+                        </button>
+                        </li>
+                    </ul>
+                    <div class="toggledSideWrap">
+                        <div class="historyBx" id="sideTradeHistory">
+
+
+                            <transition name="slide1">
+                                <div class="currentTradesHeader" v-if="(openOrder.length > 0)">
+                                    <span class="disBlock Bttm">Open Positions ( {{ openOrder.length }} )</span>
+                                </div>
+                            </transition>
+
+                            <ul id="currentTrades" :class="[(openOrder.length > 0) ? 'padClOCl' : '']">
+                                <open-orders ref="openorders" v-for="(item, index) in openOrder" :item="item" :index="index" :thisnowtime="NowTime" :thisnowprice="NowPrice" :key="index"></open-orders>
+                            </ul>
+                            <transition name="slide1">
+                                <div class="closedTradesHeader" v-if="(closeOrder.length > 0)">
+                                    <span class="disBlock Bttm">Recent Trades</span>
+                                </div>
+                            </transition>
+                            <ul id="closedTrades">
+                                <close-orders ref="closeorders" v-for="(item, index) in closeOrder" :item="item" :index="index" :key="index"></close-orders>
+                            </ul>
+                        </div>
+
+                        <div class="historyBx" id="Odds" v-if="(accType == 'contest') || (accType == 'real')">
+                            <div class="TOP relativePos">
+                                <span class="oddsHead">Coins</span>
+                                <span v-if="activatedOdds === 1" class="oddsSubHead">Just flip a coin!</span>
+                                <span v-if="chanceAgainOdds.condition === 1" class="oddsSubHead">{{ chanceAgainOdds.text }}</span>
+
+                                <div class="beforeChoice againChance" v-if="chanceAgainOdds.condition === 1">
+                                    <button v-on:click="makeNewCoin()" class="flipBtn">Do you want it now?</button>
+                                </div>
+                            </div>
+                            <div class="clearfix">
+                                <div class="oddsBody">
+                                    <div v-if="activatedOdds === 0 && accType == 'contest'" class="deactivated">
+                                        {{ deactivatedOddsTxt }}
+                                    </div>
+                                    <div v-if="accType == 'real'" class="deactivated">
+                                        {{ oddsForReal.msg }}
+                                    </div>
+                                    <div v-if="activatedOdds === 1" class="beforeChoice">
+                                        <p class="Title">Heads or Tails?</p>
+                                        <div>
+                                            <button v-on:click="flipCoin('Head')" class="flipBtn">Heads</button>
+                                        </div>
+                                        <div>
+                                            <button v-on:click="flipCoin('Tail')" class="flipBtn">Tails</button>
+                                        </div>
+                                    </div>
+                                    <div v-if="beforeflipping" class="beforeflipping">
+                                        <p class="ParagraphIn">
+                                            <span class="Icon icon-spin-alt"></span>
+                                        </p>
+                                        Preparing ...
+                                    </div>
+                                    <div v-if="flipping" class="flipping">
+                                        <div v-bind:class="{ In: true, Start: flippingCoin }">
+                                            <div class="Inn">
+                                                <img class="Tail" src="https://www.closeoption.com/front-files/media/img/traderoom/odds/tail.png" width="114" height="114" alt="">
+                                                <img class="Head" src="https://www.closeoption.com/front-files/media/img/traderoom/odds/head.png" width="114" height="114" alt="">
+                                            </div>
+                                        </div>
+                                        <p class="flipTxt">Flipping ...</p>
+                                    </div>
+                                    <transition name="fade">
+                                        <div v-if="resultFlipping" class="resultCoin">
+                                            <img v-if="oddsChoice === 'Head'" class="Head" src="https://www.closeoption.com/front-files/media/img/traderoom/odds/head.png" width="114" height="114" alt="">
+                                            <img v-if="oddsChoice === 'Tail'" class="Tail" src="https://www.closeoption.com/front-files/media/img/traderoom/odds/tail.png" width="114" height="114" alt="">
+                                            <p v-if="oddsChoice === 'Head'" :class="[(oddsResult === 'win') ? 'Success' : 'Fail', 'Res']">Heads</p>
+                                            <p v-if="oddsChoice === 'Tail'" :class="[(oddsResult === 'win') ? 'Success' : 'Fail', 'Res']">Tails</p>
+                                            <p v-if="oddsResult === 'win'" class="Note">{{ oddsMoneyBack }}</p>
+                                            <p v-if="oddsResult === 'lost' && accType == 'contest'" class="Note">
+                                                Unfortunately, you didn't win this time. Don't worry, we have plenty of opportunities for you very soon!</p>
+
+                                            <p v-if="oddsResult === 'lost' && accType == 'real'" class="Note">matne real!
+                                            </p>
+                                        </div>
+                                    </transition>
+                                </div>
+                                <div v-if="flipping || resultFlipping" class="oddsDescription resultPublished">
+                                    <p :class="[(oddsResult === 'win') ? 'Success' : 'Fail', 'item', 'clearfix']">
+                                        <span class="Left">Result</span>
+                                        <span class="Right">{{ oddsResultTxt }}</span>
+                                    </p>
+                                    <p class="item clearfix">
+                                        <span class="Left">Called Side</span>
+                                        <span class="Right">{{ oddsUserSelected }}s</span>
+                                    </p>
+                                    <p class="item clearfix">
+                                        <span class="Left">Winning Prize</span>
+                                        <span class="Right">{{ moneyBack }}</span>
+                                    </p>
+                                    <p class="item clearfix">
+                                        <span class="Left">Time</span>
+                                        <span class="Right">{{ oddsTime }}</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="historyBx" id="contestResult">
+                            <div class="speededDetails" v-if="speededEliminationRun">
+                                <h4>Next Elimination:</h4>
+                                <p class="text-right"><span class="Bold">{{ speedednessTime.H }}</span>h: <span class="Bold">{{ speedednessTime.M }}</span>m: <span class="Bold">{{ speedednessTime.S }}</span>s</p>
+                                <p>Top <span class="Bold">{{ speedednessMinRank }}</span> contestants will advance to the next phase and the rest will be disqualified from the contest. Additionally, <span class="Bold">{{ speededNextEliminationKicked }}</span>                                    traders will be eliminated in the next phase.
+                                </p>
+                            </div>
+                            <div class="TOP relativePos">
+                                <span class="color1">Contest</span>
+                                <span class="color1 topS">TOP SCORES</span>
+                                <div class="cPrizesInBar">
+                                    <div class="itemI">
+                                        <div class="topI">
+                                            <span class="txt1">1</span>
+                                            <span class="txt2">st</span>
+                                        </div>
+                                        <div class="btmI">
+                                            <span class="txt1">$</span>
+                                            <span class="txt2">350.00</span>
+                                        </div>
+                                    </div>
+                                    <div class="itemI">
+                                        <div class="topI">
+                                            <span class="txt1">2</span>
+                                            <span class="txt2">nd</span>
+                                        </div>
+                                        <div class="btmI">
+                                            <span class="txt1">$</span>
+                                            <span class="txt2">250.00</span>
+                                        </div>
+                                    </div>
+                                    <div class="itemI">
+                                        <div class="topI">
+                                            <span class="txt1">3</span>
+                                            <span class="txt2">rd</span>
+                                        </div>
+                                        <div class="btmI">
+                                            <span class="txt1">$</span>
+                                            <span class="txt2">150.00</span>
+                                        </div>
+                                    </div>
+                                    <div class="itemI">
+                                        <div class="topI">
+                                            <span class="txt1">4</span>
+                                            <span class="txt2">th</span>
+                                        </div>
+                                        <div class="btmI">
+                                            <span class="txt1">$</span>
+                                            <span class="txt2">100.00</span>
+                                        </div>
+                                    </div>
+                                    <div class="itemI">
+                                        <div class="topI">
+                                            <span class="txt1">5</span>
+                                            <span class="txt2">th</span>
+                                        </div>
+                                        <div class="btmI">
+                                            <span class="txt1">$</span>
+                                            <span class="txt2">75.00</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="Stages" style="border-bottom: 0;">
+                                    <div class="s1 text-center">
+                                        <a href="https://www.closeoption.com/contest" class="aboutP" target="_blank" style="min-width: 110px;">All Prizes</a>
+                                    </div>
+                                </div>
+
+                                <a href="https://www.closeoption.com/trade/type?just-contest" class="linkInSideC">Switch to the
+                                    Contest</a>
+
+                                <div class="updatingContestRank">
+                                    <div class="inner">Updating</div>
+                                </div>
+                            </div>
+                            <ul class="top10">
+                                <contest-rank v-for="(item, index) in contestRank" :item="item" :index="index" :key="index"></contest-rank>
+                            </ul>
+                            <div class="clearfix" style="padding-right: 4px;">
+                                <a href="#" v-on:click="refreshContestsRank" :class="[refreshingResult, 'refreshContestRank', 'icon-refresh', 'pull-left']"></a>
+                                <a href="https://www.closeoption.com/dashboard/contest-rank" class="seeRanks pull-right" target="_blank">Leaderboard</a>
+                            </div>
+                        </div>
+
+                        <div class="historyBx" id="suggestIdea">
+
+                            <div class="topTradesHeader">
+                                <span class="disBlock Bttm">Share your idea with CloseOption</span>
+                            </div>
+                            <div class="AlertOk">
+                                <span class="CLOSE icon-close"></span>
+                                <span class="Txt"></span>
+                            </div>
+                            <div class="AlertNOk">
+                                <span class="CLOSE icon-close"></span>
+                                <span class="Txt"></span>
+                            </div>
+                            <form class="suggestForm" data-id="93525">
+                                <textarea class="textarea" placeholder="Type your message"></textarea>
+                                <button type="button">Submit</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="BOTTOM">
+                    <div class="nightMode">
+                        <label class="R">
+                        <input type="checkbox" class="checkbx" checked="checked">
+                        <span class="Light">
+                            <i class="icon-light-bulb2"></i>
+                            <span class="expandTxt">Light</span>
+                        </span>
+                    </label>
+                    </div>
+                    <div class="settingsBgIcon">
+                        <button v-on:click="settingsToggleBool = true">
+                        <i class="icon-settings6"></i>
+                        <span class="expandTxt">Settings</span>
+                    </button>
+                    </div>
+
+                    <div class="soundControl">
+                        <button :class="[soundOk ? 'hasSound' : 'noSound']" v-on:click="muteClick">
+                        <i class="icon-volume_up ON"></i>
+                        <i class="icon-volume_off OFF"></i>
+                        <span class="expandTxt ON">Mute</span>
+                        <span class="expandTxt OFF">Unmute</span>
+                    </button>
+                    </div>
+                </div>
+            </aside>
+        </div>
+
+        <div v-bind:class="[ 'mobileRightHam', (showSettingsMob === true)? 'activeRHam':'' ]">
+            <transition name="fade">
+                <button type="button" v-on:click="historyTradesToggle" v-if="showSettingsMob" class="icon-clear closeRightHam"></button>
+            </transition>
+            <ul class="mobileHamUl">
+                <li v-bind:class="[ (sideTradeHistory === true)? 'activeTab':'']">
+                    <button v-on:click="hamClick('sideTradeHistory')" class="historyToggleSidebar active MSBtn">
+                    <span class="icon-history"></span>
+                </button>
+                    <transition name="fadeInP2">
+                        <div v-if="(accType == 'contest') && showFirstSellOrder" :class="['showActivatedOdds showFirstSellOrder', showActivatedOdds ? 'showOddsPopup' : '']">
+                            <span class="icon-close Close" v-on:click="showFirstSellOrder = 0"></span>
+                            <span>A time to correct!<br>Close an open position by clicking on the order.</span>
+                        </div>
+                    </transition>
+                </li>
+                <li v-bind:class="[ (sideOddsMob === true)? 'activeTab':'']" v-if="accType == 'contest' || accType == 'real'">
+                    <button v-on:click="hamClick('sideOddsMob')" class="historyToggleSidebar active MSBtn">
+                    <span class="icon-coin-dollar" style="color: #fec009"></span>
+                </button>
+                    <transition name="fadeInP2">
+                        <div v-if="(accType == 'contest' || accType == 'real') && showActivatedOdds" :class="['showActivatedOdds', showActivatedOdds ? 'showOddsPopup' : '']">
+                            <span class="icon-close Close" v-on:click="showActivatedOdds = 0"></span>
+                            <span>{{ showActivatedOddsTxt }}</span>
+                        </div>
+                    </transition>
+                </li>
+
+                <li v-bind:class="[ (contestResult === true)? 'activeTab':'']">
+                    <button v-on:click="hamClick('contestResult')" id="topContests" class="MSBtn">
+                    <span class="icon-cup3"></span>
+                    <i class="icon-info-with-circle tabIcon" v-if="speededEliminationRun"></i>
+                </button>
+                </li>
+
+
+
+
+
+
+
+            </ul>
+            <div class="mobileHamIn">
+                <transition name="fade">
+                    <div class="historyBx sideTradeHistoryCl" v-show="sideTradeHistory">
+                        <a href="https://www.closeoption.com/dashboard/history/trade" target="_blank" class="disBlock theAnchor">Trading
+                        History</a>
+                        <transition name="slide1">
+                            <div :class="['currentTradesHeader']" v-if="(openOrder.length > 0)">
+                                <span class="disBlock Bttm">Open Positions</span>
+                            </div>
+                        </transition>
+                        <ul id="currentTrades" :class="['padClOCl', (openOrder.length > 0) ? 'hasBBorder' : '']">
+                            <open-orders ref="openorders" v-for="(item, index) in openOrder" :item="item" :index="index" :thisnowtime="NowTime" :thisnowprice="NowPrice" :key="index"></open-orders>
+                        </ul>
+                        <transition name="slide1">
+                            <div :class="['closedTradesHeader']" v-if="(closeOrder.length > 0)">
+                                <span class="disBlock Bttm">Recent Trades</span>
+                            </div>
+                        </transition>
+                        <ul id="closedTrades" class="mobileClosedOrders">
+                            <close-orders ref="closeorders" v-for="(item, index) in closeOrder" :item="item" :index="index" :key="index"></close-orders>
+                        </ul>
+                    </div>
+                </transition>
+                <transition name="fade">
+                    <div class="historyBx" v-show="(accType == 'contest' || accType == 'real') && sideOddsMob">
+                        <div class="TOP relativePos">
+                            <span class="oddsHead">Coins</span>
+                            <span v-if="activatedOdds === 1" class="oddsSubHead">Just flip a coin!</span>
+                        </div>
+                        <div class="clearfix">
+                            <div class="oddsBody">
+                                <div v-if="activatedOdds === 0 && accType == 'contest'" class="deactivated">
+                                    {{ deactivatedOddsTxt }}
+                                </div>
+                                <div v-if="accType == 'real'" class="deactivated">
+                                    {{ oddsForReal.msg }}
+                                </div>
+                                <div v-if="activatedOdds === 1" class="beforeChoice">
+                                    <p class="Title">Heads or Tails?</p>
+                                    <div>
+                                        <button v-on:click="flipCoin('Head')" class="flipBtn">Heads</button>
+                                    </div>
+                                    <div>
+                                        <button v-on:click="flipCoin('Tail')" class="flipBtn">Tails</button>
+                                    </div>
+                                </div>
+                                <div v-if="beforeflipping" class="beforeflipping">
+                                    <p class="ParagraphIn">
+                                        <span class="Icon icon-spin-alt"></span>
+                                    </p>
+                                    Preparing ...
+                                </div>
+                                <div v-if="flipping" class="flipping">
+                                    <div v-bind:class="{ In: true, Start: flippingCoin }">
+                                        <div class="Inn">
+                                            <img class="Tail" src="https://www.closeoption.com/front-files/media/img/traderoom/odds/tail.png" width="114" height="114" alt="">
+                                            <img class="Head" src="https://www.closeoption.com/front-files/media/img/traderoom/odds/head.png" width="114" height="114" alt="">
+                                        </div>
+                                    </div>
+                                    <p class="flipTxt">Flipping ...</p>
+                                </div>
+                                <transition name="fade">
+                                    <div v-if="resultFlipping" class="resultCoin">
+                                        <img v-if="oddsChoice === 'Head'" class="Head" src="https://www.closeoption.com/front-files/media/img/traderoom/odds/head.png" width="114" height="114" alt="">
+                                        <img v-if="oddsChoice === 'Tail'" class="Tail" src="https://www.closeoption.com/front-files/media/img/traderoom/odds/tail.png" width="114" height="114" alt="">
+                                        <p v-if="oddsChoice === 'Head'" :class="[(oddsResult === 'win') ? 'Success' : 'Fail', 'Res']">Heads</p>
+                                        <p v-if="oddsChoice === 'Tail'" :class="[(oddsResult === 'win') ? 'Success' : 'Fail', 'Res']">Tails</p>
+                                        <p v-if="oddsResult === 'win'" class="Note">{{ oddsMoneyBack }}</p>
+                                        <p v-if="oddsResult === 'lost' && accType == 'contest'" class="Note">Unfortunately, you didn't win this time. Don't worry, we have plenty of opportunities for you very soon!
+                                        </p>
+
+                                        <p v-if="oddsResult === 'lost' && accType == 'real'" class="Note">matne real!</p>
+                                    </div>
+                                </transition>
+                            </div>
+                            <div v-if="flipping || resultFlipping" class="oddsDescription resultPublished">
+                                <p :class="[(oddsResult === 'win') ? 'Success' : 'Fail', 'item', 'clearfix']">
+                                    <span class="Left">Result</span>
+                                    <span class="Right">{{ oddsResultTxt }}</span>
+                                </p>
+                                <p class="item clearfix">
+                                    <span class="Left">Called Side</span>
+                                    <span class="Right">{{ oddsUserSelected }}s</span>
+                                </p>
+                                <p class="item clearfix">
+                                    <span class="Left">Winning Prize</span>
+                                    <span class="Right">{{ moneyBack }}</span>
+                                </p>
+                                <p class="item clearfix">
+                                    <span class="Left">Time</span>
+                                    <span class="Right">{{ oddsTime }}</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </transition>
+
+                <transition name="fade">
+                    <div class="historyBx contestResultBx" v-if="contestResult">
+                        <div class="speededDetails" v-if="speededEliminationRun">
+                            <h4>Next Elimination:</h4>
+                            <p class="text-right"><span class="Bold">{{ speedednessTime.H }}</span>h: <span class="Bold">{{ speedednessTime.M }}</span>m: <span class="Bold">{{ speedednessTime.S }}</span>s</p>
+                            <p>Top <span class="Bold">{{ speedednessMinRank }}</span> contestants will advance to the next phase and the rest will be disqualified from the contest. Additionally, <span class="Bold">{{ speededNextEliminationKicked }}</span>                                traders will be eliminated in the next phase.
+                            </p>
+                        </div>
+                        <div class="TOP relativePos">
+                            <span class="color1 linkInSideT">Contest</span>
+                            <span class="color1 topS">TOP SCORES</span>
+                            <div class="cPrizesInBar">
+                                <div class="itemI">
+                                    <div class="topI">
+                                        <span class="txt1">1</span>
+                                        <span class="txt2">st</span>
+                                    </div>
+                                    <div class="btmI">
+                                        <span class="txt1">$</span>
+                                        <span class="txt2">350.00</span>
+                                    </div>
+                                </div>
+                                <div class="itemI">
+                                    <div class="topI">
+                                        <span class="txt1">2</span>
+                                        <span class="txt2">nd</span>
+                                    </div>
+                                    <div class="btmI">
+                                        <span class="txt1">$</span>
+                                        <span class="txt2">250.00</span>
+                                    </div>
+                                </div>
+                                <div class="itemI">
+                                    <div class="topI">
+                                        <span class="txt1">3</span>
+                                        <span class="txt2">rd</span>
+                                    </div>
+                                    <div class="btmI">
+                                        <span class="txt1">$</span>
+                                        <span class="txt2">150.00</span>
+                                    </div>
+                                </div>
+                                <div class="itemI">
+                                    <div class="topI">
+                                        <span class="txt1">4</span>
+                                        <span class="txt2">th</span>
+                                    </div>
+                                    <div class="btmI">
+                                        <span class="txt1">$</span>
+                                        <span class="txt2">100.00</span>
+                                    </div>
+                                </div>
+                                <div class="itemI">
+                                    <div class="topI">
+                                        <span class="txt1">5</span>
+                                        <span class="txt2">th</span>
+                                    </div>
+                                    <div class="btmI">
+                                        <span class="txt1">$</span>
+                                        <span class="txt2">75.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="Stages" style="border-bottom: 0;">
+                                <div class="s1 text-center">
+                                    <a href="https://www.closeoption.com/contest" class="aboutP" target="_blank" style="min-width: 110px;">All Prizes</a>
+                                </div>
+                            </div>
+
+                            <a href="https://www.closeoption.com/trade/type?just-contest" class="linkInSideC">Switch to the Contest</a>
+
+                            <div class="updatingContestRank">
+                                <div class="inner">Updating</div>
+                            </div>
+                        </div>
+                        <ul class="top10">
+                            <contest-rank v-for="(item, index) in contestRank" :item="item" :index="index" :key="index"></contest-rank>
+                        </ul>
+                        <div class="clearfix BOTTM">
+                            <a href="#" v-on:click="refreshContestsRank" :class="[refreshingResult, 'refreshContestRank', 'icon-refresh', 'pull-left']"></a>
+                            <a href="https://www.closeoption.com/dashboard/contest-rank" class="seeRanks pull-right" target="_blank">Leaderboard</a>
+                        </div>
+                    </div>
+                </transition>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            </div>
+        </div>
+
+        <footer v-bind:class="['footerTrade', expandSide? 'expandedSideFooter': '']">
+
+            <div class="LeftF">
+                <ul>
+                    <li class="copyRt">
+                        Copyright 2015 <b>CloseOption Co.</b>
+                    </li>
+                    <li>
+                        <a class="Lnk" target="_blank" href="https://www.closeoption.com/tutorials">Tutorials</a>
+                    </li>
+                    <li>
+                        <a class="Lnk" target="_blank" href="https://www.closeoption.com/faq">FAQs</a>
+                    </li>
+                    <li>
+                        <a class="Lnk" target="_blank" href="https://www.closeoption.com/terms-conditions">Terms</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="RightF">
+                <div class="footContest">
+                    <a href="https://www.closeoption.com/trade/type?just-contest" class="footContestA">
+                        <img src="https://www.closeoption.com/asset-dashboard/images/contest/cup.png" alt="fContest">
+                        <span>Contest <sub>($1000 Weekly)</sub></span>
+                    </a>
+                </div>
+                <div class="fDate">
+                    <span class="txt">Current Time:</span>
+                    <span class="Btm"></span>
+                    <span class="Top"></span>
+                </div>
+
+                <div class="Lang">
+                    <img src="https://www.closeoption.com/front-files/media/img/flags/48/unitedstates.png" class="Img" alt="language" />
+                    <span class="Txt">Language</span>
+                </div>
+            </div>
+
+            <div class="footerTradeMob">
+                <div class="settingsBgIcon">
+                    <button class="mobSettings" v-on:click="settingsToggleBool = true">
+                    <span class="icon-settings6"></span>
+                </button>
+                    <div class="soundControl">
+                        <button :class="['soundBtn', soundOk ? 'hasSound' : 'noSound']" v-on:click="muteClick">
+                        <i class="icon-volume_up ON"></i>
+                        <i class="icon-volume_off OFF"></i>
+                    </button>
+                    </div>
+                </div>
+                <div class="InnerMob">
+
+                    <a href="https://www.closeoption.com/trade/type?just-contest" class="footContestA2">
+                        <img src="https://www.closeoption.com/asset-dashboard/images/contest/cup.png" alt="fContest">
+                    </a>
+                    <div class="nightMode">
+                        <label class="R">
+                        <input type="checkbox" class="checkbx" checked="checked">
+                        <span class="Light">
+                            <i class="icon-light-bulb2"></i>
+                        </span>
+                    </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footerBtnSMob">
+                <button class="historyInTouch" v-on:click="historyTradesToggle">
+                <span class="icon-history"></span>
+                <i class="icon-info-with-circle tabIcon" v-if="speededEliminationRun"></i>
+            </button>
+                <button class="fullScreen" v-on:click="fullScreen">
+                <i v-if="!fullScreenMode" class="icon-maximize2"></i>
+                <i v-if="fullScreenMode" class="icon-minimize"></i>
+            </button>
+                <transition name="fadeInP2">
+                    <div v-if="(accType == 'contest' || accType == 'real') && showActivatedOdds" :class="['showActivatedOdds', 'showActivatedMobOdds', !showSettingsMob ? 'mobileBeforeExpand' : '',
+                        showActivatedOdds ? 'showOddsPopup' : ''
+                    ]">
+                        <span class="icon-close Close" v-on:click="showActivatedOdds = 0"></span>
+                        <span>{{ showActivatedOddsTxt }}</span>
+                    </div>
+                </transition>
+                <transition name="fadeInP2">
+                    <div v-if="(accType == 'contest') && showFirstSellOrder" :class="['showActivatedOdds showFirstSellOrder', !showSettingsMob ? 'mobileBeforeExpand' : '',
+                        showActivatedOdds ? 'showOddsPopup' : ''
+                    ]">
+                        <span class="icon-close Close" v-on:click="showFirstSellOrder = 0"></span>
+                        <span>A time to correct!<br>Close an open position by clicking on the order.</span>
+                    </div>
+                </transition>
+            </div>
+
+        </footer>
+
+        <div class="ClOrderLightBxBg" v-if="showAnalysisTools" v-on:click="showAnalysisTools = false;"></div>
+        <div class="ClOrderLightBx CrLightBx analysisToolsModal" v-show="showAnalysisTools">
+            <button class="icon-clear closeDetOrder" v-on:click="showAnalysisTools = false;"></button>
+            <div class="Inner">
+                <div class="Head">
+                    <span class="pair">Analysis Tools</span>
+                </div>
+                <div class="Body CrBody">
+                    <div class="analysisToolsBody">
+                        <div class="itemTools">
+                            <div class="Inner" v-on:click="analysisToolsClick('line')">
+                                <img class="DarkM" src="https://www.closeoption.com/front-files/media/img/traderoom/analysis-tools/48-white/Line48x48.png" alt="Line">
+
+                                <span class="Txt">Line</span>
+                            </div>
+                        </div>
+                        <div class="itemTools">
+                            <div class="Inner" v-on:click="analysisToolsClick('horizontal_line')">
+                                <img class="DarkM" src="https://www.closeoption.com/front-files/media/img/traderoom/analysis-tools/48-white/Horizontalline48x48.png" alt="Horizontal Line">
+
+                                <span class="Txt">Horizontal Line</span>
+                            </div>
+                        </div>
+                        <div class="itemTools">
+                            <div class="Inner" v-on:click="analysisToolsClick('vertical_line')">
+                                <img class="DarkM" src="https://www.closeoption.com/front-files/media/img/traderoom/analysis-tools/48-white/VerticalLine48x48.png" alt="Vertical Line">
+
+                                <span class="Txt">Vertical Line</span>
+                            </div>
+                        </div>
+                        <div class="itemTools">
+                            <div class="Inner" v-on:click="analysisToolsClick('trend_line')">
+                                <img class="DarkM" src="https://www.closeoption.com/front-files/media/img/traderoom/analysis-tools/48-white/Trendline48x48.png" alt="Trend Line">
+
+                                <span class="Txt">Trend Line</span>
+                            </div>
+                        </div>
+                        <div class="itemTools">
+                            <div class="Inner" v-on:click="analysisToolsClick('fibonacci_lines')">
+                                <img class="DarkM" src="https://www.closeoption.com/front-files/media/img/traderoom/analysis-tools/48-white/Fibonacciline48x48.png" alt="Fibonacci Lines">
+
+                                <span class="Txt">Fibonacci Lines</span>
+                            </div>
+                        </div>
+                        <div class="itemTools">
+                            <div class="Inner" v-on:click="analysisToolsClick('text')">
+                                <img class="DarkM" src="https://www.closeoption.com/front-files/media/img/traderoom/analysis-tools/48-white/Caption48x48.png" alt="Text">
+
+                                <span class="Txt">Text</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div v-if="openAnalysisToolsBool" class="openAnalysisTools">
+                        <div v-for="(item, index) in AnalysisToolsArray" class="itemOpenTools">
+                            <div class="Inner">
+                                <div class="In">
+                                    <img class="DarkM" :src="AnalysisToolsImageSrc[item.type]" alt="Text">
+                                    <span class="Txt">{{ item.type }}</span>
+                                    <span class="pairTxt">{{ item.pairName.split(':')[0] }}</span>
+                                </div>
+                                <div class="In2">
+                                    <i v-if="item.show" class="icon-eye Show" v-on:click="analysisToolsShowFunc(index, false)"></i>
+                                    <i v-if="!item.show" class="icon-eye-slash Show" v-on:click="analysisToolsShowFunc(index, true)"></i>
+                                    <i class="icon-trash-o Remove" v-on:click="analysisToolsRemoveFunc(index)"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <transition name="fade">
+            <div class="ClOrderLightBxBg" v-if="settingsToggleBool" v-on:click="settingsToggleBool = false;"></div>
+        </transition>
+        <transition name="fadeInP">
+            <div class="ClOrderLightBx CrLightBx" v-show="settingsToggleBool">
+                <button class="icon-clear closeDetOrder" v-on:click="settingsToggleBool = false;"></button>
+                <div class="Inner">
+                    <div class="Head">
+                        <span class="pair">Settings</span>
+                    </div>
+                    <div class="Body CrBody settingsBg">
+                        <h3 class="setHT">Background Settings</h3>
+                        <div class="bgImgCarousel">
+                            <button class="prev icon-chevron-thin-left" v-on:click="bgImgPrev()"></button>
+                            <button class="next icon-chevron-thin-right" v-on:click="bgImgNext()"></button>
+                            <div class="Inner">
+                                <img src="https://www.closeoption.com/front-files/media/img/backgrounds/traderoom/thumbs/traderoom-bg1.jpg" alt="background" v-on:click="bgImgCarouselClick( 'https://www.closeoption.com/front-files/media/img/backgrounds/traderoom/traderoom-bg1.jpg' );"
+                                    title="Set as background">
+                                <img src="https://www.closeoption.com/front-files/media/img/backgrounds/traderoom/thumbs/traderoom-bg2.jpg" alt="background" v-on:click="bgImgCarouselClick( 'https://www.closeoption.com/front-files/media/img/backgrounds/traderoom/traderoom-bg2.jpg' );"
+                                    title="Set as background">
+                                <img src="https://www.closeoption.com/front-files/media/img/backgrounds/traderoom/thumbs/traderoom-bg3.jpg" alt="background" v-on:click="bgImgCarouselClick( 'https://www.closeoption.com/front-files/media/img/backgrounds/traderoom/traderoom-bg3.jpg' );"
+                                    title="Set as background">
+                                <img src="https://www.closeoption.com/front-files/media/img/backgrounds/traderoom/thumbs/traderoom-bg4.jpg" alt="background" v-on:click="bgImgCarouselClick( 'https://www.closeoption.com/front-files/media/img/backgrounds/traderoom/traderoom-bg4.jpg' );"
+                                    title="Set as background">
+                                <img src="https://www.closeoption.com/front-files/media/img/backgrounds/traderoom/thumbs/traderoom-bg5.jpg" alt="background" v-on:click="bgImgCarouselClick( 'https://www.closeoption.com/front-files/media/img/backgrounds/traderoom/traderoom-bg5.jpg' );"
+                                    title="Set as background">
+                                <img src="https://www.closeoption.com/front-files/media/img/backgrounds/traderoom/thumbs/traderoom-bg6.jpg" alt="background" v-on:click="bgImgCarouselClick( 'https://www.closeoption.com/front-files/media/img/backgrounds/traderoom/traderoom-bg6.jpg' );"
+                                    title="Set as background">
+                                <img src="https://www.closeoption.com/front-files/media/img/backgrounds/traderoom/thumbs/traderoom-bg7.jpg" alt="background" v-on:click="bgImgCarouselClick( 'https://www.closeoption.com/front-files/media/img/backgrounds/traderoom/traderoom-bg7.jpg' );"
+                                    title="Set as background">
+                                <img src="https://www.closeoption.com/front-files/media/img/backgrounds/traderoom/thumbs/traderoom-bg8.jpg" alt="background" v-on:click="bgImgCarouselClick( 'https://www.closeoption.com/front-files/media/img/backgrounds/traderoom/traderoom-bg8.jpg' );"
+                                    title="Set as background">
+                                <img src="https://www.closeoption.com/front-files/media/img/backgrounds/traderoom/thumbs/traderoom-bg9.jpg" alt="background" v-on:click="bgImgCarouselClick( 'https://www.closeoption.com/front-files/media/img/backgrounds/traderoom/traderoom-bg9.jpg' );"
+                                    title="Set as background">
+                                <img src="https://www.closeoption.com/front-files/media/img/backgrounds/traderoom/thumbs/traderoom-bg10.jpg" alt="background" v-on:click="bgImgCarouselClick( 'https://www.closeoption.com/front-files/media/img/backgrounds/traderoom/traderoom-bg10.jpg' );"
+                                    title="Set as background">
+                                <img src="https://www.closeoption.com/front-files/media/img/backgrounds/traderoom/thumbs/traderoom-bg11.jpg" alt="background" v-on:click="bgImgCarouselClick( 'https://www.closeoption.com/front-files/media/img/backgrounds/traderoom/traderoom-bg11.jpg' );"
+                                    title="Set as background">
+                                <img src="https://www.closeoption.com/front-files/media/img/backgrounds/traderoom/thumbs/traderoom-bg12.jpg" alt="background" v-on:click="bgImgCarouselClick( 'https://www.closeoption.com/front-files/media/img/backgrounds/traderoom/traderoom-bg12.jpg' );"
+                                    title="Set as background">
+                                <img src="https://www.closeoption.com/front-files/media/img/backgrounds/traderoom/thumbs/traderoom-bg13.jpg" alt="background" v-on:click="bgImgCarouselClick( 'https://www.closeoption.com/front-files/media/img/backgrounds/traderoom/traderoom-bg13.jpg' );"
+                                    title="Set as background">
+                            </div>
+                        </div>
+                        <div class="bgSetBWrap">
+                            <div class="noBg">
+                                <h4>Background Image</h4>
+                                <button id="noBg">No Background</button>
+                            </div>
+                            <div class="noBg reset">
+                                <h4>Reset All Settings</h4>
+                                <button id="RESET"><i class="icon-reload"></i> RESET</button>
+                            </div>
+                            <div class="nightMode">
+                                <div class="L">
+                                    <span class="night">Night Mode</span>
+                                    <span class="light" style="display: none">Light Mode</span>
+                                </div>
+                                <label class="R">
+                                <input type="checkbox" class="checkbx" checked="checked">
+                                <span class="Light">
+                                    <i class="icon-light-bulb2"></i>
+                                </span>
+                            </label>
+                            </div>
+                            <div class="displaySet">
+                                <h4>Transparency</h4>
+                                <div class="showOpacity" data-tr="">92%</div>
+                                <div id="sliderTransparency" class="sliderTransparency" data-tr="50" data-min="40" data-max="99">
+                                    <div class="paBar">
+                                        <div class="paRange"></div>
+                                    </div>
+                                    <div class="paHandle"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </transition>
+
+        <transition name="fade">
+            <div class="ClOrderLightBxBg closeOrderModal" v-if="sellOrderBool" v-on:click="sellOrderBool = false; sellOrderAllow = false;"></div>
+        </transition>
+        <transition name="fadeInP">
+            <div class="ClOrderLightBx CrLightBx" v-if="sellOrderBool">
+                <button class="icon-clear closeDetOrder" v-on:click="sellOrderBool = false; sellOrderAllow = false;"></button>
+                <div class="Inner">
+                    <div class="Head">
+                        <span class="pair">Sell the current position ({{ sellOrderLB.pair }})</span>
+                        <span :class="[(sellOrderLB.orderType === 'Call') ? 'profitH' : 'lossH']">
+                        <span :class="[(sellOrderLB.orderType === 'Call') ? 'icon-arrow-up' : 'icon-arrow-down']"></span> {{ sellOrderLB.orderType }}
+                        </span>
+                    </div>
+                    <div class="Body">
+                        <div class="clearFlex rowFlex">
+                            <div class="col-sm-6">
+                                <p class="H">Trade Size</p>
+                                <p class="B">$ {{ sellOrderLB.amount }}</p>
+                            </div>
+                            <div class="col-sm-6">
+                                <p class="H">Approximate Payback</p>
+                                <p :class="[sellOrderLB.profitType, 'B']">$ {{ sellOrderLB.profit }}</p>
+                            </div>
+                        </div>
+                        <div class="clearFlex rowFlex">
+                            <div class="col-sm-6">
+                                <p class="H">Account Type</p>
+                                <p class="B" style="text-transform: capitalize;">{{ sellOrderLB.type }}</p>
+                            </div>
+                            <div class="col-sm-6">
+                                <p class="H">Order ID</p>
+                                <p class="B">{{ sellOrderLB.IdCode }}</p>
+                            </div>
+                        </div>
+                        <div class="clearFlex rowFlex">
+                            <div class="col-sm-6">
+                                <p class="H">Opening Time</p>
+                                <p class="B">{{ sellOrderLB.openTime }}</p>
+                            </div>
+                            <div class="col-sm-6">
+                                <p class="H">Closing Time</p>
+                                <p class="B">{{ sellOrderLB.deadTime }}</p>
+                            </div>
+                        </div>
+                        <div class="clearFlex rowFlex">
+                            <div class="col-sm-6">
+                                <p class="H">Opening Price</p>
+                                <p class="B">{{ sellOrderLB.openPrice }}</p>
+                            </div>
+                            <div class="col-sm-6">
+                                <p class="H">Closing Price</p>
+                                <p class="B">{{ sellOrderLB.closePrice }}</p>
+                            </div>
+                        </div>
+                        <div></div>
+                    </div>
+                    <div class="Footer clearFlex rowFlex" v-if="sellOrderAllow">
+                        <p class="Ti">Do you want to close the order?</p>
+                        <button type="button" class="CloseSubmit" v-on:click="sellOrderCloseClick()">Yes</button>
+                    </div>
+                    <div class="Footer clearFlex rowFlex" v-if="!sellOrderAllow">
+                        <p class="Ti">You can not close the order now!</p>
+                    </div>
+                </div>
+            </div>
+        </transition>
+
+        <transition name="fade">
+            <div class="ClOrderLightBxBg closeOrderModal" v-if="TRNotification.show" v-on:click="TRNotification.show = false;"></div>
+        </transition>
+        <transition name="fadeInP">
+            <div class="ClOrderLightBx CrLightBx" v-if="TRNotification.show">
+                <button class="icon-clear closeDetOrder" v-on:click="TRNotification.show = false;"></button>
+                <div class="Inner">
+                    <div class="Head">
+                        <span class="pair">{{ TRNotification.title }}</span>
+                    </div>
+                    <div class="Body CrBody settingsBg">
+                        <p class="setHT">{{ TRNotification.msg }}</p>
+                    </div>
+                </div>
+            </div>
+        </transition>
+
+        <div class="ClOrderLightBxBg closeOrderModal" v-if="updatesIntro.show" v-on:click="updatesIntro.show = false;"></div>
+        <div class="ClOrderLightBx CrLightBx" v-if="updatesIntro.show">
+            <button class="icon-clear closeDetOrder" v-on:click="closeUpdatesIntro()"></button>
+            <div class="Inner">
+                <div class="Head">
+                    <span class="pair">TradeRoom Updates</span>
+                </div>
+                <div class="Body CrBody settingsBg trUpadtesIntro">
+                    <video width="320" height="240" controls>
+                    <source src="https://www.closeoption.com/asset/video/tr-updates-1.mp4" type="video/mp4">
+                </video>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="acountName" style="display: none!important;">
+            <span class="accountType">demo</span>
+        </div>
+
+        <transition name="fade">
+            <div class="bgHidden" v-on:click="subAccountToggle" v-if="subAccountCondition"></div>
+        </transition>
+        <div class="changePairBg">
+            <div class="changePair">
+                <div class="INNER">
+                    <h3>There are no data available for this pair at the moment</h3>
+                    <h4>Do not worry! You can trade on other pairs :)</h4>
+                </div>
+            </div>
+        </div>
+        <div class="netLowSpeedBg">
+            <div class="netLowSpeed">
+                <div class="INNER">
+                    <h2>There may be a problem with your Internet connection</h2>
+                    <h4>To reset prices, the TradeRoom page will be refreshed. if you face any problem, please contact us</h4>
+                </div>
+            </div>
+        </div>
+
+        <p id="rechargeError" class="hidden">An unexpected error has occurred while recharging your demo balance, please try again.</p>
+        <p id="chPageError" class="hidden">Changing the pair failed. The pair is disabled, please try another pair.</p>
+        <p id="positionsError" class="hidden">Open position limit reached.</p>
+        <div id="timeEndContest" class="hidden">
+            <span>Time to End the Contest</span>
+            <span class="descriptionTime">Day:Hour:Minute:Second</span>
+        </div>
+        <div id="messagesBox"></div>
+        <transition name="fade">
+            <div class="openedMenuCover" v-on:click="menuBarClick" v-if="openMenu"></div>
+        </transition>
+        <transition name="fade">
+            <div class="openedMenuCover" v-on:click="historyTradesToggle" v-if="showSettingsMob"></div>
+        </transition>
+
+        <transition name="fade">
+            <div class="ClOrderLightBxBg" v-show="pairsToggle" v-on:click="pairsToggleAction"></div>
+        </transition>
+        <transition name="fadeInP">
+            <div class="ClOrderLightBx CrLightBx couplePairsModal" v-show="pairsToggle">
+                <button class="icon-clear closeDetOrder" v-on:click="pairsToggleAction"></button>
+                <div class="Inner">
+                    <div class="Head">
+                        <span class="pair">Select a pair</span>
+                    </div>
+                    <div class="Body CrBody">
+                        <div class="Credits selectAsInner">
+                            <label v-bind:class="[changePairAllow ? '': 'disabled', 'assest', 'CrLabel', 'EUR/USD:AFX' == selectedPair? 'active': '', '1' == 0 ? 'disabled' : '']" v-on:click="readyFor30minVue('EUR/USD:AFX')">
+									<span class="CrBg"></span>
+									<span class="Txt Name" data-name="EUR/USD:AFX">EUR-USD</span>
+																		<span class="Txt2 profit">80%</span>
+																	</label>
+                            <label v-bind:class="[changePairAllow ? '': 'disabled', 'assest', 'CrLabel', 'USD/JPY:AFX' == selectedPair? 'active': '', '1' == 0 ? 'disabled' : '']" v-on:click="readyFor30minVue('USD/JPY:AFX')">
+									<span class="CrBg"></span>
+									<span class="Txt Name" data-name="USD/JPY:AFX">USD-JPY</span>
+																		<span class="Txt2 profit">80%</span>
+																	</label>
+                            <label v-bind:class="[changePairAllow ? '': 'disabled', 'assest', 'CrLabel', 'GBP/USD:AFX' == selectedPair? 'active': '', '1' == 0 ? 'disabled' : '']" v-on:click="readyFor30minVue('GBP/USD:AFX')">
+									<span class="CrBg"></span>
+									<span class="Txt Name" data-name="GBP/USD:AFX">GBP-USD</span>
+																		<span class="Txt2 profit">78%</span>
+																	</label>
+                            <label v-bind:class="[changePairAllow ? '': 'disabled', 'assest', 'CrLabel', 'USD/CHF:AFX' == selectedPair? 'active': '', '1' == 0 ? 'disabled' : '']" v-on:click="readyFor30minVue('USD/CHF:AFX')">
+									<span class="CrBg"></span>
+									<span class="Txt Name" data-name="USD/CHF:AFX">USD-CHF</span>
+																		<span class="Txt2 profit">74%</span>
+																	</label>
+                            <label v-bind:class="[changePairAllow ? '': 'disabled', 'assest', 'CrLabel', 'EUR/JPY:AFX' == selectedPair? 'active': '', '1' == 0 ? 'disabled' : '']" v-on:click="readyFor30minVue('EUR/JPY:AFX')">
+									<span class="CrBg"></span>
+									<span class="Txt Name" data-name="EUR/JPY:AFX">EUR-JPY</span>
+																		<span class="Txt2 profit">70%</span>
+																	</label>
+                            <label v-bind:class="[changePairAllow ? '': 'disabled', 'assest', 'CrLabel', 'AUD/USD:AFX' == selectedPair? 'active': '', '1' == 0 ? 'disabled' : '']" v-on:click="readyFor30minVue('AUD/USD:AFX')">
+									<span class="CrBg"></span>
+									<span class="Txt Name" data-name="AUD/USD:AFX">AUD-USD</span>
+																		<span class="Txt2 profit">69%</span>
+																	</label>
+                            <label v-bind:class="[changePairAllow ? '': 'disabled', 'assest', 'CrLabel', 'NZD/USD:AFX' == selectedPair? 'active': '', '1' == 0 ? 'disabled' : '']" v-on:click="readyFor30minVue('NZD/USD:AFX')">
+									<span class="CrBg"></span>
+									<span class="Txt Name" data-name="NZD/USD:AFX">NZD-USD</span>
+																		<span class="Txt2 profit">68%</span>
+																	</label>
+                            <label v-bind:class="[changePairAllow ? '': 'disabled', 'assest', 'CrLabel', 'USD/CAD:AFX' == selectedPair? 'active': '', '1' == 0 ? 'disabled' : '']" v-on:click="readyFor30minVue('USD/CAD:AFX')">
+									<span class="CrBg"></span>
+									<span class="Txt Name" data-name="USD/CAD:AFX">USD-CAD</span>
+																		<span class="Txt2 profit">68%</span>
+																	</label>
+                            <label v-bind:class="[changePairAllow ? '': 'disabled', 'assest', 'CrLabel', 'BTC/USD:CBAT' == selectedPair? 'active': '', '1' == 0 ? 'disabled' : '']" v-on:click="readyFor30minVue('BTC/USD:CBAT')">
+									<span class="CrBg"></span>
+									<span class="Txt Name" data-name="BTC/USD:CBAT">XBT-USD</span>
+																		<span class="Txt2 profit">67%</span>
+																	</label>
+                            <label v-bind:class="[changePairAllow ? '': 'disabled', 'assest', 'CrLabel', 'ETH/USD:CBAT' == selectedPair? 'active': '', '1' == 0 ? 'disabled' : '']" v-on:click="readyFor30minVue('ETH/USD:CBAT')">
+									<span class="CrBg"></span>
+									<span class="Txt Name" data-name="ETH/USD:CBAT">ETH-USD</span>
+																		<span class="Txt2 profit">66%</span>
+																	</label>
+                            <label v-bind:class="[changePairAllow ? '': 'disabled', 'assest', 'CrLabel', 'GBP/CHF:AFX' == selectedPair? 'active': '', '1' == 0 ? 'disabled' : '']" v-on:click="readyFor30minVue('GBP/CHF:AFX')">
+									<span class="CrBg"></span>
+									<span class="Txt Name" data-name="GBP/CHF:AFX">GBP-CHF</span>
+																		<span class="Txt2 profit">65%</span>
+																	</label>
+                            <label v-bind:class="[changePairAllow ? '': 'disabled', 'assest', 'CrLabel', 'CAD/CHF:AFX' == selectedPair? 'active': '', '1' == 0 ? 'disabled' : '']" v-on:click="readyFor30minVue('CAD/CHF:AFX')">
+									<span class="CrBg"></span>
+									<span class="Txt Name" data-name="CAD/CHF:AFX">CAD-CHF</span>
+																		<span class="Txt2 profit">64%</span>
+																	</label>
+                            <label v-bind:class="[changePairAllow ? '': 'disabled', 'assest', 'CrLabel', 'BCH/USD:CBAT' == selectedPair? 'active': '', '1' == 0 ? 'disabled' : '']" v-on:click="readyFor30minVue('BCH/USD:CBAT')">
+									<span class="CrBg"></span>
+									<span class="Txt Name" data-name="BCH/USD:CBAT">BCH-USD</span>
+																		<span class="Txt2 profit">64%</span>
+																	</label>
+                            <label v-bind:class="[changePairAllow ? '': 'disabled', 'assest', 'CrLabel', 'AUD/JPY:AFX' == selectedPair? 'active': '', '1' == 0 ? 'disabled' : '']" v-on:click="readyFor30minVue('AUD/JPY:AFX')">
+									<span class="CrBg"></span>
+									<span class="Txt Name" data-name="AUD/JPY:AFX">AUD-JPY</span>
+																		<span class="Txt2 profit">63%</span>
+																	</label>
+                            <label v-bind:class="[changePairAllow ? '': 'disabled', 'assest', 'CrLabel', 'LTC/USD:CBAT' == selectedPair? 'active': '', '1' == 0 ? 'disabled' : '']" v-on:click="readyFor30minVue('LTC/USD:CBAT')">
+									<span class="CrBg"></span>
+									<span class="Txt Name" data-name="LTC/USD:CBAT">LTC-USD</span>
+																		<span class="Txt2 profit">63%</span>
+																	</label>
+                            <label v-bind:class="[changePairAllow ? '': 'disabled', 'assest', 'CrLabel', 'EUR/NZD:AFX' == selectedPair? 'active': '', '1' == 0 ? 'disabled' : '']" v-on:click="readyFor30minVue('EUR/NZD:AFX')">
+									<span class="CrBg"></span>
+									<span class="Txt Name" data-name="EUR/NZD:AFX">EUR-NZD</span>
+																		<span class="Txt2 profit">55%</span>
+																	</label>
+                            <label v-bind:class="[changePairAllow ? '': 'disabled', 'assest', 'CrLabel', 'EUR/AUD:AFX' == selectedPair? 'active': '', '1' == 0 ? 'disabled' : '']" v-on:click="readyFor30minVue('EUR/AUD:AFX')">
+									<span class="CrBg"></span>
+									<span class="Txt Name" data-name="EUR/AUD:AFX">EUR-AUD</span>
+																		<span class="Txt2 profit">50%</span>
+																	</label>
+                            <label v-bind:class="[changePairAllow ? '': 'disabled', 'assest', 'CrLabel', 'GBP/CAD:AFX' == selectedPair? 'active': '', '1' == 0 ? 'disabled' : '']" v-on:click="readyFor30minVue('GBP/CAD:AFX')">
+									<span class="CrBg"></span>
+									<span class="Txt Name" data-name="GBP/CAD:AFX">GBP-CAD</span>
+																		<span class="Txt2 profit">50%</span>
+																	</label>
+                            <label v-bind:class="[changePairAllow ? '': 'disabled', 'assest', 'CrLabel', 'GBP/AUD:AFX' == selectedPair? 'active': '', '1' == 0 ? 'disabled' : '']" v-on:click="readyFor30minVue('GBP/AUD:AFX')">
+									<span class="CrBg"></span>
+									<span class="Txt Name" data-name="GBP/AUD:AFX">GBP-AUD</span>
+																		<span class="Txt2 profit">50%</span>
+																	</label>
+                            <label v-bind:class="[changePairAllow ? '': 'disabled', 'assest', 'CrLabel', 'EUR/CAD:AFX' == selectedPair? 'active': '', '1' == 0 ? 'disabled' : '']" v-on:click="readyFor30minVue('EUR/CAD:AFX')">
+									<span class="CrBg"></span>
+									<span class="Txt Name" data-name="EUR/CAD:AFX">EUR-CAD</span>
+																		<span class="Txt2 profit">45%</span>
+																	</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </transition>
+
+        <transition name="fade">
+            <div class="ClOrderLightBxBg closeOrderModal" v-if="closeOrderBool" v-on:click="closeOrderBool = false;"></div>
+        </transition>
+        <transition name="fadeInP">
+            <div class="ClOrderLightBx CrLightBx" v-if="closeOrderBool">
+                <button class="icon-clear closeDetOrder" v-on:click="closeOrderBool = false;"></button>
+                <div class="Inner">
+                    <div class="Head">
+                        <span class="pair">{{ closeOrderLB.pair }}</span>
+                        <span :class="[(closeOrderLB.type === 'Call')? 'profitH':'lossH']">
+							<span :class="[(closeOrderLB.type === 'Call')? 'icon-arrow-up':'icon-arrow-down']"></span> {{ closeOrderLB.type }}
+                        </span>
+                        <span class="duration">
+							<span class="icon-clock2"></span>
+                        <span>Duration</span>
+                        <span class="T">{{ closeOrderLB.duration }}</span>
+                        </span>
+                    </div>
+                    <div class="Body">
+                        <div class="clearFlex rowFlex">
+                            <div class="col-sm-6">
+                                <p class="H">Trade Size</p>
+                                <p class="B">$ {{ closeOrderLB.amount }}</p>
+                            </div>
+                            <div class="col-sm-6">
+                                <p class="H">Payback</p>
+                                <p :class="[closeOrderLB.profitType, 'B']">$ {{ closeOrderLB.profit }}</p>
+                            </div>
+                        </div>
+                        <div class="clearFlex rowFlex">
+                            <div class="col-sm-6">
+                                <p class="H">Account Type</p>
+                                <p class="B" style="text-transform: capitalize;">{{ closeOrderLB.accType }}</p>
+                            </div>
+                            <div class="col-sm-6">
+                                <p class="H">Order ID</p>
+                                <p class="B">{{ closeOrderLB.IdCode }}</p>
+                            </div>
+                        </div>
+                        <div class="clearFlex rowFlex">
+                            <div class="col-sm-6">
+                                <p class="H">Opening Time</p>
+                                <p class="B">{{ closeOrderLB.openTime }}</p>
+                            </div>
+                            <div class="col-sm-6">
+                                <p class="H">Closing Time</p>
+                                <p class="B">{{ closeOrderLB.deadTime }}</p>
+                            </div>
+                        </div>
+                        <div class="clearFlex rowFlex">
+                            <div class="col-sm-6">
+                                <p class="H">Opening Price</p>
+                                <p class="B">{{ closeOrderLB.openPrice }}</p>
+                            </div>
+                            <div class="col-sm-6">
+                                <p class="H">Closing Price</p>
+                                <p class="B">{{ closeOrderLB.closePrice }}</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </transition>
+
+        <transition name="fade">
+            <div class="ClOrderLightBxBg" v-if="closeCreditBool" v-on:click="closeCreditBool = false;"></div>
+        </transition>
+        <transition name="fadeInP">
+            <div class="ClOrderLightBx CrLightBx" v-if="closeCreditBool">
+                <button class="icon-clear closeDetOrder" v-on:click="closeCreditBool = false;"></button>
+                <div class="Inner">
+                    <div class="Head">
+                        <span class="pair">Buy Credit</span>
+                    </div>
+                    <div class="Body CrBody">
+                        <p class="CrP" style="margin-bottom: 1px;">Want to continue?</p>
+                        <p class="CrP">Don't worry!</p>
+                        <p class="CrP" style="margin-bottom: 1px;">Now you are able to buy a Balance Recharge. Once your balance goes below $1000, you can easily increase it.</p>
+                        <p class="CrP">Try now!</p>
+
+                        <div class="vb-switch-container">
+                            <label class="vb-switch">
+								<input type="checkbox" class="vb-checkbox" v-on:input="useVirtualBalanceCheck" v-model="useVirtualBalance" >
+								<span class="vb-slider">
+									<span class="vb-text real-balance">Real Balance</span>
+									<span class="vb-text virtual-balance">Virtual Balance</span>
+								</span>
+							</label>
+                        </div>
+
+                        <form class="Credits" id="Credits">
+                            <transition name="fade">
+                                <div class="Loadering" v-if="LoaderCredits">
+                                    <div class="icon-reload2 Icon"></div>
+                                </div>
+                            </transition>
+                            <div class="CrCol">
+                                <div class="clearfix">
+                                </div>
+
+
+                            </div>
+
+                            <div class="CrApply">
+                                <p class="P1">Your {{ useVirtualBalance ? 'virtual' : 'real' }} balance :</p>
+                                <p class="P2">${{ useVirtualBalance ? virtualBalance : xMainBalance }}</p>
+                                <button type="button" class="CrSubmit" v-on:click="CrSubmitClick">Apply</button>
+                            </div>
+
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </transition>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://www.closeoption.com/front-files/js/lib/socket/socket.io-2.0.4.js" type="aaf0ee21dac2a55cac1f5168-text/javascript"></script>
+    <script src="https://www.closeoption.com/front-files/js/lib/vue.min.js" type="aaf0ee21dac2a55cac1f5168-text/javascript"></script>
+    <script src="https://www.closeoption.com/front-files/js/lib/lib-traderoom-v3.js?v=1" type="aaf0ee21dac2a55cac1f5168-text/javascript"></script>
+    <script src="https://www.closeoption.com/front-files/js/traderoom_v4_55.js" type="aaf0ee21dac2a55cac1f5168-text/javascript"></script>
+    <!-- google analytics -->
+    <script type="aaf0ee21dac2a55cac1f5168-text/javascript">
+        (function(i, s, o, g, r, a, m) {
+            i['GoogleAnalyticsObject'] = r;
+            i[r] = i[r] || function() {
+                (i[r].q = i[r].q || []).push(arguments)
+            }, i[r].l = 1 * new Date();
+            a = s.createElement(o),
+                m = s.getElementsByTagName(o)[0];
+            a.async = 1;
+            a.src = g;
+            m.parentNode.insertBefore(a, m)
+        })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+        ga('create', 'UA-88030320-1', 'auto');
+        ga('send', 'pageview');
+    </script>
+    <!--Start of Zopim Live Chat Script-->
+
+    <!--End of Zopim Live Chat Script-->
+    <script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="aaf0ee21dac2a55cac1f5168-|49" defer></script>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ==" data-cf-beacon='{"version":"2024.11.0","token":"61cabf0b24104cd292350b3ffc9f647a"}'
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
